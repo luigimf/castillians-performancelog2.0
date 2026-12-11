@@ -1,0 +1,40 @@
+# BE — Internal: Engineers tab — Inbox
+
+Backend handoff for **SD-3691**.
+
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+
+---
+
+## 1. Endpoint
+### `GET /api/internal/pl2/inbox?event=all|submitted_by_manager|approved_by_manager|approved_by_cx&unreadOnly=false&q=&page=1`
+- **pageSize 10** ("See more (n remaining)").
+- Source: `pl2_review_events` of kind `approved_by_manager`, `approved_by_cx`, `submitted_by_manager`, newest first.
+```json
+{ "page": 1, "pageSize": 10, "total": 37, "unread": 7,
+  "counts": { "all": 37, "submitted_by_manager": 9, "approved_by_manager": 26, "approved_by_cx": 2 },
+  "items": [ { "eventId": "ev-1", "read": false, "at": "2026-11-18T10:12:00Z",
+    "eventChip": "Approved by manager",
+    "engineer": { "id": "e-1", "name": "Aham Dean", "trustRating": 4.2, "avatarUrl": "…" },
+    "client": { "id": "c-1", "name": "Amazon", "logoTile": "…" }, "bench": { "id": "b-1", "name": "AWS" },
+    "benchRating": { "score": 3.8, "band": 4 },
+    "manager": { "name": "Elena Kovač", "avatarUrl": "…", "email": "…", "phone": "…" },
+    "review": { "id": "r-1", "overall": { "score": 4.2, "band": 4 }, "changePct": 5 },
+    "flags": [ { "label": "Communication 2", "tone": "red" } ] } ] }
+```
+- `counts` respect `q` and `unreadOnly`. `changePct` per PL-BE-07, `null` when none.
+### `POST …/inbox/{eventId}/read` · `…/unread` · `…/inbox/read-all` (respects current filter)
+Read state is **per internal user**.
+
+## 2. Test cases
+1. Manager publishes → new unread row for every internal user.
+2. Mark all as read with `event=approved_by_manager` leaves other kinds unread.
+3. `changePct` null for an engineer's first review on that bench.
+---
+
+## Reference
+- Jira: SD-3691 · Brief: PL-BE-07, PL-BE-08
+- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+
+## Change log
+- **2026-12-11:** Rewritten to full depth.

@@ -1,0 +1,18 @@
+# BE — Manager: Virtual Bench page — engineer cards
+
+Backend handoff for **SD-3703**.
+
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+
+---
+
+## Endpoint
+`GET /api/manager/benches/{id}/engineers?tab=activated|available|recommended` → per engineer: `trustRating`, chips, `topTechnicalSkills` (6, highest first, `{label, score, band}`), `moreSkills` count, `benchRating` (activated only; `null` when no reviews), actions allowed. Scope PL-BE-10.
+---
+
+## Reference
+- Jira: SD-3703 · Brief: PL-BE-08, PL-BE-10
+- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+
+## Change log
+- **2026-12-11:** Rewritten to full depth.

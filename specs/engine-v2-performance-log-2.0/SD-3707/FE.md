@@ -1,0 +1,34 @@
+# FE — Engineer: Performance page shell
+
+Angular handoff for **SD-3707**.
+
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+
+---
+
+## 1. Side panel
+Order: **Work Log · Invoices · Performance · Specialist Work · Work Tracker**. Work Tracker → `https://dev.castillians.com/engineer-dashboard/my-work`, Specialist Work → `https://castillians.com/specialist-work` (new tab). User row = My Profile → `https://dev.castillians.com/engineer-dashboard/my-profile` (new tab). Log out. Swap `dev.` for production at release.
+
+## 2. Header
+`Performance` + subtitle `Your references, and the performance reviews approved by the managers on your Virtual Benches.` · ★ (no tooltip on the Engineer dashboard) · `Request a Review` (40px primary → existing live flow).
+
+## 3. Tabs
+**Analytics · Reviews · References** — Reviews only when `hasApprovedReviews`. `How it's calculated` (35px tertiary) at the right of each tab card header (SD-3711). Header identical position on every tab.
+
+## 4. Mobile
+Tabs swipe horizontally on one line (not a dropdown). Page frame 24px top, 18px sides. Side panel → 60px top bar + full-height drawer.
+
+## 5. Prototype parity
+| Open | Compare |
+|---|---|
+| Engineer dashboard → Performance | panel order, header, tabs |
+| References only persona | no Reviews tab |
+| ≤640 | swipeable tabs, frame padding |
+---
+
+## Reference
+- Jira: SD-3707 · Brief: PL-FE-01, PL-FE-02
+- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+
+## Change log
+- **2026-12-11:** Rewritten to full depth.
