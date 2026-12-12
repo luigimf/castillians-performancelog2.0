@@ -10,7 +10,7 @@ Angular handoff for **SD-3699**.
 One container for header + list. Tabs **Engineers · Analytics** at the top of the page. Side panel: Performance · Virtual Benches · Engineer Finder · (Admins) Organisation · Subscriptions; avatar + full name; Log out.
 
 ## 2. Filters
-Search · Virtual Bench dropdown (`Client • Bench`) · Sort (A–Z default · Highest rated · Lowest rated).
+Search · Virtual Bench dropdown (`Client • Bench`) · Sort (A–Z default · Highest rated · Lowest rated) · `Approval required only (n)` toggle (40px field style, amber when on; off by default). On = only engineers with a review awaiting **this** manager's approval; n counts them.
 
 ## 3. Engineer card
 - Header: avatar, name + ★, ↗, chip row (as engineer card).
@@ -28,6 +28,7 @@ Search · Virtual Bench dropdown (`Client • Bench`) · Sort (A–Z default · 
 | Manager → Performance (Rachel Ortiz) | pinned group, pending cards, horizontal single card |
 | James Whitmore | bench cards, empty copy |
 | ≤640 | full-width approve button, centred pager |
+| Approval required only | toggle on → only engineers awaiting this manager; count matches |
 ---
 
 ## Reference
@@ -35,5 +36,6 @@ Search · Virtual Bench dropdown (`Client • Bench`) · Sort (A–Z default · 
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** `Approval required only` toggle added to the Manager filters (prototype updated to match Jira and the handoff log).
 - **2026-12-12:** Bench rating on cards is the figure only (PL-FE-03).
 - **2026-12-11:** Rewritten to full depth.

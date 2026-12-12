@@ -255,6 +255,7 @@ All tooltips: white, 1px `--gray-150`, radius 12, `0 8px 30px rgba(0,0,0,.10)`, 
 ---
 
 ## Change log
+- 2026-12-12 — Manager → Performance: **Approval required only** toggle now shown on the Manager dashboard too (was hidden in the prototype). On = engineers with a review awaiting the signed-in manager; count in the label. SD-3699 FE updated; Jira already listed it.
 - **2026-12-12:** References updated to the current prototype and email bundles (`prototype/engine-v2-performance-log-2.0/`).
 - **2026-12-12:** Prototype ↔ Jira ↔ spec audit complete (45 / 45). Results and every fix in `specs/engine-v2-performance-log-2.0/_admin/AUDIT-2026-12-12.md`.
 - **2026-12-12:** Emails: #03 notice → "Please review and approve within 14 days…" (no auto-approval wording); #07 due date removed. Templates and embedded preview updated.
