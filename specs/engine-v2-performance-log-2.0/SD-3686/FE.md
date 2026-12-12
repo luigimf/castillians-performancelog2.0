@@ -11,10 +11,11 @@ Angular handoff for **SD-3686**. The rating line graph used on Internal Clients,
 | X axis | period labels per range; ≤640 shows first, last and selected only |
 | Range control | `Month · Quarter · Year` segmented (dropdown ≤760) |
 | Area fill | green fade above 3.5, red fade below |
-| Hover | point highlight + white tooltip chip with the score |
+| Headline | latest period value (2 dp) `/ 5` + difference chip `+0.05 on last month` + % chip `↗ +1.5%` (PL-BE-07b) |
+| Hover | point highlight + white tooltip chip: value (2 dp), difference and % vs the point before (PL-BE-07b); difference only ≤640 |
 | Click | locks the point; contributor lines below update to that point; click elsewhere returns to latest |
 | Null points | no marker; line bridges per prototype |
-| Change chip | difference only (e.g. `+0.2`), never % |
+| Change chips | per PL-BE-07b: difference (2 dp) and % (1 dp), green up / red down / grey flat; `First month on record` when there is no previous period |
 
 ## 2. States
 | State | UI |
@@ -36,4 +37,5 @@ Angular handoff for **SD-3686**. The rating line graph used on Internal Clients,
 - Jira: SD-3686 · Brief: PL-FE-02
 
 ## Change log
+- **2026-12-12:** Headline and tooltip change chips defined (PL-BE-07b); the % chip is the period change of the overall rating, not review-to-review.
 - **2026-12-11:** Rewritten to full depth.

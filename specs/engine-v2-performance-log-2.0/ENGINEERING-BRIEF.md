@@ -120,6 +120,17 @@ Applies on every surface where a rating is shown **or entered**, including clien
 ### PL-BE-07 — Review-to-review change (Inbox strip only)
 `round(((this − previous) ÷ previous) × 100)` using the 1-dp overalls shown; previous = the engineer's previous **approved** review on the **same bench**; `null` when none. Never across benches; never vs the Trust Rating.
 
+### PL-BE-07b — Period change on analytics graphs
+Applies to the four analytics graphs (Internal → Clients, Internal → Engineers → Analytics, Manager → Analytics, Engineer → Analytics) and the Clients overview averages. It shows how the **overall rating moved between two periods** of the selected range. It is not the review-to-review change (PL-BE-07).
+
+- **Period value** = average of the approved reviews in that period for the series in view (client, bench, engineer or all). Month = that month; quarter = mean of the months in it that have reviews; year = same over the year. A period with no reviews is `null` (a gap), never 0.
+- **Headline figure** = latest period value, 2 dp, `/ 5`.
+- **Difference chip** = `latest − previous period`, signed, 2 dp: `+0.05 on last month` (`quarter` / `year` with the range). Previous period `null` → `First month on record` (grey). No data → `No ratings yet` (grey). Green up, red down.
+- **% chip** = `(latest − previous) ÷ previous × 100`, **1 dp**, with ↗ / ↘ (green up, red down, grey flat): `+1.5%`. Same pair as the difference chip; hidden when there is no previous value. Tooltip: `Change on last month: 3.71 → 3.76`.
+- **Point tooltip** (hover / locked point): that point's value (2 dp), plus its difference (2 dp) and % (1 dp) vs the point before it; both omitted when the point before is `null`. On ≤640 the tooltip shows the difference only.
+- **Clients overview** (SD-3689): Month average and Quarter average, each with a difference chip (1 dp); its tooltip gives the whole-number % (`+3% on last month`, `+2% on last quarter`). Quarter = mean of the three months.
+- Compute on full precision; round for display only. These, and PL-BE-07, are the only percentages in the product. A rating itself is always out of 5, never a %.
+
 ## A3. Reviews
 
 ### PL-BE-08 — Review states and events
@@ -192,7 +203,7 @@ Only **#08 Weekly summary** is scheduled (Mondays 08:00 Europe/Malta (CET/CEST),
 | Never | pills, "Trust rating" label text, 0.0 | stars |
 | Null | hidden | "No reviews on this bench yet" or hidden (per story) |
 
-Overall skill averages (rated by references / clients, Rankings, Compare) are **stars**; individual review ratings are **pills**; bench ratings per the row above.
+Overall skill averages (rated by references / clients, Rankings, Compare) are **stars**; individual review ratings are **pills**; bench ratings per the row above. Criteria averages scoped to benches or clients (**Manager → Analytics** "Rating by performance criteria", **Internal → Clients** "Rating by criteria") are **pills + score**, never stars: they are bench-review figures, not the global Trust Rating.
 
 ### PL-FE-04 — Shared hover cards
 - **Engineer card** (avatar or name): 40px avatar + vetted badge, name + Trust Rating, email, phone, Based in + round flag.
@@ -236,6 +247,7 @@ Every page ends with the existing castillians.com footer, even where the prototy
 ---
 
 ## Change log
+- **2026-12-12:** PL-BE-07b added (period change chips on analytics graphs: difference + %, defined). PL-FE-03: criteria lists on Manager Analytics and the Internal Clients tab are pills.
 - **2026-12-11:** Created. Sync protocol (§S) added after the Engine V1 bug analysis.
 - **2026-12-12:** PL-FE-07 added (design-system overrides). PL-FE-03: bench rating format by surface — figure only on Performance / Inbox / Alerts cards and strips; pills on Virtual Bench engineer cards, dropdowns and analytics lists.
 - **2026-12-11:** Four Jira ↔ prototype gaps resolved by replacing Jira and specs in place (pre-development: no Outdated text kept). Public profile visibility resolved (PL-BE-10a).

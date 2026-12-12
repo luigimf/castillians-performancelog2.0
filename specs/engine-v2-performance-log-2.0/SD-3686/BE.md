@@ -38,7 +38,7 @@ Placement windows (PL-BE-11) bound which periods a placement contributes to. End
 - `contributors` = the per-engineer values that make up that point (drives the hover / lock view).
 - `criterion` optional → same series for one criterion / skill.
 - Manager scope per PL-BE-10; Engineer = own placements.
-- **No % growth anywhere.** `previous` is returned for the difference figure only.
+- **Change chips per PL-BE-07b.** Return the latest and previous period values at full precision (`latest`, `previous` on each range); the client computes the difference (2 dp) and % (1 dp). `previous` is `null` when that period had no reviews.
 
 ### Previously subscribed clients
 `finalRating` = client value in the month the **last** bench ended. Read-only.
@@ -56,4 +56,5 @@ Placement windows (PL-BE-11) bound which periods a placement contributes to. End
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §6
 
 ## Change log
+- **2026-12-12:** "No % growth" replaced by PL-BE-07b: the graphs show the period change as a difference and a % (agreed with product).
 - **2026-12-11:** Rewritten to full depth.
