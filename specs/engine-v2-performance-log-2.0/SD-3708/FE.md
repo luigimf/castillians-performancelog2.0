@@ -24,4 +24,5 @@ Angular / email handoff for **SD-3708**.
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Graph headline and tooltip change chips (difference + %) per PL-BE-07b.
 - **2026-12-11:** Rewritten to full depth.
