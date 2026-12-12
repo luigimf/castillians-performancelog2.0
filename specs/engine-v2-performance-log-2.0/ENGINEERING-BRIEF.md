@@ -125,8 +125,13 @@ Applies to the four analytics graphs (Internal → Clients, Internal → Enginee
 
 - **Period value** = average of the approved reviews in that period for the series in view (client, bench, engineer or all). Month = that month; quarter = mean of the months in it that have reviews; year = same over the year. A period with no reviews is `null` (a gap), never 0.
 - **Headline figure** = latest period value, 2 dp, `/ 5`.
-- **Difference chip** = `latest − previous period`, signed, 2 dp: `+0.05 on last month` (`quarter` / `year` with the range). Previous period `null` → `First month on record` (grey). No data → `No ratings yet` (grey). Green up, red down.
-- **% chip** = `(latest − previous) ÷ previous × 100`, **1 dp**, with ↗ / ↘ (green up, red down, grey flat): `+1.5%`. Same pair as the difference chip; hidden when there is no previous value. Tooltip: `Change on last month: 3.71 → 3.76`.
+- **Difference chip** = `latest − previous period`, signed, 2 dp: `+0.05 on last month` (`quarter` / `year` with the range). Green up, red down. When there is no pair to compare the chip is grey text instead (`month` / `quarter` / `year` to match the range), checked against the **full history**, not only the periods on screen:
+  - latest period `null` (e.g. the bench has ended) → `No ratings this month`
+  - previous period `null`, earlier ratings exist → `No ratings last month`
+  - previous period `null`, no earlier ratings → `Nothing to compare yet`
+  - no ratings at all → `No ratings yet`
+- **Worked example.** Month view, Aug 3.80 → Sep 3.82: difference chip `+0.02 on last month`; % chip `(3.82 − 3.80) ÷ 3.80 × 100 = 0.53` → `↗ +0.5%`. If Aug had no reviews: `No ratings last month` and no % chip; Sep is never compared with Jul. Prototype: Engineer Dashboard → signed in as Paolo Torres → Performance → Analytics (or Manager Dashboard → Analytics → Paolo Torres) — he has no reviews in Aug 2026.
+- **% chip** = `(latest − previous) ÷ previous × 100`, **1 dp**, with ↗ / ↘ (green up, red down, grey flat): `+1.5%`. Same pair as the difference chip; hidden whenever the difference chip shows grey text (either period `null`). Tooltip: `Change on last month: 3.71 → 3.76`.
 - **Point tooltip** (hover / locked point): that point's value (2 dp), plus its difference (2 dp) and % (1 dp) vs the point before it; both omitted when the point before is `null`. On ≤640 the tooltip shows the difference only.
 - **Clients overview** (SD-3689): Month average and Quarter average, each with a difference chip (1 dp); its tooltip gives the whole-number % (`+3% on last month`, `+2% on last quarter`). Quarter = mean of the three months.
 - Compute on full precision; round for display only. These, and PL-BE-07, are the only percentages in the product. A rating itself is always out of 5, never a %.
