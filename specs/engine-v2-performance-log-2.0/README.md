@@ -1,7 +1,7 @@
 # Engine V2: Performance Log 2.0 — specs
 
 Release **Engine V2: Performance Log 2.0** (Jira version 10436). One folder per Jira key, each with `FE.md` and `BE.md`.
-Epics: SD-3674 (Core logic) · SD-3460 (Internal) · SD-3469 (Manager) · SD-3452 (Engineer) · SD-3492 (Emails) · SD-3675 (Platform Engine enhancements).
+Epics (all new, this release only): SD-3674 Performance Log 2.0 — Core Logic · SD-3721 — Internal Dashboard · SD-3722 — Manager Dashboard · SD-3723 — Engineer Dashboard · SD-3724 — Email Notifications · SD-3675 — Engine Enhancements. All items: priority Highest, label P1.
 Prototype bundles (self-contained, open in a browser), next to the specs: `repo/prototype/engine-v2-performance-log-2.0/index.html` (all dashboards) · `repo/prototype/engine-v2-performance-log-2.0/emails.html` (Performance Log 2.0 emails).
 
 Living docs stay where they are: `../performance-log-2.0/HANDOFF-LOG.md`, `../ui-enhancements/UI-ENHANCEMENTS.md`, `../ui-enhancements/ENGINE-UI-WORK-ITEM.md`.

@@ -21,7 +21,7 @@ Status: **created in Jira 11 Dec** — keys in `JIRA-KEYS.md` (epics SD-3674 cor
 11. Analytics aggregation (engineer / bench / client / all; month · quarter · year; ended benches)
 12. Historical ratings comparison report (pre-launch dry run: new Trust Rating next to current vetting score)
 
-## B. Internal dashboard — SD-3460
+## B. Internal dashboard — SD-3721
 13. Performance page shell, tabs (Clients · Engineers · Alerts · Actions) and side panel
 14. Clients tab — overview cards, segmented views (All subscribed · Action Required · Top Performers · Previously subscribed)
 15. Clients tab — client cards, flagged engineer rows, Action / Ignore / Review
@@ -34,7 +34,7 @@ Status: **created in Jira 11 Dec** — keys in `JIRA-KEYS.md` (epics SD-3674 cor
 22. Engineer profile (internal) — header, Trust Rating, tabs, Breakdown, skills rated by references / clients
 23. Admin page (team members, roles, teams, invite)
 
-## C. Manager dashboard — SD-3469
+## C. Manager dashboard — SD-3722
 24. Performance page — engineer list, Virtual Bench filter, Approval required only, pending-review cards
 25. Create / Approve review and Publish Review
 26. Analytics (graph, engineer search, bench rows)
@@ -44,7 +44,7 @@ Status: **created in Jira 11 Dec** — keys in `JIRA-KEYS.md` (epics SD-3674 cor
 30. Engineer Finder — Request to Add (**enhancement: replaces the current Add to Virtual Bench**)
 31. My profile (manager) + password change
 
-## D. Engineer dashboard — SD-3452
+## D. Engineer dashboard — SD-3723
 32. Performance page shell — tabs Analytics · Reviews · References · Breakdown; Request a Review
 33. Analytics — overall rating graph and bench rows (one bench rating per bench)
 34. Reviews tab — review cards and skills rated by clients
@@ -52,7 +52,7 @@ Status: **created in Jira 11 Dec** — keys in `JIRA-KEYS.md` (epics SD-3674 cor
 36. Breakdown tab — Trust Rating 80 / 20 breakdown cards
 37. Engineer profiles — retire Colleague Reviews and the Skills tab (side panel order folded into 32)
 
-## E. Email notifications — SD-3492 (new stories, separate from SD-3493–3499)
+## E. Email notifications — SD-3724
 38. #01 Review ready for approval + #03 Gentle reminder (message from CX)
 39. #02 Review approved by manager + #06 Review submitted by manager
 40. #04 Review withdrawn (message from CX) + #05 Approved on your behalf
@@ -67,3 +67,4 @@ Status: **created in Jira 11 Dec** — keys in `JIRA-KEYS.md` (epics SD-3674 cor
 ## Change log
 - **2026-12-11:** Draft rebuilt for review. Release "Engine V2: Performance Log 2.0"; group F under a new epic, all items in the release.
 - **2026-12-11:** Created in Jira (SD-3674 – SD-3720). Story 37 retitled: retire Colleague Reviews + Skills tab; side panel order moved into 32.
+- **2026-12-12:** New epics SD-3721 – SD-3724 replace SD-3460 / SD-3469 / SD-3452 / SD-3492 for this release; SD-3674 / SD-3675 renamed. All 51 items Highest + P1.
