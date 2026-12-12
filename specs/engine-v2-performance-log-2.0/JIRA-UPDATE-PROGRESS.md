@@ -5,7 +5,7 @@ All 45 stories (SD-3676 – SD-3720) reference:
 - **Prototype:** `repo/prototype/engine-v2-performance-log-2.0/index.html` (emails: `emails.html`) → screen
 - Living docs by full path; dependencies by key only.
 
-All: priority High, label P1, release "Engine V2: Performance Log 2.0" (10436), assignee Patrick Udochukwu.
+All: priority Highest, label P1, release "Engine V2: Performance Log 2.0" (10436), assignee Patrick Udochukwu.
 
 Next: rewrite FE.md / BE.md to the SD-3456 depth (endpoints, payloads, enums, validation, errors, edge cases; FE components, states, copy, breakpoints) + release ENGINEERING-BRIEF.md.
 
