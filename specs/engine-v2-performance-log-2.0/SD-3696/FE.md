@@ -27,7 +27,7 @@ Angular handoff for **SD-3696**.
 ## 3. Prototype parity
 | Open | Compare |
 |---|---|
-| Engineers → Create Review | bench dropdown with pending bench, trend flags, View rating jump |
+| Engineers → Submit Review | bench dropdown with pending bench, trend flags, View rating jump |
 | pending row → Send reminder / Withdraw | prefilled copy, counter, disabled states |
 | ≤640 | rating buttons wrap per prototype, full-width submit |
 ---
@@ -37,5 +37,6 @@ Angular handoff for **SD-3696**.
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Parity row names the Internal button `Submit Review`.
 - **2026-12-12:** Footer label corrected to the prototype.
 - **2026-12-11:** Rewritten to full depth.

@@ -11,7 +11,7 @@
 Stories were moved off the older epics SD-3460 / SD-3469 / SD-3452 / SD-3492 on 12 Dec 2026.
 
 
-Epics: A = SD-3674 (Performance Log 2.0 — Core logic) · F = SD-3675 (Engine V2: Platform Engine enhancements)
+Epics: A = SD-3674 (Performance Log 2.0 — Core logic) · F = SD-3675 (Performance Log 2.0 — Engine Enhancements)
 
 A1 SD-3676 criteria and weighting
 A2 SD-3677 review lifecycle, statuses and approval log

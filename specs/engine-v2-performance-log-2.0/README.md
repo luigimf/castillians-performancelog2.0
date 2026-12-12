@@ -4,6 +4,8 @@ Release **Engine V2: Performance Log 2.0** (Jira version 10436). One folder per 
 Epics (all new, this release only): SD-3674 Performance Log 2.0 — Core Logic · SD-3721 — Internal Dashboard · SD-3722 — Manager Dashboard · SD-3723 — Engineer Dashboard · SD-3724 — Email Notifications · SD-3675 — Engine Enhancements. All items: priority Highest, label P1.
 Prototype bundles (self-contained, open in a browser), next to the specs: `repo/prototype/engine-v2-performance-log-2.0/index.html` (all dashboards) · `repo/prototype/engine-v2-performance-log-2.0/emails.html` (Performance Log 2.0 emails).
 
+Paths written `repo/…` (here and in Jira) are relative to the root of this repository: `repo/specs/…` is `specs/…`, `repo/prototype/…` is `prototype/…`.
+
 Living docs stay where they are: `../performance-log-2.0/HANDOFF-LOG.md`, `../ui-enhancements/UI-ENHANCEMENTS.md`, `../ui-enhancements/ENGINE-UI-WORK-ITEM.md`.
 
 - SD-3676 → `repo/specs/engine-v2-performance-log-2.0/SD-3676/`
@@ -53,4 +55,5 @@ Living docs stay where they are: `../performance-log-2.0/HANDOFF-LOG.md`, `../ui
 - SD-3720 → `repo/specs/engine-v2-performance-log-2.0/SD-3720/`
 
 ## Change log
+- **2026-12-12:** Jira ↔ spec alignment pass: SD-3681 (band colours), SD-3690 (Recurring low tooltip), SD-3692 (Submit Review) fixed in Jira; SD-3692, SD-3695, SD-3696, SD-3678, SD-3679, SD-3711 FE wording fixed. Path convention note added.
 - **2026-12-11:** All 45 story folders consolidated here (were split across dashboard folders).

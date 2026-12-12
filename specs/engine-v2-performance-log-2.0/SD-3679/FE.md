@@ -26,7 +26,7 @@ Angular handoff for **SD-3679**. Display is shared with SD-3678 (`../SD-3678/FE.
 |---|---|---|
 | Engineer dashboard → Analytics | **Aham Dean** | 1.0 row present, under 2.0; See more modal tabs cover 2.0 and 1.0 |
 | same | **Paolo Torres** | 1.0 row absent |
-| How it's calculated | Aham Dean | 80 / 20 chips; 2.0 and 1.0 strips |
+| How it's calculated | Aham Dean | 80 / 20 weight pills; Criteria 2.0 and 1.0 · historic lists |
 | Reviews tab → bottom | Aham Dean | 1.0 groups after 2.0 |
 
 ## Reference
@@ -34,4 +34,5 @@ Angular handoff for **SD-3679**. Display is shared with SD-3678 (`../SD-3678/FE.
 - `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a (B), change log 3 Dec
 
 ## Change log
+- **2026-12-12:** Parity row: weight lists, not strips.
 - **2026-12-11:** Rewritten to full depth.

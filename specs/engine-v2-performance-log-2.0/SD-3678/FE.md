@@ -73,7 +73,7 @@ No accordions, no bars, no "Rating by category" section (category overalls live 
 
 | Open | State | Compare |
 |---|---|---|
-| Engineer dashboard → any tab → How it's calculated | **Paolo Torres** | Ramp %, 2.0 strip only |
+| Engineer dashboard → any tab → How it's calculated | **Paolo Torres** | Ramp %, Criteria 2.0 list only |
 | same | **Aham Dean** | 80 / 20, Criteria 2.0 and 1.0 · historic lists |
 | same | **References only** | Note card, no Client reviews card |
 | Internal → Inbox, Performance Log; Manager → Performance; Engineer Finder | any | Star size, colour, gap to name, null case |

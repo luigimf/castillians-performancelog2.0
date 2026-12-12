@@ -6,7 +6,7 @@ Angular / email handoff for **SD-3711**.
 
 ---
 
-Fully specified in **`../SD-3678/FE.md` §4** (modal layout, chips, strips, tooltips, references-only note) and `../SD-3679/FE.md` (historic differences). This story is the Engineer-dashboard placement:
+Fully specified in **`../SD-3678/FE.md` §4** (modal layout, weight lists, tooltips, references-only note) and `../SD-3679/FE.md` (historic differences). This story is the Engineer-dashboard placement:
 - Button `How it's calculated` (35px tertiary) at the right of the Analytics, Reviews and References tab card headers.
 - Modal opens centred; closes on ×, Esc and backdrop.
 
@@ -19,4 +19,5 @@ Personas Aham Dean, Paolo Torres, References only — see SD-3678 FE §6.
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Pointer wording: weight lists, not strips (SD-3678 FE §4).
 - **2026-12-11:** Rewritten to full depth.
