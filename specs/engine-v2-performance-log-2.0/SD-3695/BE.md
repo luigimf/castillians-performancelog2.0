@@ -9,7 +9,7 @@ Backend handoff for **SD-3695**.
 Uses SD-3684 list / create / patch / resolve-all. Owner list: `GET /api/internal/users?active=true` → `{ id, name, avatarUrl }`.
 
 ## Filter contract
-`type` multi (default all) · `owner` (`all` default or id) · `status` multi (default open + in_progress) · `sort` (`created_desc` default, `priority`, `engineer_az`) · `q` · `engineer` · `client` · `bench` · `page` (**20 per page**). Server-side only (§G6).
+`type` multi (default All) · `owner` multi (default All owners) · `status` buckets multi: Open · In progress · Resolved / closed (default Open + In progress) · `sort`: Created (default, newest first) · Priority · Status · `engineer` (search name or email) · `client` · `bench` (searchable by bench or client name, narrowed by engineer / client) · **batches of 10** with See more. Server-side only (§G6).
 ---
 
 ## Reference
@@ -17,4 +17,5 @@ Uses SD-3684 list / create / patch / resolve-all. Owner list: `GET /api/internal
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Filters, sort and paging corrected to the prototype.
 - **2026-12-11:** Rewritten to full depth.

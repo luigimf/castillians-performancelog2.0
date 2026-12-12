@@ -15,7 +15,7 @@ Angular handoff for **SD-3700**.
 No Withdraw anywhere.
 
 ## 2. Approve mode
-- Yellow banner `Flagged for your attention` (no count): each shared rating with its main label and current value, and a **View rating** button that scrolls to the rating (target padded, rounded highlight). Subtitle explains they can still edit before publishing.
+- Yellow banner `Flagged for your attention` (no count) — or `Pending your approval` when the team shared no ratings. Note: "Sent for your approval by the Castillians team on <date>. Our team highlighted these ratings for you to look at closely. You can still edit any rating before you approve." (second sentence only when ratings were shared): each shared rating with its main label and current value, and a **View rating** button that scrolls to the rating (target padded, rounded highlight). Subtitle explains they can still edit before publishing.
 - Flagged ratings carry the same label on their row.
 
 ## 3. Form
@@ -38,4 +38,5 @@ Required before Publish.
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Banner fallback and note copy from the prototype.
 - **2026-12-11:** Rewritten to full depth.

@@ -8,7 +8,8 @@ Angular / email handoff for **SD-3710**.
 
 - Copy says **reference**, never review: chip `Reference request sent`; tooltip `You've submitted a request to this manager to rate you. Once they do, the reference will display here.`; `View full reference`; Verified / Not verified tooltips say "this reference".
 - Role chip `Reference for <role> at <company> • <period>` — also on request-sent rows.
-- `Send reminder` (35px tertiary) on request-sent rows → `Reminder sent <date>` receipt; disabled 24h. No delete.
+- Section title `The references that got you vetted`.
+- `Send reminder` (35px tertiary) on request-sent rows → toast `Reminder sent to <name>`; button becomes the receipt with tooltip `We emailed <first name> a reminder on <date>. You can send another 24 hours after the last one.` No delete.
 - Ends with `Your skills, rated by your references` (SD-3682 FE).
 
 ## Prototype parity
@@ -23,4 +24,5 @@ Angular / email handoff for **SD-3710**.
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Section title, toast and receipt tooltip copy from the prototype.
 - **2026-12-11:** Rewritten to full depth.

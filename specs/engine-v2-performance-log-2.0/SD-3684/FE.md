@@ -23,7 +23,7 @@ export type Priority = 'high' | 'medium' | 'low';
 | Owner | dropdown of internal users | default = current user |
 | Priority | dropdown High / Medium / Low | defaults per type (BE §1) |
 | Status | dropdown | Edit only |
-| Issue / Outcome | textarea, 500 max, counter | optional |
+| Action | textarea (description), required | error under the field when empty |
 
 - Buttons 35px: `Cancel` (tertiary) · `Create action` / `Save changes` (primary).
 - Server errors render under the field (§G3). `409 action_exists` → close and open the existing action in Edit.
@@ -43,4 +43,5 @@ export type Priority = 'high' | 'medium' | 'low';
 - Jira: SD-3684 · Brief: PL-FE-01
 
 ## Change log
+- **2026-12-12:** Single required description field (prototype); Outcome is derived and shown on the row, not entered.
 - **2026-12-11:** Rewritten to full depth.

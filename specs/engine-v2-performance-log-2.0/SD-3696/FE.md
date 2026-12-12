@@ -15,7 +15,7 @@ Angular handoff for **SD-3696**.
 - **View rating** jump-links scroll to each rating; the target is highlighted with padding and rounded corners.
 - Assignment Details, Written Review textareas (field standard).
 - Live overall preview with pills.
-- Footer: `Submit` (primary, 40px). Server errors under fields (§G3).
+- Footer: `Submit to manager for approval` (primary). Server errors under fields (§G3).
 
 ## 2. Pending row actions (Performance Log card)
 | Action | Behaviour |
@@ -37,4 +37,5 @@ Angular handoff for **SD-3696**.
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Footer label corrected to the prototype.
 - **2026-12-11:** Rewritten to full depth.

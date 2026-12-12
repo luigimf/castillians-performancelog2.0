@@ -44,36 +44,21 @@ export interface TrustBreakdown {
 
 ## 4. "How it's calculated" modal
 
-- Trigger: `How it's calculated`, 35px tertiary, right of each tab card header on the Engineer dashboard (Analytics, Reviews, References).
-- Opens **centred**, 480px wide; greys only except stars (amber).
+- Trigger: `How it's calculated` (35px tertiary) at the right of each tab card header on the Engineer dashboard (Analytics, Reviews, References). Mobile: header stacks, button full width beneath.
+- Opens **centred**; header = engineer avatar, name, ★ Trust Rating. Greys only, except amber stars.
 
-```
-[avatar] Name  ★ 4.0
-How your Trust Rating is calculated
+**References-only engineers** (no approved reviews): a grey note card at the top (info icon) — title `Based on your vetting references for now`, body `Once managers on your Virtual Benches approve performance reviews, client reviews start to count: 40% after 1 review, rising to 80% client reviews and 20% references from 4 reviews.` The Client reviews card is not shown.
 
-┌ Client reviews ─────────────┐  ┌ Vetting references ────────┐
-│ ★ 3.8   [60%]   (i)          │  │ ★ 4.4   [40%]   (i)         │
-│ 2 reviews                    │  │ 3 references                │
-│ ▬▬▬▬▬ ▬▬▬ ▬▬  Criteria 2.0   │  │ ▬▬▬ ▬▬▬ ▬▬▬                 │
-│ ▬▬▬ ▬▬▬ ▬▬▬  Criteria 1.0 *  │  │                             │
-└──────────────────────────────┘  └─────────────────────────────┘
-```
+**Client reviews card** (white, 1px `#E5E5E5`, 12px, padding 20):
+- Header row: `Client reviews` (Bricolage 600 17px) + info tooltip ("Performance reviews from managers on your Virtual Benches. Each is scored on the criteria it was given under, then all are averaged." + up to 3 latest reviewer avatars, stacked) · count line beneath (e.g. "53 reviews") · ★ + score (20px) · weight pill (28px, fully round, white, 1px ink, e.g. `60%`).
+- **Criteria 2.0** (shown when the engineer has 2.0 reviews): label + info tooltip ("Current review criteria, weighted by category." + count). Weight list: Delivery Track Record **50%** · Core Capability **30%** · Sectorial Performance **20%**.
+- **Criteria 1.0 · historic** (shown only with historic reviews): label + tooltip ("Performance Log reviews given before Criteria 2.0. Each skill group counts equally." + count). Weight list: Technical **⅓** · Job-specific **⅓** · Interpersonal **⅓**.
 
-| Element | Rule |
-|---|---|
-| % chips | `weighting` × 100, whole numbers |
-| Strip greys | `#A8A8A8` / `#C9C9C9` / `#E3E3E3` |
-| Criteria 2.0 strip | 50 · 30 · 20; shown only when `count20 > 0` |
-| Criteria 1.0 strip | thirds; shown only when `count10 > 0` |
-| References strip | thirds |
-| (i) tooltip | how that side is scored + `AvatarStack` of latest 3 (newest first), no names |
-| Segment hover | name, weight, one-line description, "From n reviews on Criteria 2.0" / "From n references" |
-| No reviews (`references_only`) | Client reviews card hidden; note: client reviews start to count once managers approve reviews — 40% after 1, rising to 80/20 from 4 |
-| Labels | sentence case, no uppercase |
+**Vetting references card** — same header pattern: `Vetting references` + tooltip ("The professional references that got you vetted, averaged." + up to 3 referee avatars) · count note · ★ + score · weight pill. **Each reference** list: Technical ⅓ · Job-specific ⅓ · Interpersonal ⅓ (tooltip "Each reference rates three skill groups, a third each.").
 
-No accordions. No "Rating by category" section (lives on the tabs — SD-3709 / SD-3710).
+**Weight list** (`#FAFAFA`, 1px `#EDEDED`, 10px corners): each row = name (Montserrat 500 14px) + weight (Bricolage 700 15px); hover `#F2F2F2`; hover / tap shows a tooltip with the name · weight, a one-line description and the count. Above mobile the rows run horizontally (one equal column per item, weight on top, name beneath, hairline between); on mobile they stack (name left, weight right, hairline between rows).
 
----
+No accordions, no bars, no "Rating by category" section (category overalls live on the Reviews and References tabs). Sentence case throughout.
 
 ## 5. States
 
@@ -89,8 +74,8 @@ No accordions. No "Rating by category" section (lives on the tabs — SD-3709 / 
 | Open | State | Compare |
 |---|---|---|
 | Engineer dashboard → any tab → How it's calculated | **Paolo Torres** | Ramp %, 2.0 strip only |
-| same | **Aham Dean** | 80 / 20, 2.0 and 1.0 strips |
-| same | **References only** | Client card hidden + note |
+| same | **Aham Dean** | 80 / 20, Criteria 2.0 and 1.0 · historic lists |
+| same | **References only** | Note card, no Client reviews card |
 | Internal → Inbox, Performance Log; Manager → Performance; Engineer Finder | any | Star size, colour, gap to name, null case |
 | Profile header | Internal / Manager | Star tooltip copy |
 | Modal at ≤640 | | Cards stack full width |
@@ -102,4 +87,5 @@ No accordions. No "Rating by category" section (lives on the tabs — SD-3709 / 
 - `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a; change log 2–3 Dec
 
 ## Change log
+- **2026-12-12:** Modal section rewritten from the prototype: weight lists (not bars), card headers with weight pill, exact tooltip and note copy.
 - **2026-12-11:** Rewritten to full depth.

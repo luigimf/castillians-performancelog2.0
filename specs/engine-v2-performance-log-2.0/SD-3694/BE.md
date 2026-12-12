@@ -12,7 +12,6 @@ Uses SD-3683 endpoints (list, counts, pin, unpin, dismiss, read, dismiss-all) an
 - `pinned` returned separately from `items`; pinned alerts never repeat in `items`.
 - Reminder receipt rows (`reminder_sent`) carry `{ sentBy, sentAt, message }`.
 - Client check-in alerts carry the check-in table: rating, previous rating, week, capacity used (used / contracted h — %), engineers activated.
-- **View client** on a check-in → deep link `/performance/clients?client={id}&bench={id}`.
 ---
 
 ## Reference
@@ -20,4 +19,5 @@ Uses SD-3683 endpoints (list, counts, pin, unpin, dismiss, read, dismiss-all) an
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Filters per SD-3683 BE §3 (tab, entity, received, dismissed, limit 10). Check-in alerts have no View client action.
 - **2026-12-11:** Rewritten to full depth.

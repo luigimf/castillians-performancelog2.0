@@ -13,7 +13,7 @@ Order: **Work Log · Invoices · Performance · Specialist Work · Work Tracker*
 `Performance` + subtitle `Your references, and the performance reviews approved by the managers on your Virtual Benches.` · ★ (no tooltip on the Engineer dashboard) · `Request a Review` (40px primary → existing live flow).
 
 ## 3. Tabs
-**Analytics · Reviews · References** — Reviews only when `hasApprovedReviews`. `How it's calculated` (35px tertiary) at the right of each tab card header (SD-3711). Header identical position on every tab.
+**Analytics · Reviews · References** — Reviews only when `hasApprovedReviews`. Default tab **References**. `How it's calculated` (35px tertiary) at the right of each tab card header (SD-3711). Header identical position on every tab.
 
 ## 4. Mobile
 Tabs swipe horizontally on one line (not a dropdown). Page frame 24px top, 18px sides. Side panel → 60px top bar + full-height drawer.
@@ -31,4 +31,5 @@ Tabs swipe horizontally on one line (not a dropdown). Page frame 24px top, 18px 
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Default tab References (prototype).
 - **2026-12-11:** Rewritten to full depth.

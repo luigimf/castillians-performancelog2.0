@@ -7,20 +7,23 @@ Angular handoff for **SD-3694**.
 ---
 
 ## 1. Filters
-- Row 1: type tabs **All · Reviews · Manager approvals · Trends · Client check-ins** with counts (≤760 dropdown).
-- Row 2: search (engineer, client, bench) filling the row; right side: `When` dropdown · `Show dismissed` toggle · `Dismiss all` (confirm) · info tooltip.
+- Row 1: segmented tabs **All · Client check-ins · Reviews · Manager approvals · Trends**, each with its icon; a tab with no alerts is hidden (All always shows). ≤760 → dropdown.
+- Row 2: search `Search engineer, client or bench` filling the row — a **categorised dropdown** (Engineers / Clients / Virtual Benches); picking one filters to that entity and shows it as a chip in the field. Right side: **Received** dropdown (`Received today` · `Received this week` · `All time`, default All time) · **Show dismissed (n)** toggle · **Dismiss all** (confirm popover: "Dismiss all n alerts in this view? You can restore them from Show dismissed.") — becomes **Restore all** when Show dismissed is on · info tooltip ("What raises an alert").
+- No Unread-only toggle on this tab.
 
 ## 2. Sections
 `Pinned` / `Other` headers: 13px, 16px pin icon, 14 × 30px padding.
 
 ## 3. Alert row (same layout as Inbox, SD-3691)
 - 40px avatar centred on the name line; avatar + name → engineer hover card; name 17px / 700 + ★ + ↗.
-- Kind chip (SD-3683 FE) + time chip (white, 1px `#E5E5E5`, 22px, 11px / 600).
+- Kind chip (labels in SD-3683 FE) + time chip (white, 1px `#E5E5E5`, 22px, 11px / 600).
 - Bench name leads the next line; then engineer and the flagged skill on its own line. **No bench rating, no client avatar on the third line.**
 - Title that opens with a manager's name: name dark 600, dotted underline → manager hover card.
-- Client check-in alerts: own icon tile in the check-in colour; title `<Manager> marked <Bench> as immediate action` (or the rating); chip `Immediate action`.
+- Client check-in alerts: own pulse icon tile in the rating colour; title `<Manager> marked <Bench> as <rating>`; chip = the rating; detail table Rating · Previous rating · Week · Capacity used · Engineers. The alert's Action / Edit action is its only button (no View client).
 - Vertical rhythm per prototype (title +9px, client line +11px, See more +15px).
-- CTAs (35px): `Action` / `Edit action` · `Send reminder` (approval alerts) · `View client` (check-ins) · pin · dismiss.
+- CTAs (35px): `Action` / `Edit action` · `Send reminder` (Review pending approval only; becomes the receipt once sent) · pin · dismiss (restore when Show dismissed is on).
+- **See more** in batches of 10.
+- Read / pin / dismiss are shared across the internal team (SD-3683 BE §2).
 - Read state: unread dot; opening / acting marks read.
 
 ## 4. Breakpoints
@@ -46,4 +49,5 @@ Card padding matches the Engineers tab.
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Checked against the prototype: tab order and names, categorised search, Received dropdown, Show dismissed / Restore all, no Unread-only, check-in alert has no View client, See more ×10, shared state.
 - **2026-12-11:** Rewritten to full depth.

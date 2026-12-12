@@ -188,11 +188,11 @@ Only **#08 Weekly summary** is scheduled (Mondays 08:00 Europe/Malta (CET/CEST),
 ### PL-FE-03 — Trust Rating vs bench rating rendering
 | | Trust Rating | Bench-specific rating |
 |---|---|---|
-| Glyph | one filled star `#F5B301` + score 1 dp | 5-segment pill bar + score 1 dp |
+| Glyph | one filled star `#F5B301` + score 1 dp | **Figure only**, "Bench rating 4.2" (Montserrat 500 12px `#787878` + Bricolage 700 ink): Manager Performance pending / bench cards, Internal Inbox strips, Alerts, Find a review, review headers. **Label + pills + figure:** Manager Virtual Bench engineer cards (Activated), Virtual Bench dropdowns, analytics bench lists |
 | Never | pills, "Trust rating" label text, 0.0 | stars |
 | Null | hidden | "No reviews on this bench yet" or hidden (per story) |
 
-Overall skill averages (rated by references / clients, Rankings, Compare) are **stars**; individual review ratings and bench ratings are **pills**.
+Overall skill averages (rated by references / clients, Rankings, Compare) are **stars**; individual review ratings are **pills**; bench ratings per the row above.
 
 ### PL-FE-04 — Shared hover cards
 - **Engineer card** (avatar or name): 40px avatar + vetted badge, name + Trust Rating, email, phone, Based in + round flag.
@@ -200,6 +200,23 @@ Overall skill averages (rated by references / clients, Rankings, Compare) are **
 
 ### PL-FE-05 — Dates and copy
 en-GB, 3-letter month: `18 Sep 2026` (never "Sept"). "Reviewed on" prefix not used on cards. Copy is taken from the prototype verbatim; do not paraphrase.
+
+### PL-FE-07 — Design-system components: override to the standard
+The bound Castillians Design System bundle still ships older values. Build with its components, but override them to `repo/specs/ui-enhancements/UI-ENHANCEMENTS.md`. The prototype applies these overrides with injected CSS that matches on inline styles — **do not copy that CSS**; set the values on the components (props, theme tokens or a component wrapper).
+
+| DS component | Ships today | Build with |
+|---|---|---|
+| `Button` | 45px, 2px `#E5E5E5` border, 4px corners, Bricolage 16px; red primary | 40px (header / filter) or 35px (card / row / modal); 1px inset `#E5E5E5`; 12px; Bricolage 600 15 / 14px; ink primary |
+| `Input` | 50px, 2px border, 6px, Montserrat 14–16px | 40px, 1px inset `#E5E5E5` (hover `#CFCFCF`, focus `#BDBDBD`), 12px, Bricolage 500 15px; search icon inset 15px, text 41px |
+| `Select` | native select, 50px, 2px, 6px | **Not used.** Design-system dropdown only (`Dropdown.dc.html` values, UI-ENHANCEMENTS §2.3) |
+| `Card` | 2px border, 8px corners, 30px padding | 1px inset `#E5E5E5`, 12px; 30px padding (tab cards 24px) |
+| `Checkbox` | 2px border, 4px | 1px border, 4px (checkbox only keeps 4px) |
+| `Toast` | 15px corners, DS colours | Engine SuccessToast (UI-ENHANCEMENTS §4.6) |
+| `Pagination` | DS numbered pager | Arrow pager: 40px square buttons, "Page N of M" between (UI-ENHANCEMENTS §2.6) |
+| `StatusBadge`, `SkillTag` | 6px / 1px | Status chips 22px fully round; skill tags `#F8F8F8` / 1px `#EDEDED` |
+| `Avatar` | round | People round; **clients rounded squares** (~22%) |
+
+Section dividers inside cards: 1px `#EDEDED`, inset to the card padding.
 
 ### PL-FE-06 — Website footer
 Every page ends with the existing castillians.com footer, even where the prototype omits it.
@@ -220,4 +237,5 @@ Every page ends with the existing castillians.com footer, even where the prototy
 
 ## Change log
 - **2026-12-11:** Created. Sync protocol (§S) added after the Engine V1 bug analysis.
+- **2026-12-12:** PL-FE-07 added (design-system overrides). PL-FE-03: bench rating format by surface — figure only on Performance / Inbox / Alerts cards and strips; pills on Virtual Bench engineer cards, dropdowns and analytics lists.
 - **2026-12-11:** Four Jira ↔ prototype gaps resolved by replacing Jira and specs in place (pre-development: no Outdated text kept). Public profile visibility resolved (PL-BE-10a).

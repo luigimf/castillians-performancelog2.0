@@ -8,7 +8,7 @@ Backend handoff for **SD-3691**.
 
 ## 1. Endpoint
 ### `GET /api/internal/pl2/inbox?event=all|submitted_by_manager|approved_by_manager|approved_by_cx&unreadOnly=false&q=&page=1`
-- **pageSize 10** ("See more (n remaining)").
+- **pageSize 6**, arrow pager (Page N of M).
 - Source: `pl2_review_events` of kind `approved_by_manager`, `approved_by_cx`, `submitted_by_manager`, newest first.
 ```json
 { "page": 1, "pageSize": 10, "total": 37, "unread": 7,
@@ -24,10 +24,10 @@ Backend handoff for **SD-3691**.
 ```
 - `counts` respect `q` and `unreadOnly`. `changePct` per PL-BE-07, `null` when none.
 ### `POST …/inbox/{eventId}/read` · `…/unread` · `…/inbox/read-all` (respects current filter)
-Read state is **per internal user**.
+Read state is **shared across the internal team** (store `read_at` / `read_by` on the event): when one person reads an entry it is read for everyone.
 
 ## 2. Test cases
-1. Manager publishes → new unread row for every internal user.
+1. Manager publishes → one new unread row; once any internal user reads it, it is read for all.
 2. Mark all as read with `event=approved_by_manager` leaves other kinds unread.
 3. `changePct` null for an engineer's first review on that bench.
 ---
@@ -37,4 +37,5 @@ Read state is **per internal user**.
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Checked against the prototype: 6 per page with the arrow pager; read state shared across the team.
 - **2026-12-11:** Rewritten to full depth.

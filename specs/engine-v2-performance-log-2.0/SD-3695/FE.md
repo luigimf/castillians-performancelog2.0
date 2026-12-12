@@ -8,7 +8,7 @@ Angular handoff for **SD-3695**.
 
 ## 1. Filter card — two halves
 - **SEARCH** half: Engineer · Client · Virtual Bench search fields (small uppercase titles), fields fill their row.
-- **FILTER** half: Type (multi-select with Jira-style icons, `All` option, default All) · Owner (default All) · Status · Sort by — two rows of two, fields fill width.
+- **FILTER** half: Type (multi-select with Jira-style icons, `All` ticked by default) · Owner (multi-select, `All owners` default) · Status (multi-select: Open · In progress · Resolved / closed, each with its count; default Open + In progress) · Sort by (Created · Priority · Status; default Created) — two rows of two, fields fill width.
 - Inside the card under Status / Sort by, aligned with the Virtual Bench field: `Create action` (40px primary) · `Mark all as resolved` (confirm) · info tooltip.
 - Dividers respect the card padding (never edge to edge). **Container height does not change when filters change** (no jitter).
 
@@ -16,7 +16,9 @@ Angular handoff for **SD-3695**.
 - Type chip (white) + title on one line; long titles wrap.
 - Engineer: avatar, name, ★, hover card, ↗; bench name on a new line. Check-in rows show bench + client instead.
 - Client tile + Client • Bench · manager (20px avatar + name, hover card) · owner · priority · due date (`18 Sep 2026`) · status dropdown · Issue / Outcome.
-- Chevron expands Issue / Outcome detail.
+- Description, Outcome chip (derived: Improved / No change / Declined / Awaiting next review / Awaiting approval / Approved / Disregarded) and last activity ("Moved to In progress · 20 Nov 2026").
+- Disregarded rows collapse to one line with Restore for 7 days.
+- **See more** in batches of 10.
 
 ## 3. Breakpoints
 | Width | Layout |
@@ -38,4 +40,5 @@ Angular handoff for **SD-3695**.
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Checked against the prototype: filter options and defaults, sort options, derived outcome, disregarded rows, See more ×10.
 - **2026-12-11:** Rewritten to full depth.

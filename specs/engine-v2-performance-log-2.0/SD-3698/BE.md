@@ -7,7 +7,7 @@ Backend handoff for **SD-3698**.
 ---
 
 ## 1. Model — internal users
-`id, first_name, last_name, email, role ('admin'|'member'), team ('hc'|'cx'|'product'|'dev'|'ss'|'other'), invited_at, accepted_at, added_at, removed_at`
+`id, first_name, last_name, email, role ('admin'|'member'), team ('hc'|'cx'|'product'|'dev'|'ss'|'other') — labels HC Team · CX Team · Product Team · Dev Team · SS Team · Other, invited_at, accepted_at, added_at, removed_at`
 - Existing users default `team = hc`.
 - Allowed invite domains: `castillians.com`, `castilleresources.com`.
 
@@ -44,4 +44,5 @@ Users on other domains keep access. PATCH to an allowed domain updates the **log
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Team list confirmed against the prototype (six teams).
 - **2026-12-11:** Rewritten to full depth.

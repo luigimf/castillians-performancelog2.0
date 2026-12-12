@@ -11,7 +11,7 @@ Angular handoff for **SD-3679**. Display is shared with SD-3678 (`../SD-3678/FE.
 | Surface | Engineer with history | Engineer without |
 |---|---|---|
 | How it's calculated → % chips | always `80%` / `20%` | ramp value |
-| Client reviews card strips | Criteria 2.0 (if any 2.0) **and** Criteria 1.0 | Criteria 2.0 only |
+| Client reviews card lists | Criteria 2.0 (if any 2.0) **and** Criteria 1.0 · historic | Criteria 2.0 only |
 | Client reviews (i) | explains each review is scored on its own criteria, then all reviews are averaged | explains the ramp |
 | Analytics (Engineer dashboard) | 2.0 categories row, then **"Client reviews · Performance Log 1.0 (historic)"** row | 2.0 row only |
 | Skills, rated by clients (Reviews tab) | 2.0 categories, then 1.0 groups | 2.0 only |

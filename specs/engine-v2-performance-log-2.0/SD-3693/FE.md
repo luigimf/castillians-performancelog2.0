@@ -12,7 +12,7 @@ SD-3686 FE graph; engineer search dropdown beside it, options show avatar, name,
 ## 2. Rankings
 - Skill search + **Sector** dropdown (`All sectors` default) beside it.
 - Rows: rank, avatar + name (hover card on avatar / name, **no ★ beside the name**), skill `StarScore`. No email.
-- `Top performing` / `Needs improvement` toggle.
+- `Top Performing` / `Needs Improvement` toggle (arrow icons), Top Performing default.
 
 ## 3. Compare engineers
 - Up to 4; search options and selected chips show avatar, name, ★ (chip sizes = selected-column sizes).
@@ -32,4 +32,5 @@ SD-3686 FE graph; engineer search dropdown beside it, options show avatar, name,
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Toggle labels match the prototype.
 - **2026-12-11:** Rewritten to full depth.

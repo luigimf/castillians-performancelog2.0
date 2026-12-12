@@ -16,7 +16,7 @@ Depends on SD-3681, SD-3685. Consumed by SD-3689, SD-3690, SD-3693, SD-3701, SD-
 | Engineer | mean of their placements' values |
 | Bench | mean of its engineers' placement values |
 | Client | mean of its placements' values |
-| All | mean of all placements' values in scope |
+| All | mean of all placements' values in scope (equivalent to weighting each client by its engineer count, as in the prototype note) |
 
 Placement windows (PL-BE-11) bound which periods a placement contributes to. Ended benches stop at their end date; history stays.
 

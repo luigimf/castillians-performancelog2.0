@@ -49,7 +49,7 @@ The chip text comes from `eventChip` on the API; the client never maps status �
 | Dashboard | Context | Button | Review page title |
 |---|---|---|---|
 | Internal | engineer card | `Submit Review` | `Submit a performance review` |
-| Internal | form footer | `Submit` | |
+| Internal | form footer | `Submit to manager for approval` | |
 | Manager | own review | `Create Review` | `Create a performance review` |
 | Manager | review sent to them | `View & Approve Review` | `Approve a performance review` |
 | Manager | form footer, both modes | `Publish review` | |
@@ -93,4 +93,5 @@ Reached from #01 / #03 links when the review was withdrawn. Card with engineer a
 - `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §2, §3; change log 20 Nov (CTA wording), 11 Dec
 
 ## Change log
+- **2026-12-12:** Internal footer button is "Submit to manager for approval" (prototype).
 - **2026-12-11:** Rewritten to full depth.

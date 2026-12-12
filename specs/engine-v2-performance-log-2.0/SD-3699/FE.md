@@ -15,7 +15,7 @@ Search · Virtual Bench dropdown (`Client • Bench`) · Sort (A–Z default · 
 ## 3. Engineer card
 - Header: avatar, name + ★, ↗, chip row (as engineer card).
 - **Awaiting your approval** group pinned at top (pin icon, yellow-ringed cards).
-- Pending review card (one per pending review): client tile + Client / bench with bench rating under the bench name · the review's pills + score · low / declining / improving chips · last line `Submitted by <who> · <date>` · `View & Approve Review` (full width on mobile). **Horizontal layout when there is only one card.**
+- Pending review card (one per pending review): client tile + Client / bench with bench rating under the bench name (figure only: "Bench rating 4.2", PL-FE-03) · the review's pills + score · low / declining / improving chips · last line `Submitted by <who> · <date>` · `View & Approve Review` (full width on mobile). **Horizontal layout when there is only one card.**
 - Nothing pending: one card per visible bench — client, bench, bench rating, `Based on n reviews`.
 - `Create Review` disabled with tooltip when not allowed (not hidden). Viewers: hidden.
 
@@ -35,4 +35,5 @@ Search · Virtual Bench dropdown (`Client • Bench`) · Sort (A–Z default · 
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Bench rating on cards is the figure only (PL-FE-03).
 - **2026-12-11:** Rewritten to full depth.

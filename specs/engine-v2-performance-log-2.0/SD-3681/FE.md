@@ -39,17 +39,17 @@ Review-page rating buttons switch colour instantly on hover — no fade between 
 
 ## 2. Where bench ratings appear
 
-| Dashboard | Surface | Empty state |
+| Surface | Format | Empty state |
 |---|---|---|
-| Manager | Virtual Bench engineer cards (Activated tab only): pills + score + "<Bench> · Based on n reviews", after a divider | line hidden |
-| Manager | Performance cards (nothing pending): one card per visible bench | "No reviews on this bench yet" |
-| Manager / Internal | Profile Virtual Bench dropdown: rating beside each bench | option shows no rating |
-| Engineer | Performance → Analytics: one per bench | "No reviews on this bench yet" |
-| Internal | Inbox / Alerts / Actions review strips: under the bench name | hidden |
+| Manager → Virtual Bench engineer cards (Activated tab), after a 1px divider | label "Bench rating" + `RatingPills` + figure (20px); tooltip "<Bench> · Based on n reviews" | hidden |
+| Manager → Performance pending-review and bench cards, under the bench name | **figure only** (tooltip "Bench rating: from approved reviews on this Virtual Bench only. Based on n reviews.") | "No reviews on this bench yet" |
+| Internal → Inbox review strips, Alerts, Find a review, review headers | **figure only**, under the bench name | hidden |
+| Manager / Internal profile → Virtual Bench dropdown | `RatingPills` + figure beside each bench | no rating |
+| Analytics bench lists (Manager, Engineer, Internal Engineers tab, Clients bench engineers) | `RatingPills` + figure (number close to the pills) | "No reviews on this bench yet" |
 
 Never stars for a bench rating; never pills for the Trust Rating (PL-FE-03).
 
-On narrow cards (container ≤520px) the bench rating moves onto its own line as a chip under the avatar, `compact` size.
+Figure-only label: "Bench rating" Montserrat 500 12px `#787878`, figure Bricolage 700 12px ink, 6px gap. On narrow Virtual Bench cards (container ≤520px) the pills line moves onto its own line under the avatar, styled as a chip, pills scaled to fit.
 
 ---
 
@@ -70,4 +70,5 @@ On narrow cards (container ≤520px) the bench rating moves onto its own line as
 - `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a; change log 25 Nov, 3 Dec
 
 ## Change log
+- **2026-12-12:** Format by surface, checked against the prototype: figure only on Manager Performance cards, Inbox strips, Alerts, Find a review and review headers; pills on Virtual Bench engineer cards, dropdowns and analytics lists.
 - **2026-12-11:** Rewritten to full depth.

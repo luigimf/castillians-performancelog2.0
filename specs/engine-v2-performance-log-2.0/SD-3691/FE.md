@@ -14,12 +14,12 @@ Angular handoff for **SD-3691**.
 ## 2. Row
 - 40px avatar vertically centred on the name line; avatar and name open the engineer hover card (PL-FE-04); name + ★ + ↗ (opens profile, new tab) + unread dot.
 - **Review card** full row width under the name line:
-  - Row 1 (one line, no wrap): client tile 32px + client / bench with **bench rating under the bench name** · manager 22px avatar + name (manager hover card) · date · event chip · review pills + score + change chip (`+5%`, tooltip `Change from the previous review on this bench`). 1px `#E5E5E5` dividers between groups.
+  - Row 1 (one line, no wrap): client tile 32px + client / bench with **bench rating under the bench name (figure only: "Bench rating 4.2", PL-FE-03)** · manager 22px avatar + name (manager hover card) · date · event chip · review pills + score + change chip (`+5%`, tooltip `Change from the previous review on this bench`). 1px `#E5E5E5` dividers between groups.
   - Row 2 under a 1px divider: low / declining / improving flag chips.
   - Card padding 16 × 18px.
 - `Mark as read` / `Mark as unread` 35px.
 - When the **row's own width < 520px** (container query): row 1 becomes two lines, dividers hidden.
-- `See more (n remaining)` 35px tertiary, batches of 10.
+- Arrow pager under the list: `Showing x–y of n` + 40px previous / `Page N of M` / 40px next (UI-ENHANCEMENTS §2.6), **6 per page**.
 
 ## 3. States
 Empty: `No reviews yet` / `No unread reviews` per filter (prototype copy). Loading: 3 skeleton rows.
@@ -37,4 +37,6 @@ Empty: `No reviews yet` / `No unread reviews` per filter (prototype copy). Loadi
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Pagination corrected to the prototype: 6 per page, arrow pager.
+- **2026-12-12:** Bench rating on cards is the figure only (PL-FE-03).
 - **2026-12-11:** Rewritten to full depth.

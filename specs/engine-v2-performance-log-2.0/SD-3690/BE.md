@@ -19,7 +19,8 @@ Benches (`id, name, rating, engineerCount, ended`), series via SD-3686 (`scope=c
 ### `POST /api/internal/pl2/alerts/{alertId}/ignore` — dismisses the driver for everyone (driver-level, not per user).
 
 ## 2. Rules
-- Drivers = open low / recurring / declining alerts on the client (SD-3683), newest first.
+- Drivers ("Why") = criteria declining (latest vs previous review) or rated 1–2 on consecutive reviews, per active bench, grouped by criterion, most engineers first. Top Performers clients show improving criteria instead. Empty copy: "No engineer on this client has a declining or low criterion on their latest review." / "No reviews have been approved on this client's benches yet."
+- Response column = owners and status of the client's active CX actions.
 - Action → SD-3684 create (prefilled); Review → opens the review.
 ---
 
@@ -28,4 +29,5 @@ Benches (`id, name, rating, engineerCount, ended`), series via SD-3686 (`scope=c
 - Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-12:** Drivers definition corrected to the prototype.
 - **2026-12-11:** Rewritten to full depth.

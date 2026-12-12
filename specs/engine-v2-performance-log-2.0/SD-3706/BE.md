@@ -7,7 +7,7 @@ Backend handoff for **SD-3706**.
 ---
 
 Existing account endpoints. Additions:
-- `POST /api/manager/me/password` `{ current, next }` — current verified server-side (`422 current_incorrect`); next ≥8 chars with a letter and a number (`422 password_weak`). On success: replace the stored password, **sign out other sessions**, send #10.
+- `POST /api/manager/me/password` `{ current, next }` — current verified server-side (`422 current_incorrect`); next ≥8 chars with a letter and a number (`422 password_weak`), different from current (`422 password_same`). On success: replace the stored password, **sign out other sessions**, send #10.
 - `DELETE /api/manager/me` `{ reason }` — reason required (`422 reason_required`), one of the 4 prototype reasons.
 - Profile picture: same upload / crop / delete behaviour as today.
 ---

@@ -23,7 +23,9 @@ Depends on SD-3683. Consumed by SD-3690, SD-3694, SD-3695, SD-3716.
 | `owner_id` | FK → internal user | |
 | `priority` | enum | `high` · `medium` · `low` |
 | `status` | enum | `open` · `in_progress` · `resolved` · `disregarded` |
-| `issue`, `outcome` | text, ≤500 | |
+| `text` | text, required | the action description |
+| `baseline_value` | smallint, nullable | criterion rating on the latest review at creation (Rating actions) |
+| `disregarded_at` | timestamptz, nullable | |
 | `created_by`, `created_at`, `updated_at`, `resolved_at` | | |
 
 ### Criterion slot by type
@@ -42,6 +44,10 @@ Only the manager whose review raised it: the latest approved / pending review on
 - One **open or in-progress** action per (type, engineer, bench, criterion). Creating a second → `409 action_exists` with the existing id; the UI switches the button to **Edit action**.
 - `approval` actions auto-set `outcome: "Approved"` and `status: resolved` when the review is approved; `disregarded` when withdrawn.
 - Status changes are free between all four values; `resolved_at` set on entering `resolved`, cleared on leaving.
+- **Outcome is derived, never entered** (shown for active and resolved actions): Rating actions compare the criterion on the first approved 2.0 review dated after `created_at` with `baseline_value` → `Improved` / `No change` / `Declined`, or `Awaiting next review`. Approval → `Awaiting approval` / `Approved`. Check-in → `Awaiting next check-in` / `Resolved`. Disregarded → `Disregarded`.
+- **Disregarded** actions collapse to one line, stay restorable for **7 days** from `disregarded_at`, then drop out of the log. They are not measured and free the criterion for a new action.
+- Every change writes a "last activity" entry (Created · Moved to <status> · Marked as resolved · Disregarded · Reassigned to <name> · Edited) with timestamp.
+- Never shown on the Manager dashboard.
 - **Mark all as resolved**: resolves every action matching the current filters that is `open` or `in_progress`. Requires confirm in UI; returns the count.
 - Reassigning `owner_id` to someone other than the editor sends **#07** (SD-3716). Creating for someone else also sends #07.
 
@@ -49,8 +55,8 @@ Only the manager whose review raised it: the latest approved / pending review on
 
 ## 3. Endpoints
 
-### `GET /api/internal/pl2/actions?type=rating,approval&owner=all|{id}&status=open,in_progress&q=&engineer=&client=&bench=&sort=due|priority|created&page=1`
-Multi-value `type` and `status`. `q` matches engineer, client, bench, title.
+### `GET /api/internal/pl2/actions?type=rating,approval&owner=all|{id},{id}&status=open,in_progress,closed&engineer=&client=&bench=&sort=created|priority|status&limit=10&offset=0`
+Multi-value `type`, `owner` and `status` (status buckets: open · in_progress · closed = resolved + disregarded; default open + in_progress). Sort: `created` (newest first, default) · `priority` (High → Low, then newest) · `status` (Open → In progress → Resolved → Disregarded, then newest). **Batches of 10** ("See more").
 ```json
 { "page": 1, "pageSize": 20, "total": 31,
   "items": [ { "id": "ac-1", "type": "rating", "title": "Follow up on communication with Elena",
@@ -60,7 +66,7 @@ Multi-value `type` and `status`. `q` matches engineer, client, bench, title.
                "issueChip": { "label": "2", "band": 2 },
                "manager": { "name": "Elena Kovač", "avatarUrl": "…", "email": "…", "phone": "…" },
                "owner": { "id": "u-3", "name": "Sara Vella" },
-               "priority": "high", "status": "in_progress", "issue": "…", "outcome": "…",
+               "priority": "high", "status": "in_progress", "text": "…", "outcome": "Awaiting next review", "lastActivity": { "label": "Moved to In progress", "at": "2026-11-20" },
                "createdAt": "2026-11-18" } ] }
 ```
 
@@ -82,4 +88,5 @@ Validation (§G3 order): required `type`, `client`, `bench`, `title`, `owner`, `
 - `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §2 Actions; change log 25 Nov
 
 ## Change log
+- **2026-12-12:** Checked against the prototype: description field (not issue / outcome inputs); outcome derived; disregarded 7-day window; sort Created / Priority / Status; status buckets incl. Resolved / closed; See more ×10; owner multi-select.
 - **2026-12-11:** Rewritten to full depth.
