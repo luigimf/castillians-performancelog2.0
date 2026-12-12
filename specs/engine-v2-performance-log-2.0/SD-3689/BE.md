@@ -2,7 +2,7 @@
 
 Backend handoff for **SD-3689**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -46,7 +46,7 @@ Engineers by attention level (overview): worst across active benches, latest vs 
 
 ## Reference
 - Jira: SD-3689 · Brief: PL-BE-10, PL-FE-01, PL-FE-02
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Severity model corrected to the prototype (Critical / High / Watch from the client rating trend, not alerts).

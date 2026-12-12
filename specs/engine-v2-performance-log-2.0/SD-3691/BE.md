@@ -2,7 +2,7 @@
 
 Backend handoff for **SD-3691**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -34,7 +34,7 @@ Read state is **shared across the internal team** (store `read_at` / `read_by` o
 
 ## Reference
 - Jira: SD-3691 · Brief: PL-BE-07, PL-BE-08
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Checked against the prototype: 6 per page with the arrow pager; read state shared across the team.

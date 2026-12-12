@@ -2,7 +2,7 @@
 
 Angular / email handoff for **SD-3714**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform BE-30 (email CTAs) and §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform BE-30 (email CTAs) and §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -17,7 +17,7 @@ Templates `perflog/emails/02-*.html`, `06-*.html`.
 
 ## Reference
 - Jira: SD-3714 · Brief: PL-FE-01, PL-FE-02
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/emails.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/emails.html`
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

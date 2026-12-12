@@ -2,7 +2,7 @@
 
 Angular handoff for **SD-3689**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -31,7 +31,7 @@ Empty view: copy from prototype per view. Loading: 6 skeleton cards.
 
 ## Reference
 - Jira: SD-3689 · Brief: PL-FE-01, PL-FE-02, PL-FE-03
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

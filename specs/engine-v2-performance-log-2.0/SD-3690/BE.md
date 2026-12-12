@@ -2,7 +2,7 @@
 
 Backend handoff for **SD-3690**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -26,7 +26,7 @@ Benches (`id, name, rating, engineerCount, ended`), series via SD-3686 (`scope=c
 
 ## Reference
 - Jira: SD-3690 · Brief: PL-BE-10, PL-FE-01, PL-FE-02
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Drivers definition corrected to the prototype.

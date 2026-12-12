@@ -2,7 +2,7 @@
 
 Backend handoff for **SD-3701**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -11,7 +11,7 @@ Uses SD-3686 series with Manager scope (PL-BE-10): `scope=all` = all visible ben
 
 ## Reference
 - Jira: SD-3701 · Brief: PL-BE-08, PL-BE-10
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

@@ -53,7 +53,7 @@ visibleBenchIds(account): Set<BenchId> {
 
 ## Reference
 - Jira: SD-3685 · Brief: PL-BE-10, PL-BE-10a · Prototype: `myClients()`, `myBenches(e)`, `visibleBenches(e)`; personas Rachel Ortiz, James Whitmore
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §3a
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §3a
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

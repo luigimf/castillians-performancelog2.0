@@ -1,10 +1,10 @@
 # Engine V2: Performance Log 2.0 — Jira plan (draft for review)
 
-Status: **created in Jira 11 Dec** — keys in `JIRA-KEYS.md` (epics SD-3674 core logic, SD-3675 Platform Engine enhancements; stories SD-3676 – SD-3720). Rebuilt 11 Dec from `HANDOFF-LOG.md`, `UI-ENHANCEMENTS.md` and `ENGINE-UI-WORK-ITEM.md`.
+Status: **created in Jira 11 Dec** — keys in `JIRA-KEYS.md` (epics SD-3674 core logic, SD-3675 Platform Engine enhancements; stories SD-3676 – SD-3720). Rebuilt 11 Dec from `HANDOFF-LOG.md`, `UI-STANDARD.md` and `ENGINE-UI-WORK-ITEM.md`.
 
 - **Release:** one release, **"Engine V2: Performance Log 2.0"**; every story below is tagged with it.
 - **Assignee:** Patrick Udochukwu. Story format as SD-3453 / SD-3455 / SD-3464 / SD-3465.
-- **Spec folders:** `repo/specs/<dashboard>/<SD-key>/FE.md` + `BE.md`, named by key only.
+- **Spec folders:** `specs/<dashboard>/<SD-key>/FE.md` + `BE.md`, named by key only.
 - Work Log changes brought into V2 (Hours type, calendar-month billing, report columns) are already covered by **SD-3665** and **SD-3670**: referenced, not duplicated.
 
 ## A. Core logic and data — new epic SD-3674 "Performance Log 2.0 — Core logic"

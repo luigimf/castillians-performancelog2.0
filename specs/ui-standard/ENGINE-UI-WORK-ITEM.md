@@ -1,7 +1,7 @@
 # Work item (to raise): Platform Engine UI enhancements from the Performance Log 2.0 build
 
 **Status:** to be raised in Jira with the Engine V2 stories (group F — Changes to existing platform pages). Not created yet.
-**Source of truth:** `UI-ENHANCEMENTS.md` (this folder) — sections 1–17 describe each standard; this file lists what changes on the **existing Engine pages** so nothing is missed.
+**Source of truth:** `UI-STANDARD.md` (this folder) — sections 1–17 describe each standard; this file lists what changes on the **existing Engine pages** so nothing is missed.
 **Prototype:** `Engine V2: Performance Log 2.0.dc.html` (shell) embedding `Engine V2 - Platform Pages.dc.html`. Every change below is visible there.
 
 ## User goal
@@ -31,7 +31,7 @@ All modals on these pages.
 11. **Channel & Billing:** "Download a Report" sits on the search row, right of the search bar, same 40px height.
 12. **Manager → Virtual Benches header:** intro text wraps (no fixed width); title matches the Performance page.
 13. **Manager → bench page:** member role selects and remove (×) are 35px, matching Add an existing member / Invite a new member; Need help? and Change capacity plan are 40px.
-14. **Manager → bench page engineer cards / Engineer Finder:** Trust Rating star + standard chip row; Activated cards add the bench rating (see UI-ENHANCEMENTS §14).
+14. **Manager → bench page engineer cards / Engineer Finder:** Trust Rating star + standard chip row; Activated cards add the bench rating (see UI-STANDARD §14).
 15. **Side panel:** pages not rebuilt (Vetting, Managers & Clients, and any future item) open their existing live page.
 
 **Responsive (≤1024 / ≤760 / ≤640 / ≤600px)**
@@ -53,8 +53,8 @@ UI only — no data, API or permission changes. Route and permissions of every p
 Design-system dropdown (`Dropdown.dc.html`) and the shared info icon asset.
 
 ## Reference
-- `repo/specs/ui-enhancements/UI-ENHANCEMENTS.md` (standards + dated change log)
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §1, §1a (navigation, responsive rules)
+- `specs/ui-standard/UI-STANDARD.md` (standards + dated change log)
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §1, §1a (navigation, responsive rules)
 - Prototype: Internal / Manager side panel → each page above, at desktop, tablet and mobile widths.
 
-- **2026-12-12:** Design-system components (Button, Input, Card, Checkbox, Toast, Pagination, StatusBadge, Avatar) are overridden to the standard — see `repo/specs/engine-v2-performance-log-2.0/ENGINEERING-BRIEF.md` PL-FE-07. Section dividers 1px `#EDEDED`.
+- **2026-12-12:** Design-system components (Button, Input, Card, Checkbox, Toast, Pagination, StatusBadge, Avatar) are overridden to the standard — see `specs/engine-v2-performance-log-2.0/ENGINEERING-BRIEF.md` PL-FE-07. Section dividers 1px `#EDEDED`.

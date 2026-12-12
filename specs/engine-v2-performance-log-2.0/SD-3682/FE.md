@@ -60,7 +60,7 @@ Possessive: `James'` for names ending in s, else `Aham's`.
 
 ## Reference
 - Jira: SD-3682 · Brief: PL-FE-03
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §4a; change log 3 Dec
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §4a; change log 3 Dec
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

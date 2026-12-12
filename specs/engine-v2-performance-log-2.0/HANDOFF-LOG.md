@@ -1,8 +1,8 @@
 # Performance Log 2.0 — handoff log
 
-Running record of every design and logic decision in the **Performance Log 2.0** prototype (`Performance Log 2.0.dc.html`; bundle `repo/prototype/performance-log-2.0/index.html`). It is the source for the FE/BE specs written at handoff. Newest entries at the top of the change log; the sections above it describe the current state.
+Running record of every design and logic decision in the **Performance Log 2.0** prototype (design page "Engine V2: Performance Log 2.0"; bundle `prototype/engine-v2-performance-log-2.0/index.html`). It is the source for the FE/BE specs written at handoff. Newest entries at the top of the change log; the sections above it describe the current state.
 
-Cross-cutting UI standards (field/button heights, chips, avatars, spacing) are also logged in `repo/specs/ui-enhancements/UI-ENHANCEMENTS.md`.
+Cross-cutting UI standards (field/button heights, chips, avatars, spacing) are also logged in `specs/ui-standard/UI-STANDARD.md`.
 
 ---
 
@@ -109,7 +109,7 @@ Applies to **every** Manager-dashboard surface: Performance page engineer list +
 
 **BE:** enforce server-side on every endpoint (list, profile, reviews, analytics aggregates, search). Never send out-of-scope benches/reviews to the client and filter in the UI. Channel lineage comes from the existing Channel & Billing data (parent → child); resolve "below" transitively.
 
-**Prototype reference:** `myClients()`, `myBenches(e)`, `visibleBenches(e)`, Analytics `maAll` in `Performance Log 2.0.dc.html`. Sample data: lineages Amazon → TD SYNNEX, Dell → Insight; Admins Rachel Ortiz (Amazon), James Whitmore (TD SYNNEX).
+**Prototype reference:** `myClients()`, `myBenches(e)`, `visibleBenches(e)`, Analytics `maAll` in the prototype (`prototype/engine-v2-performance-log-2.0/index.html`). Sample data: lineages Amazon → TD SYNNEX, Dell → Insight; Admins Rachel Ortiz (Amazon), James Whitmore (TD SYNNEX).
 
 ## 4. Engineer profile / Engineer dashboard
 - Tabs: References · Performance Reviews (Skills Overview content folded into both). Performance card after the header (overall rating chart, bench rows, rating by criteria).
@@ -145,7 +145,7 @@ Vetting References tab and "skills, rated by references" show on all three surfa
 
 **BE:** profile endpoint returns Trust Rating, reference skill averages (per vertical) and client skill averages (2.0 per sector, 1.0 per vertical) as separate collections, already scoped to the viewer. Public endpoint returns only approved reviews on benches the engineer has left.
 
-**Prototype reference:** `Performance Log 2.0.dc.html` → Internal / Manager → Performance → any engineer → profile (`profTab`, `skRef`, `skPerf`).
+**Prototype reference:** `prototype/engine-v2-performance-log-2.0/index.html` → Internal / Manager → Performance → any engineer → profile (`profTab`, `skRef`, `skPerf`).
 
 ## 5. Rating logic
 - Vetting 2.0 scale 1–5; ratings 1–3 raise an alert for CX follow-up ("Action Required").
@@ -223,7 +223,7 @@ Stars always mean overall trust; pills always mean progress on a bench. Never sh
 - **Team** (label only, no effect on permissions): HC Team · CX Team · Product Team. Shown as a table column and a modal field. BE: existing users have no team on file, so all default to **HC Team**.
 
 ## 7. Email notifications
-Page: `Performance Log 2.0 Email Notifications.dc.html` (templates in `perflog/emails/`). #08 is sent automatically every Monday; everything else is triggered by an action. Manager reminders are always sent by the Castillians team. Engineers receive no Performance Log emails.
+Page: design page "Emails for Performance Log 2.0", bundled to `prototype/engine-v2-performance-log-2.0/emails.html`. #08 is sent automatically every Monday; everything else is triggered by an action. Manager reminders are always sent by the Castillians team. Engineers receive no Performance Log emails.
 
 | # | Email | To | Trigger |
 |---|---|---|---|
@@ -255,7 +255,8 @@ All tooltips: white, 1px `--gray-150`, radius 12, `0 8px 30px rgba(0,0,0,.10)`, 
 ---
 
 ## Change log
-- **2026-12-12:** Prototype ↔ Jira ↔ spec audit complete (45 / 45). Results and every fix in `repo/specs/engine-v2-performance-log-2.0/AUDIT-2026-12-12.md`.
+- **2026-12-12:** References updated to the current prototype and email bundles (`prototype/engine-v2-performance-log-2.0/`).
+- **2026-12-12:** Prototype ↔ Jira ↔ spec audit complete (45 / 45). Results and every fix in `specs/engine-v2-performance-log-2.0/_admin/AUDIT-2026-12-12.md`.
 - **2026-12-12:** Emails: #03 notice → "Please review and approve within 14 days…" (no auto-approval wording); #07 due date removed. Templates and embedded preview updated.
 - **2026-12-12:** 45px → 40px sweep (V2 + V3, Performance Log and Platform Pages); action modal buttons 35px. SD-3704 / SD-3719 specs and UI standard updated.
 - **2026-12-12:** Jira SD-3681, SD-3691, SD-3699, SD-3703 aligned with the prototype on bench-rating format (figure only on Performance / Inbox / Alerts; pills on Virtual Bench cards, dropdowns, analytics). Replaced in place (pre-development).

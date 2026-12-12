@@ -1,8 +1,8 @@
 # Jira path update — COMPLETE (2026-12-11)
 
 All 45 stories (SD-3676 – SD-3720) reference:
-- **Spec:** `repo/specs/engine-v2-performance-log-2.0/<KEY>/FE.md` · `BE.md`
-- **Prototype:** `repo/prototype/engine-v2-performance-log-2.0/index.html` (emails: `emails.html`) → screen
+- **Spec:** `specs/engine-v2-performance-log-2.0/<KEY>/FE.md` · `BE.md`
+- **Prototype:** `prototype/engine-v2-performance-log-2.0/index.html` (emails: `emails.html`) → screen
 - Living docs by full path; dependencies by key only.
 
 All: priority Highest, label P1, release "Engine V2: Performance Log 2.0" (10436), assignee Patrick Udochukwu.

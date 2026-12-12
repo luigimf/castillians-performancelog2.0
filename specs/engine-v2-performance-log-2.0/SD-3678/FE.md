@@ -73,7 +73,7 @@ No accordions, no bars, no "Rating by category" section (category overalls live 
 
 | Open | State | Compare |
 |---|---|---|
-| Engineer dashboard → any tab → How it's calculated | **Paolo Torres** | Ramp %, 2.0 strip only |
+| Engineer dashboard → any tab → How it's calculated | **Paolo Torres** | Ramp %, Criteria 2.0 list only |
 | same | **Aham Dean** | 80 / 20, Criteria 2.0 and 1.0 · historic lists |
 | same | **References only** | Note card, no Client reviews card |
 | Internal → Inbox, Performance Log; Manager → Performance; Engineer Finder | any | Star size, colour, gap to name, null case |
@@ -84,7 +84,7 @@ No accordions, no bars, no "Rating by category" section (category overalls live 
 
 ## Reference
 - Jira: SD-3678, SD-3679 · Brief: PL-BE-03, PL-BE-04, PL-FE-03
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a; change log 2–3 Dec
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5a; change log 2–3 Dec
 
 ## Change log
 - **2026-12-12:** Modal section rewritten from the prototype: weight lists (not bars), card headers with weight pill, exact tooltip and note copy.

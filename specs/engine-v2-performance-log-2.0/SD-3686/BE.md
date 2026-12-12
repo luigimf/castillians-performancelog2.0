@@ -53,7 +53,7 @@ Placement windows (PL-BE-11) bound which periods a placement contributes to. End
 
 ## Reference
 - Jira: SD-3686 · Brief: PL-BE-05, PL-BE-10, PL-BE-11
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §6
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §6
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

@@ -2,7 +2,7 @@
 
 Backend specification for **SD-3676**. The 2.0 criteria set, its weights, how a review is scored, and how the 1.0 criteria (references + historic Performance Log) are kept separate.
 
-> **`PL-BE-nn` / `PL-FE-nn` are numbered rules in `../ENGINEERING-BRIEF.md`** (this release). `BE-nn` and §G are in `repo/specs/ENGINEERING-BRIEF.md` (platform).
+> **`PL-BE-nn` / `PL-FE-nn` are numbered rules in `../ENGINEERING-BRIEF.md`** (this release). `BE-nn` and §G are in `specs/PLATFORM-BRIEF.md` (platform).
 
 Depends on nothing. Blocks SD-3677, SD-3678, SD-3679, SD-3681, SD-3682.
 
@@ -148,8 +148,8 @@ Validation order per §G3: auth → scope → shape → business rules.
 
 ## Reference
 - Jira: SD-3676 · Brief: PL-BE-01, PL-BE-02, PL-BE-06, PL-BE-11
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html` → Internal → Engineers → Create Review (form), any profile → Performance card (category figures)
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 20 Nov (consistency audit), 25 Nov (1.0 in tools)
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal → Engineers → Create Review (form), any profile → Performance card (category figures)
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 20 Nov (consistency audit), 25 Nov (1.0 in tools)
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

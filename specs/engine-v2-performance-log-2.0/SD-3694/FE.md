@@ -2,7 +2,7 @@
 
 Angular handoff for **SD-3694**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -46,7 +46,7 @@ Card padding matches the Engineers tab.
 
 ## Reference
 - Jira: SD-3694 · Brief: PL-FE-01, PL-FE-02, PL-FE-04
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Checked against the prototype: tab order and names, categorised search, Received dropdown, Show dismissed / Restore all, no Unread-only, check-in alert has no View client, See more ×10, shared state.

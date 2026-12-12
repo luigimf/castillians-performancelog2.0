@@ -112,7 +112,7 @@ The breakdown for the "How it's calculated" modal (PL-BE-04).
 ## Reference
 - Jira: SD-3678 · Brief: PL-BE-03, PL-BE-04, PL-BE-05
 - Prototype: `trustFor` in the source file; persona **Paolo Torres** (ramp) and **References only** (w = 0)
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a (A)
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5a (A)
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.
