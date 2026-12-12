@@ -2,10 +2,10 @@
 
 Release **Engine V2: Performance Log 2.0** (Jira version 10436). Stories SD-3676 – SD-3720, one folder each in this directory (`FE.md` + `BE.md`).
 
-> **`PL-BE-nn` / `PL-FE-nn` are numbered rules in this file.** Story specs cite them instead of restating them. Platform-wide interaction patterns (pagination contract, empty / loading / error states, validation order, concurrency, money and dates) are **§G of `repo/specs/ENGINEERING-BRIEF.md`** and apply unchanged.
+> **`PL-BE-nn` / `PL-FE-nn` are numbered rules in this file.** Story specs cite them instead of restating them. Platform-wide interaction patterns (pagination contract, empty / loading / error states, validation order, concurrency, money and dates) are **§G of `specs/PLATFORM-BRIEF.md`** and apply unchanged.
 
-**Prototype:** `repo/prototype/engine-v2-performance-log-2.0/index.html` (emails: `emails.html`). Source file in the design project: `Engine V2: Performance Log 2.0.dc.html`.
-**Living docs:** `repo/specs/performance-log-2.0/HANDOFF-LOG.md` (current state + dated change log) · `repo/specs/ui-enhancements/UI-ENHANCEMENTS.md` (UI standards).
+**Prototype:** `prototype/engine-v2-performance-log-2.0/index.html` (emails: `emails.html`). Source file in the design project: `Engine V2: Performance Log 2.0.dc.html`.
+**Living docs:** `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` (current state + dated change log) · `specs/ui-standard/UI-STANDARD.md` (UI standards).
 
 ---
 
@@ -26,7 +26,7 @@ No chip, note, divider, icon, tooltip, empty-state line or label is built unless
 Every `FE.md` ends with a **Prototype parity** table: the screens to open, the state to put them in, and the exact values to compare. QA signs a story off against that table, at every breakpoint listed in PL-FE-02.
 
 ### PL-S4 — Change control (design side)
-Any change made to the prototype after handoff is, in the same change: (a) re-bundled to `repo/prototype/engine-v2-performance-log-2.0/`, (b) written into the affected `FE.md` / `BE.md` with a dated change-log line, (c) logged in `HANDOFF-LOG.md`, (d) if criteria changed, the Jira story is updated and moved back to **To Do** with a comment saying what changed. A prototype change without (b)–(d) is not a change.
+Any change made to the prototype after handoff is, in the same change: (a) re-bundled to `prototype/engine-v2-performance-log-2.0/`, (b) written into the affected `FE.md` / `BE.md` with a dated change-log line, (c) logged in `HANDOFF-LOG.md`, (d) if criteria changed, the Jira story is updated and moved back to **To Do** with a comment saying what changed. A prototype change without (b)–(d) is not a change.
 
 **Before development starts** (now): criteria and specs are **replaced in place** with the current version — no "Outdated" text is kept. **Once a story is in progress:** the old criterion is kept as *Outdated on <date>* beside the new one, per the Jira conventions.
 
@@ -172,7 +172,7 @@ Only **#08 Weekly summary** is scheduled (Mondays 08:00 Europe/Malta (CET/CEST),
 
 # B. Frontend rules
 
-### PL-FE-01 — Visual standards (from `UI-ENHANCEMENTS.md`)
+### PL-FE-01 — Visual standards (from `UI-STANDARD.md`)
 - Cards, fields, buttons: **1px `#E5E5E5` inset stroke, 12px radius**. Page background `#F9F9FB`.
 - Buttons: page-header / filter-row actions **40px**; card / row / modal actions **35px**, `padding 0 12px`, Bricolage 600 14px, fill `#F8F8F8`, hover `#F2F2F2`; primary = ink fill, white text.
 - Fields and dropdown triggers 40px, `padding 0 14px`, Bricolage 500 15px. Every dropdown is the design-system dropdown — **no native `<select>`**; closes on outside click.
@@ -202,17 +202,17 @@ Overall skill averages (rated by references / clients, Rankings, Compare) are **
 en-GB, 3-letter month: `18 Sep 2026` (never "Sept"). "Reviewed on" prefix not used on cards. Copy is taken from the prototype verbatim; do not paraphrase.
 
 ### PL-FE-07 — Design-system components: override to the standard
-The bound Castillians Design System bundle still ships older values. Build with its components, but override them to `repo/specs/ui-enhancements/UI-ENHANCEMENTS.md`. The prototype applies these overrides with injected CSS that matches on inline styles — **do not copy that CSS**; set the values on the components (props, theme tokens or a component wrapper).
+The bound Castillians Design System bundle still ships older values. Build with its components, but override them to `specs/ui-standard/UI-STANDARD.md`. The prototype applies these overrides with injected CSS that matches on inline styles — **do not copy that CSS**; set the values on the components (props, theme tokens or a component wrapper).
 
 | DS component | Ships today | Build with |
 |---|---|---|
 | `Button` | 45px, 2px `#E5E5E5` border, 4px corners, Bricolage 16px; red primary | 40px (header / filter) or 35px (card / row / modal); 1px inset `#E5E5E5`; 12px; Bricolage 600 15 / 14px; ink primary |
 | `Input` | 50px, 2px border, 6px, Montserrat 14–16px | 40px, 1px inset `#E5E5E5` (hover `#CFCFCF`, focus `#BDBDBD`), 12px, Bricolage 500 15px; search icon inset 15px, text 41px |
-| `Select` | native select, 50px, 2px, 6px | **Not used.** Design-system dropdown only (`Dropdown.dc.html` values, UI-ENHANCEMENTS §2.3) |
+| `Select` | native select, 50px, 2px, 6px | **Not used.** Design-system dropdown only (`Dropdown.dc.html` values, UI-STANDARD §2.3) |
 | `Card` | 2px border, 8px corners, 30px padding | 1px inset `#E5E5E5`, 12px; 30px padding (tab cards 24px) |
 | `Checkbox` | 2px border, 4px | 1px border, 4px (checkbox only keeps 4px) |
-| `Toast` | 15px corners, DS colours | Engine SuccessToast (UI-ENHANCEMENTS §4.6) |
-| `Pagination` | DS numbered pager | Arrow pager: 40px square buttons, "Page N of M" between (UI-ENHANCEMENTS §2.6) |
+| `Toast` | 15px corners, DS colours | Engine SuccessToast (UI-STANDARD §4.6) |
+| `Pagination` | DS numbered pager | Arrow pager: 40px square buttons, "Page N of M" between (UI-STANDARD §2.6) |
 | `StatusBadge`, `SkillTag` | 6px / 1px | Status chips 22px fully round; skill tags `#F8F8F8` / 1px `#EDEDED` |
 | `Avatar` | round | People round; **clients rounded squares** (~22%) |
 

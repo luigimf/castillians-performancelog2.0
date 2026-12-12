@@ -3,9 +3,9 @@
 The current UI standard for every dashboard (Internal, Manager, Engineer) and every Platform Engine page. It came out of the **Performance Log 2.0** build and is shipped to existing Engine pages through **SD-3719** (`ENGINE-UI-WORK-ITEM.md`).
 
 - **This document holds current values only.** When a value changes, edit it in place and add a dated line to the change log at the end. Nothing below is outdated.
-- **Visual reference:** `UI Component Reference.dc.html` (bundled to `repo/specs/ui-enhancements/component-reference.html`) shows every component below, live, with its values. Read values off the page; if it and this document disagree, raise it.
-- **Reference build:** `Engine V2: Performance Log 2.0.dc.html` (prototype, bundled to `repo/prototype/engine-v2-performance-log-2.0/`).
-- **Bound design system:** the Castillians Design System bundle still ships the older values (2px borders, 4–8px corners, 45–50px controls). Where they differ, **this standard wins** and the component is overridden — the override table is PL-FE-07 in `repo/specs/engine-v2-performance-log-2.0/ENGINEERING-BRIEF.md`.
+- **Visual reference:** `UI Component Reference.dc.html` (bundled to `specs/ui-standard/component-reference.html`) shows every component below, live, with its values. Read values off the page; if it and this document disagree, raise it.
+- **Reference build:** `Engine V2: Performance Log 2.0.dc.html` (prototype, bundled to `prototype/engine-v2-performance-log-2.0/`).
+- **Bound design system:** the Castillians Design System bundle still ships the older values (2px borders, 4–8px corners, 45–50px controls). Where they differ, **this standard wins** and the component is overridden — the override table is PL-FE-07 in `specs/engine-v2-performance-log-2.0/ENGINEERING-BRIEF.md`.
 - Each section ends with **Engine today**: what changes on existing pages.
 
 ---

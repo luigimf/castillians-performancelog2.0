@@ -2,7 +2,7 @@
 
 Angular handoff for **SD-3704**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -31,7 +31,7 @@ Angular handoff for **SD-3704**.
 
 ## Reference
 - Jira: SD-3704 · Brief: PL-FE-01, PL-FE-02
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Time zone labels and country picker label recorded from the prototype; search controls moved from 45px to 40px in the prototype (product decision).

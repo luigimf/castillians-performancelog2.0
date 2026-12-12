@@ -67,7 +67,7 @@ Figure-only label: "Bench rating" Montserrat 500 12px `#787878`, figure Bricolag
 
 ## Reference
 - Jira: SD-3681 · Brief: PL-BE-05, PL-BE-06, PL-FE-03
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a; change log 25 Nov, 3 Dec
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5a; change log 25 Nov, 3 Dec
 
 ## Change log
 - **2026-12-12:** Format by surface, checked against the prototype: figure only on Manager Performance cards, Inbox strips, Alerts, Find a review and review headers; pills on Virtual Bench engineer cards, dropdowns and analytics lists.

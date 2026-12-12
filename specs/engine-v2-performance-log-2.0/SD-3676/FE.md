@@ -101,8 +101,8 @@ export interface Group10Block extends RatedValue {
 
 ## Reference
 - Jira: SD-3676 · Brief: PL-FE-03, PL-FE-05, PL-BE-01, PL-BE-02
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 25–26 Nov
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 25–26 Nov
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

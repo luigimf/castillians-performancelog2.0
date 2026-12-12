@@ -2,7 +2,7 @@
 
 Backend handoff for **SD-3708**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform BE-30 (email CTAs) and §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform BE-30 (email CTAs) and §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -11,7 +11,7 @@ SD-3686 series with `scope=engineer` (own placements). Bench rows from SD-3681. 
 
 ## Reference
 - Jira: SD-3708 · Brief: PL-BE-06, PL-BE-09, PL-BE-12, PL-BE-13
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

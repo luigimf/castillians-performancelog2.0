@@ -2,7 +2,7 @@
 
 Angular / email handoff for **SD-3711**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform BE-30 (email CTAs) and §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform BE-30 (email CTAs) and §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -16,7 +16,7 @@ Personas Aham Dean, Paolo Torres, References only — see SD-3678 FE §6.
 
 ## Reference
 - Jira: SD-3711 · Brief: PL-FE-03, PL-FE-05
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Pointer wording: weight lists, not strips (SD-3678 FE §4).

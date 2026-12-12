@@ -2,7 +2,7 @@
 
 Backend handoff for **SD-3694**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -16,7 +16,7 @@ Uses SD-3683 endpoints (list, counts, pin, unpin, dismiss, read, dismiss-all) an
 
 ## Reference
 - Jira: SD-3694 · Brief: PL-BE-08, PL-BE-09
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Filters per SD-3683 BE §3 (tab, entity, received, dismissed, limit 10). Check-in alerts have no View client action.

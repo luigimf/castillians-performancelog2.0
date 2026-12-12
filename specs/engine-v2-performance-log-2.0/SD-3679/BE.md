@@ -55,7 +55,7 @@ Profiles and analytics for these engineers return both sets: 2.0 categories **an
 ## Reference
 - Jira: SD-3679 · Brief: PL-BE-02, PL-BE-03
 - Prototype persona **Aham Dean** (Engineer dashboard → How it's calculated shows 80 / 20 and a Criteria 1.0 strip)
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a (B)
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5a (B)
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

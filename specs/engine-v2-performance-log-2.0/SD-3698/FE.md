@@ -2,7 +2,7 @@
 
 Angular handoff for **SD-3698**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -28,7 +28,7 @@ First name · Last name · Castillians email = name input joined to a **locked d
 
 ## Reference
 - Jira: SD-3698 · Brief: PL-FE-01, PL-FE-03, PL-FE-05
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Six teams and role hint, matching the prototype.

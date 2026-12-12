@@ -11,7 +11,7 @@
 | `reminder` | `Reminder sent` | grey |
 | `checkin` | the rating: `Immediate Attention` / `Attention Required` / `On Track` | red / amber / green (check-in palette, BE §1) |
 
-Criterion flags inside an alert (and on review flags elsewhere) follow the **rating** colour (UI-ENHANCEMENTS §3): 1–2 red, 3 amber, 4–5 green; "not getting better but still 4–5" lime. Recurring labels: `Rated 1 for n months running` / `Rated 1–2 for n months running`.
+Criterion flags inside an alert (and on review flags elsewhere) follow the **rating** colour (UI-STANDARD §3): 1–2 red, 3 amber, 4–5 green; "not getting better but still 4–5" lime. Recurring labels: `Rated 1 for n months running` / `Rated 1–2 for n months running`.
 
 Each kind has its own 16px line icon in a tinted tile (prototype `alertIcon()`: low, repeat, trend, calendar, mail, pulse).
 

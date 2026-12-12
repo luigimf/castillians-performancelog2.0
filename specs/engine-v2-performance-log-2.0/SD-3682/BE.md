@@ -71,7 +71,7 @@ Flat list across **every** 2.0 criterion and 1.0 skill (both sources' 1.0 skills
 
 ## Reference
 - Jira: SD-3682 · Brief: PL-BE-01, PL-BE-02, PL-BE-10, PL-BE-10a
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §4a, §5a; change log 25 Nov, 3 Dec
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §4a, §5a; change log 25 Nov, 3 Dec
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth. Public profile scope per PL-BE-10a.

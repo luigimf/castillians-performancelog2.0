@@ -2,7 +2,7 @@
 
 Angular handoff for **SD-3695**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -37,7 +37,7 @@ Angular handoff for **SD-3695**.
 
 ## Reference
 - Jira: SD-3695 · Brief: PL-FE-01, PL-FE-02, PL-FE-04
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Row: due date removed (actions have none) and "Issue / Outcome" inputs replaced by the issue chip; Outcome is derived (SD-3684).

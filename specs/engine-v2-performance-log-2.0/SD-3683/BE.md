@@ -73,8 +73,8 @@ Stored on the alert, not per user: `read_at, read_by, pinned_at, pinned_by, dism
 
 ## Reference
 - Jira: SD-3683 · Brief: PL-BE-06, PL-BE-08, PL-BE-13
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html` → Internal → Performance → Alerts
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §2 Alerts
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal → Performance → Alerts
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §2 Alerts
 
 ## Change log
 - **2026-12-12:** Rewritten against the prototype: kinds are Review flagged · Recurring low rating · Declining trend · Review pending approval (after the 5th-of-month deadline) · Reminder sent · Client check-in; review alerts cover the last 60 days; read / pin / dismiss shared across the team; batches of 10.

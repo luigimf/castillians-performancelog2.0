@@ -33,7 +33,7 @@ Depends on SD-3680, SD-3678, SD-3679.
 3. Unclassified rows appear and the engineer is flagged.
 
 ## Reference
-- Jira: SD-3687 · `repo/specs/performance-log-2.0/HANDOFF-LOG.md` change log 10 Dec
+- Jira: SD-3687 · `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` change log 10 Dec
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth. Flag threshold 0.3 or band change (handoff log 10 Dec).

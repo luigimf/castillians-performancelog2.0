@@ -2,7 +2,7 @@
 
 Angular handoff for **SD-3691**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -19,7 +19,7 @@ Angular handoff for **SD-3691**.
   - Card padding 16 × 18px.
 - `Mark as read` / `Mark as unread` 35px.
 - When the **row's own width < 520px** (container query): row 1 becomes two lines, dividers hidden.
-- Arrow pager under the list: `Showing x–y of n` + 40px previous / `Page N of M` / 40px next (UI-ENHANCEMENTS §2.6), **6 per page**.
+- Arrow pager under the list: `Showing x–y of n` + 40px previous / `Page N of M` / 40px next (UI-STANDARD §2.6), **6 per page**.
 
 ## 3. States
 Empty: `No reviews yet` / `No unread reviews` per filter (prototype copy). Loading: 3 skeleton rows.
@@ -34,7 +34,7 @@ Empty: `No reviews yet` / `No unread reviews` per filter (prototype copy). Loadi
 
 ## Reference
 - Jira: SD-3691 · Brief: PL-FE-01, PL-FE-03, PL-FE-04
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Pagination corrected to the prototype: 6 per page, arrow pager.

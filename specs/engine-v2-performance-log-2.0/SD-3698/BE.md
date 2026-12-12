@@ -2,7 +2,7 @@
 
 Backend handoff for **SD-3698**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -41,7 +41,7 @@ Users on other domains keep access. PATCH to an allowed domain updates the **log
 
 ## Reference
 - Jira: SD-3698 · Brief: PL-BE-08, PL-BE-10, PL-BE-12
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Team list confirmed against the prototype (six teams).

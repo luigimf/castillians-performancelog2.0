@@ -2,7 +2,7 @@
 
 Angular handoff for **SD-3703**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -28,7 +28,7 @@ Activated · Available · Recommended tabs → one design-system dropdown.
 
 ## Reference
 - Jira: SD-3703 · Brief: PL-FE-01, PL-FE-03
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Bench rating line confirmed against the prototype: label + pills + figure (not figure only).

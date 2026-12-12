@@ -2,7 +2,7 @@
 
 Backend specification for **SD-3677**. The review state machine, the append-only event log every dashboard reads, and the rules that decide which reviews count.
 
-> `PL-BE-nn` → `../ENGINEERING-BRIEF.md`. `BE-nn`, §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> `PL-BE-nn` → `../ENGINEERING-BRIEF.md`. `BE-nn`, §G → `specs/PLATFORM-BRIEF.md`.
 
 Depends on SD-3676. Consumed by SD-3681, SD-3683, SD-3691, SD-3696, SD-3700, SD-3713 – SD-3715.
 
@@ -132,9 +132,9 @@ Full review + `events[]` (newest last). Manager scope per PL-BE-10.
 
 ## Reference
 - Jira: SD-3677 · Brief: PL-BE-08, PL-BE-09, PL-BE-10
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html` → Internal → Engineers → Inbox / Performance Log pending rows; Manager → Performance → View & Approve Review; prototype bar → Review removed page
-- Emails: `repo/prototype/engine-v2-performance-log-2.0/emails.html` #01–#06
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §2 Inbox, §3, §7; change log 11 Dec (no auto-approval)
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal → Engineers → Inbox / Performance Log pending rows; Manager → Performance → View & Approve Review; prototype bar → Review removed page
+- Emails: `prototype/engine-v2-performance-log-2.0/emails.html` #01–#06
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §2 Inbox, §3, §7; change log 11 Dec (no auto-approval)
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

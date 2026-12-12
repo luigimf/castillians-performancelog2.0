@@ -89,8 +89,8 @@ Reached from #01 / #03 links when the review was withdrawn. Card with engineer a
 
 ## Reference
 - Jira: SD-3677 · Brief: PL-BE-08, PL-FE-01, PL-FE-05
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §2, §3; change log 20 Nov (CTA wording), 11 Dec
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §2, §3; change log 20 Nov (CTA wording), 11 Dec
 
 ## Change log
 - **2026-12-12:** Internal footer button is "Submit to manager for approval" (prototype).

@@ -31,7 +31,7 @@ Angular handoff for **SD-3679**. Display is shared with SD-3678 (`../SD-3678/FE.
 
 ## Reference
 - Jira: SD-3679 · Brief: PL-BE-03, PL-FE-03
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a (B), change log 3 Dec
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5a (B), change log 3 Dec
 
 ## Change log
 - **2026-12-12:** Parity row: weight lists, not strips.

@@ -67,7 +67,7 @@ If any of those surfaces hard-code colours today, they move to `band`.
 
 ## Reference
 - Jira: SD-3681 · Brief: PL-BE-05, PL-BE-06
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a; change log 25 Nov (colours)
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5a; change log 25 Nov (colours)
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.

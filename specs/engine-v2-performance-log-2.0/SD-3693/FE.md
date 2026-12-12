@@ -2,7 +2,7 @@
 
 Angular handoff for **SD-3693**.
 
-> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `repo/specs/ENGINEERING-BRIEF.md`.
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
 
 ---
 
@@ -29,7 +29,7 @@ SD-3686 FE graph; engineer search dropdown beside it, options show avatar, name,
 
 ## Reference
 - Jira: SD-3693 · Brief: PL-FE-01, PL-FE-03, PL-FE-04
-- Prototype: `repo/prototype/engine-v2-performance-log-2.0/index.html`
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
 - **2026-12-12:** Toggle labels match the prototype.

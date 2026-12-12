@@ -85,7 +85,7 @@ Validation (§G3 order): required `type`, `client`, `bench`, `title`, `owner`, `
 
 ## Reference
 - Jira: SD-3684 · Brief: PL-BE-06, PL-BE-13
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §2 Actions; change log 25 Nov
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §2 Actions; change log 25 Nov
 
 ## Change log
 - **2026-12-12:** Checked against the prototype: description field (not issue / outcome inputs); outcome derived; disregarded 7-day window; sort Created / Priority / Status; status buckets incl. Resolved / closed; See more ×10; owner multi-select.

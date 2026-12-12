@@ -67,7 +67,7 @@ Any query that still reads the old combined score after the switch is a defect �
 
 ## Reference
 - Jira: SD-3680 · Brief: PL-BE-02, PL-BE-03, §A1
-- `repo/specs/performance-log-2.0/HANDOFF-LOG.md` §5a (B, "BE / work item needed")
+- `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5a (B, "BE / work item needed")
 
 ## Change log
 - **2026-12-11:** Rewritten to full depth.
