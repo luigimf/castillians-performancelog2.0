@@ -14,7 +14,7 @@ Angular handoff for **SD-3686**. The rating line graph used on Internal Clients,
 | Headline | latest period value (2 dp) `/ 5` + difference chip `+0.05 on last month` + % chip `↗ +1.5%` (PL-BE-07b) |
 | Hover | point highlight + white tooltip chip: value (2 dp), difference and % vs the point before (PL-BE-07b); difference only ≤640 |
 | Click | locks the point; contributor lines below update to that point; click elsewhere returns to latest |
-| Null points | no marker; the line breaks at the gap (no bridge), per prototype |
+| Null points | an empty period between two rated periods is bridged: line and fill run straight on to the next rated point (no break, no band); no marker, grey x-axis label; hover shows `No ratings in <period>` (`No ratings yet` before the first rating) |
 | Change chips | per PL-BE-07b: difference (2 dp) and % (1 dp), green up / red down / grey flat; grey text and no % chip when a period has no ratings: `No ratings this month` / `No ratings last month` / `Nothing to compare yet` / `No ratings yet` (PL-BE-07b; checked against full history). Example: Engineer Dashboard → Paolo Torres → Analytics (no reviews Aug 2026) |
 
 ## 2. States
