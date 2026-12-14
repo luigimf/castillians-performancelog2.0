@@ -11,6 +11,13 @@ Full criteria (25) in **`specs/ui-standard/ENGINE-UI-WORK-ITEM.md`**; standards 
 - PL-FE-01 standards everywhere: 1px `#E5E5E5` / 12px, 40px header + field controls, 35px card / row / modal buttons, design-system dropdowns only, outline info + padlock icons, 35px modal ×, subtle hovers, no layout shift on tab switch.
 - Responsive per PL-FE-02: side panel → 60px top bar + full-height drawer; page frame 24 / 18px on mobile; header cards 20px padding; filters, buttons and cards fill width.
 
+## Website footer (all three dashboards)
+Every page in the Internal, Manager and Engineer shells ends with the castillians.com **full footer** (Figma Workspace file, node `586:2`: desktop, tablet, mobile). Cobranded manager accounts get the **short footer** instead (SD-3733).
+- 25px red bar `#D01329` · black · slogan "The world's trusted engineering network." (Bricolage **600**) · columns **Engineers** (Get Vetted for Work · Vetted Engineer Page · Why Join Us · Specialist Work) · **Companies** (Engineer Finder · Book a Demo · Our Vetting Process · How It Works) · **Resources** (About Us · Our People) · **Contact Us** (brand@castillians.com) · rule · social icons · legal links · Castille Technologies (IE) + flag + address.
+- ≤1000px content width: Engineers / Companies / Resources become accordions (chevron, one open at a time, all closed by default); Contact Us email sits right (tablet) or under the heading (≤560px). Mobile legal links: Accessibility · Cookie Policy · Privacy Policy (as the Figma mobile frame).
+- Breakpoints follow the **content width**, so the footer responds to the side panel open / closed.
+- **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (prototype links are `#`).
+
 ## Prototype parity
 Open every listed page inside the Engine V2 shell at 1440 / 1024 / 760 / 640 / 390 and compare against the work item checklist.
 ---
@@ -20,5 +27,6 @@ Open every listed page inside the Engine V2 shell at 1440 / 1024 / 760 / 640 / 3
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-14:** Website footer on every dashboard page (full footer; short footer for cobranded accounts, SD-3733).
 - **2026-12-14:** Engineer scope adds the pages SD-3732 brings into the shell.
 - **2026-12-11:** Rewritten to full depth.
