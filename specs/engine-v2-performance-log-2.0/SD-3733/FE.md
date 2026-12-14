@@ -26,7 +26,7 @@ Cobranded clients (client record **Cobranded platform = Yes**) have their own UR
 ## 3. Prototype parity
 | Open | Compare |
 |---|---|
-| Manager Dashboard → Signed in as **Elena Kovač · Cobranded** (TD SYNNEX) | client logo top of panel, Powered by above Log out (Exertis logo = placeholder upload) |
+| Manager Dashboard → Signed in as **Elena Kovač · Cobranded** (TD SYNNEX, first in the list) | client logo top of panel, Powered by above Log out (Exertis logo = placeholder upload) |
 | Same, collapse the panel | rail shows toggle only |
 | Same, 390px → menu | top bar shows client logo; drawer as expanded |
 | Any other manager | unchanged (Castillians logo, no Powered by) |
