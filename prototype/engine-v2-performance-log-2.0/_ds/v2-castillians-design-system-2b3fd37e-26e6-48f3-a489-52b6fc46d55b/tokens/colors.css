@@ -1,0 +1,65 @@
+/* Castillians color system.
+   Base ramps first, then semantic aliases. Values lifted verbatim from the
+   Angular codebase (src/app/scss/_variables.scss + styles.scss). */
+:root {
+  /* --- Brand red --- */
+  --red-500: #d01329;        /* $primary — the Castillians red */
+  --red-600: #bd0f24;        /* $primary-dark — hover/pressed */
+  --red-100: #f9edee;        /* error / danger surface tint */
+  --red-disabled: #e67b87;   /* disabled primary button */
+
+  /* --- Ink (near-black neutrals) --- */
+  --ink-900: #141313;        /* $secondary — primary text, dark buttons */
+  --ink-800: #1e1d1c;        /* UI ink: checkboxes, toggles, tabs, scrollbars */
+  --ink-700: #2c2926;        /* headings on marketing surfaces */
+  --gray-700: #4d4d4d;       /* $gray-dark — muted body / secondary text */
+  --gray-500: #828282;       /* icon hover state */
+  --gray-400: #c4c4c4;       /* disabled fill, inactive icon */
+  --gray-300: #d1d1d1;       /* input placeholder */
+
+  /* --- Surface & border neutrals --- */
+  --white: #ffffff;
+  --gray-50: #f8f8f8;        /* $gray-light — subtle fill / chip bg */
+  --gray-75: #f2f2f2;        /* $gray-light3 — hover rows */
+  --gray-100: #ededef;       /* toggle track, muted chip */
+  --gray-150: #ededed;       /* hairline on chips */
+  --border: #e5e5e5;         /* $gray-light2 — default 2px border */
+
+  /* --- Semantic: success (green) --- */
+  --green-700: #15412b;      /* WFA badge bg, deep success */
+  --green-500: #19bf97;      /* progress fill, positive accent */
+  --green-300: #88eea7;      /* success border / light-on-dark text */
+  --green-50: #f6fffa;       /* success surface tint */
+
+  /* --- Semantic: danger --- */
+  --danger-500: #bb3d42;     /* error text, invalid border */
+  --danger-50: #f9edee;      /* invalid field bg */
+
+  /* --- Semantic: warning / info tints --- */
+  --warning-border: #fedf89;
+  --warning-50: #fffaeb;
+  --status-open-50: #f9f4ff;   /* "Open" job pill bg */
+  --status-ongoing-50: #fffcf4;/* "Ongoing" job pill bg */
+
+  /* ==== Semantic aliases (use these in product code) ==== */
+  --color-brand: var(--red-500);
+  --color-brand-hover: var(--red-600);
+  --text-primary: var(--ink-900);
+  --text-muted: var(--gray-700);
+  --text-placeholder: var(--gray-300);
+  --text-on-brand: var(--white);
+
+  --surface-page: var(--white);
+  --surface-subtle: var(--gray-50);
+  --surface-card: var(--white);
+  --border-default: var(--border);
+  --border-strong: var(--ink-900);
+
+  --state-success: var(--green-500);
+  --state-success-surface: var(--green-50);
+  --state-danger: var(--danger-500);
+  --state-danger-surface: var(--danger-50);
+  --state-warning-surface: var(--warning-50);
+
+  --focus-ring: var(--ink-900);
+}

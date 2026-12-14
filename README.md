@@ -5,13 +5,15 @@ Development handoff for the **Engine V2: Performance Log 2.0** release (Jira pro
 ## Start here
 
 1. `specs/engine-v2-performance-log-2.0/ENGINEERING-BRIEF.md`: the release rules. Read §S first.
-2. `prototype/engine-v2-performance-log-2.0/index.html`: open it in a browser. It's the prototype for all three dashboards (Internal, Manager, Engineer). `emails.html` next to it shows the email notifications.
+2. `prototype/engine-v2-performance-log-2.0/index.html`: the prototype for all three dashboards (Internal, Manager, Engineer). `emails.html` next to it shows the email notifications.
+   - The existing platform pages (Organisation, Work Log, Invoices, Channel & Billing and the rest) are embedded from `Engine V2 - Platform Pages.dc.html` in the same folder, with `support.js`, `_ds/`, `assets/` and `perflog/`. Keep the folder together.
+   - **Open it through a local web server**, not by double-clicking: browsers block embedded pages opened straight from disk, so those pages show blank or unstyled. From the folder run `python3 -m http.server 8000` (or `npx serve`), then open http://localhost:8000/index.html.
 3. `specs/engine-v2-performance-log-2.0/SD-xxxx/`: the FE and BE spec for each Jira story.
 
 ## What's where
 
 ```
-prototype/engine-v2-performance-log-2.0/   prototype bundles (index.html, emails.html)
+prototype/engine-v2-performance-log-2.0/   prototype (index.html, emails.html) + embedded platform pages and their files
 specs/
   PLATFORM-BRIEF.md                        platform-wide rules (BE-nn, §G interaction patterns)
   ui-standard/                             UI standard + visual component reference

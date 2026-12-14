@@ -1,0 +1,28 @@
+/* Radii, borders, shadows, motion. */
+:root {
+  /* Corner radii */
+  --radius-xs: 2px;    /* checkbox, small chips */
+  --radius-sm: 4px;    /* buttons, skill tags, selects */
+  --radius-md: 6px;    /* inputs, status pills */
+  --radius-lg: 8px;    /* cards */
+  --radius-xl: 12px;   /* dialogs */
+  --radius-2xl: 15px;  /* toast, large tables */
+  --radius-pill: 24px; /* rounded/pill buttons */
+  --radius-round: 100px;/* fully-round chips (marketing) */
+
+  /* Borders — the system leans on a 2px hairline */
+  --border-width: 2px;
+  --border-hairline: 1px;
+
+  /* Shadows */
+  --shadow-card-hover: 0px 8px 20px 0px rgba(0, 0, 0, 0.1); /* card lift on hover */
+  --shadow-popover: 0px 4px 41px rgba(0, 0, 0, 0.1);        /* tooltip / menu */
+  --shadow-tooltip-sm: 0px 2px 15px 0px rgba(0, 0, 0, 0.15);
+  --shadow-soft: 0 5px 5px -3px rgba(0,0,0,0.02), 0 8px 10px 1px rgba(0,0,0,0.02), 0 3px 14px 2px rgba(0,0,0,0.02);
+
+  /* Motion — restrained; transforms & color fades only */
+  --ease-standard: cubic-bezier(0.35, 0, 0.25, 1); /* @kind other */
+  --dur-fast: 250ms; /* @kind other */
+  --dur-base: 300ms; /* @kind other */
+  --dur-slow: 500ms; /* @kind other */
+}
