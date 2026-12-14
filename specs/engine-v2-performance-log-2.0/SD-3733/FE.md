@@ -23,13 +23,21 @@ Cobranded clients (client record **Cobranded platform = Yes**) have their own UR
 - Applies to every page in the Manager dashboard shell (Performance, Virtual Benches, Engineer Finder, Organisation, Subscriptions, My profile, review pages).
 - The old cobranded top menubar never shows when signed in.
 
+## 2a. Footer (cobranded only)
+Cobranded manager accounts get the Castillians **short footer** at the end of every page in the Manager dashboard shell (including the embedded Virtual Benches, Organisation and Subscriptions pages). Non-cobranded accounts: unchanged.
+- Figma (castillians.com file): desktop `9678:5965` · tablet `9678:6081` · mobile `9678:6216`.
+- 25px red bar (`#D01329`) · black background · slogan "The world's trusted engineering network." (Bricolage 700) · 1px rule · LinkedIn / Facebook / Instagram icons (40px white circles) · Terms & Conditions · Privacy & Cookie Policy (13px, grey) · "Castille Technologies (IE)" + Irish flag + Cork address.
+- Breakpoints follow the **content width** (so they respond to the side panel open / closed): desktop = one row; ≤1000px = icons + links on one row, address below; ≤560px = stacked, address on two lines. Slogan 48 / 52 / 46px.
+- **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (the prototype uses `#` placeholders). Note: the mobile Figma frame lists Accessibility · Cookie Policy · Privacy Policy — follow whatever Sanity publishes.
+
 ## 3. Prototype parity
 | Open | Compare |
 |---|---|
 | Manager Dashboard → Signed in as **Elena Kovač · Cobranded** (TD SYNNEX, first in the list) | client logo top of panel, Powered by above Log out (Exertis logo = placeholder upload) |
 | Same, collapse the panel | rail shows toggle only |
 | Same, 390px → menu | top bar shows client logo; drawer as expanded |
-| Any other manager | unchanged (Castillians logo, no Powered by) |
+| Same, scroll to the end of any page | short footer; resize / toggle the panel to see the tablet and mobile layouts |
+| Any other manager | unchanged (Castillians logo, no Powered by, no footer) |
 ---
 
 ## Reference
@@ -37,4 +45,5 @@ Cobranded clients (client record **Cobranded platform = Yes**) have their own UR
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Manager Dashboard
 
 ## Change log
+- **2026-12-14:** §2a short footer for cobranded accounts (Figma desktop / tablet / mobile).
 - **2026-12-14:** Created.
