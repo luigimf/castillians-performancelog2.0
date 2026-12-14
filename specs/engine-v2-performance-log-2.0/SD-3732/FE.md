@@ -42,12 +42,14 @@ Same tab — **no new tab** (replaces the "new tab" rule in SD-3707 §1).
 | Refresh on each page | still inside shell |
 
 ## 5. Prototype parity
-| Engineer Dashboard → Specialist Work | list inside the shell; View work description opens the description page inside the shell; ← Specialist Work returns |
-| Engineer Dashboard → Work Tracker | inside the shell |
-| Engineer Dashboard → user row | My Profile inside the shell, user row active |
-| Toggle panel / ≤1024 / 390 | content reflows; top bar + drawer |
+| Open | Compare |
+|---|---|
+| Engineer Dashboard → Specialist Work | empty page inside the shell with a DEV note: insert the existing Specialist Work page (and its work description pages) |
+| Engineer Dashboard → Work Tracker | empty page inside the shell with a DEV note: insert the existing Work Tracker page |
+| Engineer Dashboard → user row | empty page inside the shell with a DEV note: insert the existing My Profile page; user row active |
+| Toggle panel / ≤1024 / 390 | the page area reflows; top bar + drawer |
 
-Prototype content for these pages is a stand-in; in build the existing pages' content is shown unchanged.
+The prototype does not redraw these pages: DEV inserts the existing pages, content unchanged.
 ---
 
 ## Reference
@@ -55,5 +57,5 @@ Prototype content for these pages is a stand-in; in build the existing pages' co
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Engineer Dashboard
 
 ## Change log
-- **2026-12-14:** Prototype updated: the three items open inside the shell; no outside links.
+- **2026-12-14:** Prototype updated: the three items open inside the shell as empty pages with a DEV note to insert the existing page; no outside links.
 - **2026-12-14:** Created. Specialist Work (incl. work description pages), Work Tracker and My Profile open inside the new shell; old navbars never shown.
