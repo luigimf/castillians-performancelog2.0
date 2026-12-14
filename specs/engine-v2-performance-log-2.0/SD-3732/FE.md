@@ -42,7 +42,12 @@ Same tab — **no new tab** (replaces the "new tab" rule in SD-3707 §1).
 | Refresh on each page | still inside shell |
 
 ## 5. Prototype parity
-Prototype currently links these items out (placeholder). It will be updated to show them inside the shell; until then this file is the source of truth.
+| Engineer Dashboard → Specialist Work | list inside the shell; View work description opens the description page inside the shell; ← Specialist Work returns |
+| Engineer Dashboard → Work Tracker | inside the shell |
+| Engineer Dashboard → user row | My Profile inside the shell, user row active |
+| Toggle panel / ≤1024 / 390 | content reflows; top bar + drawer |
+
+Prototype content for these pages is a stand-in; in build the existing pages' content is shown unchanged.
 ---
 
 ## Reference
@@ -50,4 +55,5 @@ Prototype currently links these items out (placeholder). It will be updated to s
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Engineer Dashboard
 
 ## Change log
+- **2026-12-14:** Prototype updated: the three items open inside the shell; no outside links.
 - **2026-12-14:** Created. Specialist Work (incl. work description pages), Work Tracker and My Profile open inside the new shell; old navbars never shown.
