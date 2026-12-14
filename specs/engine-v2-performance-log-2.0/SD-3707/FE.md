@@ -7,7 +7,7 @@ Angular handoff for **SD-3707**.
 ---
 
 ## 1. Side panel
-Order: **Work Log · Invoices · Performance · Specialist Work · Work Tracker**. Work Tracker → `https://dev.castillians.com/engineer-dashboard/my-work`, Specialist Work → `https://castillians.com/specialist-work` (new tab). User row = My Profile → `https://dev.castillians.com/engineer-dashboard/my-profile` (new tab). Log out. Swap `dev.` for production at release.
+Order: **Work Log · Invoices · Performance · Specialist Work · Work Tracker**. Work Tracker → `https://dev.castillians.com/engineer-dashboard/my-work`, Specialist Work → `https://castillians.com/specialist-work`. User row = My Profile → `https://dev.castillians.com/engineer-dashboard/my-profile`. These open **inside the shell, same tab** (side panel beside them, no old navbar / menubar) — see **SD-3732**. Log out. Swap `dev.` for production at release.
 
 ## 2. Header
 `Performance` + subtitle `Your references, and the performance reviews approved by the managers on your Virtual Benches.` · ★ (no tooltip on the Engineer dashboard) · `Request a Review` (40px primary → existing live flow).
@@ -31,5 +31,6 @@ Tabs swipe horizontally on one line (not a dropdown). Page frame 24px top, 18px 
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-14:** Specialist Work, Work Tracker and My Profile open inside the shell (SD-3732), not in a new tab.
 - **2026-12-12:** Default tab References (prototype).
 - **2026-12-11:** Rewritten to full depth.

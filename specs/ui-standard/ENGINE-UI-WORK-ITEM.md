@@ -10,7 +10,7 @@ As any platform user, I want the existing Engine pages to look and behave like t
 ## Scope — existing Engine pages
 Internal: Channel & Billing, Channel page, Engagements (Virtual Benches + Work Logs), Admin.
 Manager: Virtual Benches + bench page, Engineer Finder, Organisation, Subscriptions, My profile.
-Engineer: Work Log pages.
+Engineer: Work Log pages; Specialist Work (incl. work description pages), Work Tracker and My Profile shown inside the new shell — no old navbar / menubar, responsive to panel open / closed (SD-3732).
 All modals on these pages.
 
 ## Acceptance criteria

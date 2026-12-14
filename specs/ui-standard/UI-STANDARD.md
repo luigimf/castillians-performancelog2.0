@@ -202,7 +202,7 @@ Responsive: segmented tabs → full-width dropdown at ≤760px; Internal page ta
 - Header: logo + 36px collapse button. Items 46px, `0 14px`, 14px icon gap, radius 8, 20px line icon, Bricolage 500 16px; selected `#F2F2F2` fill + ink (weight unchanged); others `#8A8A8A`.
 - Bottom: Admin (Internal), signed-in user (avatar + full name), **Log out** (same row style, same colour).
 - **≤1024px (tablet + mobile):** 60px sticky top bar (toggle + logo, left-aligned with the page margin) and an overlay drawer, min(320px, 86vw), full viewport height, scrim; closes on choose, scrim or toggle.
-- Items per dashboard: Internal — Performance, Manage V Benches, Channel & Billing, Engagements, Vetting, Managers & Clients, Admin. Manager — Performance, Virtual Benches, Engineer Finder, Organisation + Subscriptions (Admins). Engineer — Work Log, Invoices, Performance, Specialist Work, Work Tracker.
+- Items per dashboard: Internal — Performance, Manage V Benches, Channel & Billing, Engagements, Vetting, Managers & Clients, Admin. Manager — Performance, Virtual Benches, Engineer Finder, Organisation + Subscriptions (Admins). Engineer — Work Log, Invoices, Performance, Specialist Work, Work Tracker (Specialist Work incl. work description pages, Work Tracker and My Profile render inside the shell, never with the old navbar / menubar — SD-3732).
 
 ### 5.3 Back links
 14px left arrow, 8px gap, Bricolage 600 13px, `--gray-700`, hover ink.
