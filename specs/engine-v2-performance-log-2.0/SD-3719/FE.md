@@ -14,7 +14,7 @@ Full criteria (25) in **`specs/ui-standard/ENGINE-UI-WORK-ITEM.md`**; standards 
 ## Website footer (all three dashboards)
 Every page in the Internal, Manager and Engineer shells ends with the castillians.com **full footer** (Figma Workspace file, node `586:2`: desktop, tablet, mobile). Cobranded manager accounts get the **short footer** instead (SD-3733).
 - 25px red bar `#D01329` · black · slogan "The world's trusted engineering network." (Bricolage **600**) · columns **Engineers** (Get Vetted for Work · Vetted Engineer Page · Why Join Us · Specialist Work) · **Companies** (Engineer Finder · Book a Demo · Our Vetting Process · How It Works) · **Resources** (About Us · Our People) · **Contact Us** (brand@castillians.com) · rule · social icons · legal links · Castille Technologies (IE) + flag + address.
-- ≤1000px content width: Engineers / Companies / Resources become accordions (chevron, one open at a time, all closed by default); Contact Us email sits right (tablet) or under the heading (≤560px). Mobile legal links: Accessibility · Cookie Policy · Privacy Policy (as the Figma mobile frame).
+- Below 1188px content width (the tightest point where the desktop row still fits): Engineers / Companies / Resources become accordions (chevron, one open at a time, all closed by default); Contact Us email sits right (tablet) or under the heading (≤560px). Mobile legal links: Accessibility · Cookie Policy · Privacy Policy (as the Figma mobile frame).
 - Breakpoints follow the **content width**, so the footer responds to the side panel open / closed.
 - **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (prototype links are `#`).
 
