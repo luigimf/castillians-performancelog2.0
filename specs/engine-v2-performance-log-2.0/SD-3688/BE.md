@@ -18,7 +18,7 @@ Backend handoff for **SD-3688**.
 - Polled on page focus; no websockets in this release.
 
 ## 2. Rules
-- Pages not rebuilt in this release (Manage V Benches, Vetting, Managers & Clients) link to the **existing live route** in a new tab, same permissions as today. No new endpoints.
+- Pages not rebuilt in this release (Manage V Benches, Vetting, Managers & Clients) render **inside the Internal dashboard shell** (same routes, same permissions as today). If served by a different app or layout, expose them so the shell can render them, keeping the URLs or redirecting old URLs to the shell route. No new endpoints.
 - Admin link visible to every internal user; Admin **actions** are gated by role (SD-3698).
 
 ## 3. Test cases
@@ -31,4 +31,5 @@ Backend handoff for **SD-3688**.
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-14:** Existing internal pages render inside the shell, not in a new tab.
 - **2026-12-11:** Rewritten to full depth.
