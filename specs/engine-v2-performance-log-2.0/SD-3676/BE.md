@@ -83,6 +83,20 @@ overall          = Σ categoryScore(c) × weight(c)
 
 ---
 
+## 3a. Client sector field in Zoho (new — dev task)
+
+Zoho has **no sector field or tag** on clients today, so Sectorial ratings have nothing to read. This story creates it.
+
+- **Create** a field **Sector** on the Zoho client (Account) record: **multi-select picklist** (a client can be in several sectors).
+- **Values** = the platform sector list (`pl2_sectors`, the same list the Analytics sector filter uses, e.g. Fintech, Telecommunications, Healthcare, Retail, Public Sector, Manufacturing). Zoho and the platform share one list: adding a sector is done in both, by id.
+- **Sync** Zoho → platform client record on create / update (same sync path as other client fields); the platform stores sector ids, not labels.
+- **Backfill** before launch: every client with an active bench has at least one sector. Export the list of active clients without a sector for the team to fill in Zoho.
+- **History:** reviews keep `sector_snapshot` (§1); changing a client's sector later never rewrites past reviews.
+- **No sector on a client:** behaviour to be confirmed with product before build (proposed: the review page shows Sectorial as unavailable and submit returns `422 client_sector_missing`, so CX fills the field first).
+- **Test:** client with 0 / 1 / 2 sectors in Zoho → platform record, review form and `sector_snapshot` match.
+
+---
+
 ## 4. Criteria 1.0 (PL-BE-02)
 
 Kept in their existing stores; nothing in this story migrates them.
@@ -152,4 +166,5 @@ Validation order per §G3: auth → scope → shape → business rules.
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 20 Nov (consistency audit), 25 Nov (1.0 in tools)
 
 ## Change log
+- **2026-12-14:** §3a added: create the client Sector field in Zoho (multi-select), sync, backfill; Zoho has none today.
 - **2026-12-11:** Rewritten to full depth.
