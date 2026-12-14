@@ -27,8 +27,8 @@ Cobranded clients (client record **Cobranded platform = Yes**) have their own UR
 Cobranded manager accounts get the Castillians **short footer** at the end of every page in the Manager dashboard shell (including the embedded Virtual Benches, Organisation and Subscriptions pages). Non-cobranded accounts: unchanged.
 - Figma (castillians.com file): desktop `9678:5965` · tablet `9678:6081` · mobile `9678:6216`.
 - 25px red bar (`#D01329`) · black background · slogan "The world's trusted engineering network." (Bricolage 700) · 1px rule · LinkedIn / Facebook / Instagram icons (40px white circles) · Terms & Conditions · Privacy & Cookie Policy (13px, grey) · "Castille Technologies (IE)" + Irish flag + Cork address.
-- Breakpoints follow the **content width** (so they respond to the side panel open / closed): desktop = one row; ≤1000px = icons + links on one row, address below; ≤560px = stacked, address on two lines. Slogan 48 / 52 / 46px.
-- **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (the prototype uses `#` placeholders). Note: the mobile Figma frame lists Accessibility · Cookie Policy · Privacy Policy — follow whatever Sanity publishes.
+- Breakpoints follow the **content width** (so they respond to the side panel open / closed): desktop = one row; ≤1000px = icons + links on one row, address below; ≤560px = stacked, address on two lines. Slogan 48 / 52 / 46px, Bricolage 600. Mobile legal links: Accessibility · Cookie Policy · Privacy Policy (as the Figma mobile frame). Non-cobranded accounts get the full footer (SD-3719).
+- **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (the prototype uses `#` placeholders).
 
 ## 3. Prototype parity
 | Open | Compare |
