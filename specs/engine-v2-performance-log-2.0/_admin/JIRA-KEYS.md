@@ -4,7 +4,7 @@
 - SD-3674 Performance Log 2.0 — Core Logic (SD-3676 – SD-3687)
 - SD-3721 Performance Log 2.0 — Internal Dashboard (SD-3688 – SD-3698)
 - SD-3722 Performance Log 2.0 — Manager Dashboard (SD-3699 – SD-3706)
-- SD-3723 Performance Log 2.0 — Engineer Dashboard (SD-3707 – SD-3712)
+- SD-3723 Performance Log 2.0 — Engineer Dashboard (SD-3707 – SD-3712, SD-3732)
 - SD-3724 Performance Log 2.0 — Email Notifications (SD-3713 – SD-3718)
 - SD-3675 Performance Log 2.0 — Engine Enhancements (SD-3719 – SD-3720)
 
@@ -56,6 +56,7 @@ D3 SD-3709 Reviews + skills rated by clients
 D4 SD-3710 References
 D5 SD-3711 Breakdown
 D6 SD-3712 retire Colleague Reviews + Skills tab
+D7 SD-3732 Specialist Work, Work Tracker, My Profile inside the shell
 
 E (SD-3724)
 E1 SD-3713 #01 + #03
