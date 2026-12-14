@@ -1,0 +1,37 @@
+/* Typography tokens.
+   Two families do the work: Bricolage Grotesque for display/headings/UI labels
+   & buttons, Montserrat for body and dense UI text. Merriweather is editorial-only. */
+:root {
+  --font-display: "Bricolage Grotesque", "Montserrat", sans-serif;
+  --font-body: "Montserrat", system-ui, sans-serif;
+  --font-serif: "Merriweather", Georgia, serif;
+
+  /* Weights — Montserrat maps class names to these in the codebase */
+  --fw-light: 300;    /* @kind font */
+  --fw-regular: 400;  /* @kind font */
+  --fw-medium: 500;   /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+  --fw-bold: 700;     /* @kind font */
+  --fw-extrabold: 800;/* @kind font */
+
+  /* Display / heading scale (Bricolage Grotesque) */
+  --text-hero: 56px;      /* marketing hero */
+  --text-h1: 42px;        /* section title, large */
+  --text-h2: 36px;        /* section title */
+  --text-h3: 28px;        /* card title */
+  --text-h4: 24px;        /* subsection / dialog title */
+  --text-h5: 20px;        /* small heading, tab label */
+
+  /* Body / UI scale (Montserrat) */
+  --text-lg: 18px;
+  --text-md: 16px;        /* base body */
+  --text-base: 15px;      /* dense UI, inputs, placeholders */
+  --text-sm: 14px;        /* labels, table cells, small buttons */
+  --text-xs: 12px;        /* meta, captions */
+  --text-2xs: 11px;       /* chips, badges */
+
+  --leading-tight: 110%;  /* display headings */
+  --leading-snug: 130%;
+  --leading-normal: 150%; /* body */
+  --tracking-wide: 1px;   /* uppercase eyebrows / table heads */
+}

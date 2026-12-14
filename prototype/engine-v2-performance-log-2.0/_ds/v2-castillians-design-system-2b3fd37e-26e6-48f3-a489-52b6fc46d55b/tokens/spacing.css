@@ -1,0 +1,21 @@
+/* Spacing & layout tokens.
+   The codebase uses a loose scale; these are the values that recur most. */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 30px;   /* card padding */
+  --space-10: 40px;
+  --space-12: 51px;  /* section rhythm */
+  --space-16: 80px;  /* between marketing sections */
+  --space-20: 99px;  /* large marketing section gap */
+
+  /* Horizontal page gutter (from the .container mixin) */
+  --gutter-mobile: 24px;
+  --gutter-tablet: 52px;
+  --gutter-desktop: 60px;
+  --container-max: 1164px; /* marketing content width */
+}
