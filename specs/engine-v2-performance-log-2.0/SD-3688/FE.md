@@ -17,7 +17,7 @@ Angular handoff for **SD-3688**.
 | Item | Target |
 |---|---|
 | Performance | this page |
-| Manage V Benches · Vetting · Managers & Clients | existing live routes, new tab |
+| Manage V Benches · Vetting · Managers & Clients | existing pages, shown **inside the shell** (same tab, side panel beside them) — see §2a |
 | Channel & Billing · Engagements | Engine V2 pages |
 | Admin (bottom) | SD-3698 |
 | User row | avatar + full name |
@@ -25,6 +25,14 @@ Angular handoff for **SD-3688**.
 
 - Fixed under the top bar, full remaining height, never scrolls with the page.
 - ≤1024px viewport: desktop rail hidden; **60px top bar** (toggle + logo, left-aligned with the page margin) and an overlay drawer filling the viewport height.
+
+## 2a. Existing pages inside the shell
+Manage V Benches (`/admin/virtual-benches`), Vetting (`/admin/vetting`) and Managers & Clients (`/admin/managers-clients`) are not redesigned in this release, but they are **placed inside the new shell**, like the Engineer pages in SD-3732:
+- Same tab; the side panel stays beside them and highlights the item. The old top menubar never shows.
+- Content, data, actions and permissions unchanged.
+- Responsive to the side panel: the content reflows when the panel is expanded / collapsed (no horizontal scroll, clipping or overlap); ≤1024px top bar + drawer overlays the content.
+- Links inside these pages to other internal pages stay in the shell; back / forward, refresh and deep links land on the same page inside the shell.
+- Prototype: each opens as an empty page with a **DEV note** to insert the existing page.
 
 ## 3. Page
 - Title `Performance` (42px, Bricolage 700) + subtitle from the prototype; page background `#F9F9FB`; website footer at the end (PL-FE-06).
@@ -51,4 +59,5 @@ Angular handoff for **SD-3688**.
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-14:** Manage V Benches, Vetting and Managers & Clients open inside the shell (§2a), not in a new tab. Prototype shows empty pages with a DEV note.
 - **2026-12-11:** Rewritten to full depth.
