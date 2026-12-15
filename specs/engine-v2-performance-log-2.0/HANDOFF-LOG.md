@@ -454,3 +454,4 @@ All tooltips: white, 1px `--gray-150`, radius 12, `0 8px 30px rgba(0,0,0,.10)`, 
 - 2026-12-15 — **Mobile alerts (SD-3694):** padding 20px top and bottom (equal); spacing between the lines of each alert reduced to 10px (title → chips 12px).
 - 2026-12-15 — **Managers & Clients (SD-3739):** Account admin "Not set" option removed; every client always has an Account admin (defaults to its first manager).
 - 2026-12-15 — **Mobile alerts (SD-3694):** status and time chips sit on top; the name is centred with the avatar; See more expands its details underneath (was above the chips). Order: chips → avatar + name → title → Client • Bench → See more → details → CTAs.
+- 2026-12-15 — **Mobile alerts (SD-3694):** engineer and client avatars the same size (36px); the name (17px) always sits on the same line as the avatar, wrapping beside it if long.
