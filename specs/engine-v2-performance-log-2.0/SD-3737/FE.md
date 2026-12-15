@@ -28,10 +28,11 @@ A sleek, minimal loading skin on every page and data section of the Internal, Ma
 |---|---|---|
 | Internal | Welcome | heading · 3-column tiles |
 | Internal | Performance | heading · 4 tabs · panel: chips, search, client rows |
-| Internal | Manage V Benches (V3: Subscriptions), Managers & Clients | heading · filter bar · table (until rebuilt: match the existing page) |
+| Internal | Manage V Benches (V3: Subscriptions) | heading · filter bar · table (until rebuilt: match the existing page) |
+| Internal | Managers & Clients | heading · 2 stat tiles · 2 tabs · panel: search, table |
 | Internal | Channel & Billing | heading · search + button · stat cards grid |
 | Internal | Engagements | heading · 2 tabs + button · 3 filters · table |
-| Internal | Vetting | heading · 2 tabs · panel: chips + button, search, skill rows |
+| Internal | Vetting | heading · 2 tabs · panel: chips + buttons, search, skill rows |
 | Internal | Admin | heading + button · panel: search, person rows |
 | Manager | Welcome | heading · 3-column tiles |
 | Manager | Performance | heading · search · 3 filters · label · review cards |

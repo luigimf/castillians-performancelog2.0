@@ -21,8 +21,8 @@ One card per side panel item, in **side panel order**, Admin last. Icons are the
 | Manage V Benches | benches | #FAF3CF / #9C8A2E | "Set up and manage clients' Virtual Benches." | Manage V Benches (SD-3688) |
 | Channel & Billing | channels | #E8F1FD / #3B7DD8 | "Manage channels, client billing and engineer invoicing." | Channel & Billing |
 | Engagements | engagements | #F2F6D9 / #A3B83A | "Track engineer engagements across clients." | Engagements |
-| Vetting | vetting | #E5F4E2 / #4E9A45 | "Vet engineers and manage their references." | Vetting (SD-3688) |
-| Managers & Clients | people | #FCEBF2 / #D0558A | "Manage client accounts and their managers." | Managers & Clients (SD-3688) |
+| Vetting | vetting | #E5F4E2 / #4E9A45 | "Vet new skills and reviews from engineers." | Vetting (SD-3738) |
+| Managers & Clients | people | #FCEBF2 / #D0558A | "Manage client accounts and their managers." | Managers & Clients (SD-3739) |
 | Admin | admin | #E4F6F5 / #45BFBA | "Platform settings and admin tools." | Admin |
 
 Card style and grid exactly as SD-3734 §3: 20px padding, 40px tile (20px icon), title 17px, text 15px; max 3 columns (min 240px, drops to 2 / 1 when narrow), 16px gap, all cards the same height.

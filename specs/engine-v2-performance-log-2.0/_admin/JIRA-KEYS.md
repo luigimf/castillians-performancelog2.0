@@ -2,7 +2,7 @@
 
 ## Epics (all new, this release only)
 - SD-3674 Performance Log 2.0 — Core Logic (SD-3676 – SD-3687)
-- SD-3721 Performance Log 2.0 — Internal Dashboard (SD-3688 – SD-3698, SD-3736)
+- SD-3721 Performance Log 2.0 — Internal Dashboard (SD-3688 – SD-3698, SD-3736, SD-3738, SD-3739)
 - SD-3722 Performance Log 2.0 — Manager Dashboard (SD-3699 – SD-3706, SD-3733, SD-3735)
 - SD-3723 Performance Log 2.0 — Engineer Dashboard (SD-3707 – SD-3712, SD-3732, SD-3734)
 - SD-3724 Performance Log 2.0 — Email Notifications (SD-3713 – SD-3718)

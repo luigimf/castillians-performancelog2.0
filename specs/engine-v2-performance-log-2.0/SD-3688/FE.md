@@ -17,7 +17,8 @@ Angular handoff for **SD-3688**.
 | Item | Target |
 |---|---|
 | Performance | this page |
-| Manage V Benches · Vetting · Managers & Clients | existing pages, shown **inside the shell** (same tab, side panel beside them) — see §2a |
+| Manage V Benches | existing page, shown **inside the shell** (same tab, side panel beside it) — see §2a |
+| Vetting · Managers & Clients | **redesigned** to the design system, inside the shell: SD-3738 (Vetting), SD-3739 (Managers & Clients) |
 | Channel & Billing · Engagements | Engine V2 pages |
 | Admin (bottom) | SD-3698 |
 | User row | avatar + full name |
@@ -59,5 +60,6 @@ Manage V Benches (`/admin/virtual-benches`), Vetting (`/admin/vetting`) and Mana
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-15:** Vetting and Managers & Clients are now redesigned (SD-3738, SD-3739); only Manage V Benches stays an existing page inside the shell.
 - **2026-12-14:** Manage V Benches, Vetting and Managers & Clients open inside the shell (§2a), not in a new tab. Prototype shows empty pages with a DEV note.
 - **2026-12-11:** Rewritten to full depth.
