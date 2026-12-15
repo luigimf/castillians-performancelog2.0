@@ -1,0 +1,53 @@
+# FE — Engineer: Welcome screen
+
+Angular handoff for **SD-3734**.
+
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
+
+---
+
+## 1. What
+The page an engineer lands on after log in (today `castillians.com/engineer-dashboard/welcome`) is rebuilt **inside the new Engineer dashboard shell** (side panel beside it, no old navbar / menubar). Same route; it remains the post-login landing page.
+
+## 2. Header
+- Eyebrow `ENGINEER ACCOUNT` (Bricolage 600, 14px, 0.08em, uppercase, #525252).
+- `Welcome back, <full name>` (Bricolage 700, 52px).
+- Avatar 64px with the blue vetted badge (when vetted) + status `Open to work` (green dot) — same status as today.
+- Right: **Vetted** card (#EAF4FE, 1px #BFDDFB, badge + VETTED, button **What it means** → Vetted modal) and **Castillian** card (#DADADA, CASTILLIAN, button **Learn More** → Castillian modal). Buttons 35px tertiary. Show / grey them per the engineer's status exactly as the live page does.
+
+## 3. Cards (one grid, auto-fill min 280px, 20px gap)
+Icons are the **side panel icons** (20px line icons at 32px); tiles keep the live page's colour coding.
+
+| Card | Icon | Tile / icon | Opens (inside the shell) |
+|---|---|---|---|
+| Work Log *(new)* | worklog | #E8F1FD / #3B7DD8 | Work Log |
+| Invoices *(new)* | invoice | #FCEBF2 / #D0558A | Invoices |
+| My Work | engagements (Work Tracker) | #F2F6D9 / #A3B83A | Work Tracker |
+| My Performance Log | performance | #EFEDFB / #7462D6 | Performance |
+| My CV Summary | CV (doc + person, same line style) | #FCF0E4 / #E59B45 | existing CV Summary page, inside the shell |
+| My Profile | person (same line style) | #E4F6F5 / #45BFBA | My Profile (SD-3732) |
+
+Card: white, 1px #E5E5E5, 12px corners, 28px padding, 64px tile (8px corners), title Bricolage 700 24px, text 15px #525252, subtle hover. Copy fix: "Build your track record **by** requesting performance reviews for your work."
+
+## 4. Modals (redesigned to the design system)
+White, 12px corners, 1px #E5E5E5 + soft shadow, max 820px, 48/40px padding, centred text, 35px square close (×), scrim closes.
+- **Vetted:** Vetted chip · "Well done! You're part of our vetted network." · body copy as live · three points with 56px tinted circle icons (Reviewed by past managers or clients · Proven track record on hard and soft skills · Top 5% of specialists in our network) · **Back to page** (40px secondary, closes).
+- **Castillian:** overlapping avatars of Castillians · eyebrow BECOME A CASTILLIAN · "Join the elite of the network and accelerate to interviews" · three points (Reach our benchmark · Become a Castillian · Top projects that pay, copy as live) · **Become a Castillian** (40px primary) → existing Castillian application flow.
+
+## 5. Responsive
+Header wraps (status cards drop below the name), card grid reflows with the panel open / closed; modals fit the screen with 24px margin and scroll inside.
+
+## 6. Prototype parity
+| Open | Compare |
+|---|---|
+| Engineer Dashboard → Signed in as → **Welcome screen · after log in** | header, status cards, six cards |
+| What it means / Learn More | the two modals |
+| Each card | opens its page inside the shell (CV Summary = empty page with DEV note) |
+---
+
+## Reference
+- Jira: SD-3734 · Related: SD-3707, SD-3732
+- Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Engineer Dashboard
+
+## Change log
+- **2026-12-15:** Created.

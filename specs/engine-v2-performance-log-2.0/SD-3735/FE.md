@@ -1,0 +1,41 @@
+# FE — Manager: Welcome screen
+
+Angular handoff for **SD-3735**.
+
+> Rules `PL-BE-nn` / `PL-FE-nn` / `PL-S*` → `../ENGINEERING-BRIEF.md`. Read **§S** first. Platform §G → `specs/PLATFORM-BRIEF.md`.
+
+---
+
+## 1. What
+The page a client manager lands on after log in is rebuilt **inside the new Manager dashboard shell** (side panel beside it, no old menubar; cobranded accounts get their side panel branding and short footer, SD-3733). Same route; remains the post-login landing page.
+
+## 2. Header
+Eyebrow `MANAGER ACCOUNT` + `Welcome back, <name>` (as the Engineer Welcome screen, SD-3734).
+
+## 3. Cards
+Icons are the **side panel icons**; tiles keep the live page's colour coding.
+
+| Card | Icon | Tile / icon | Opens (inside the shell) | Who |
+|---|---|---|---|---|
+| Engineer Finder | finder | #F7E1D9 / #C95F3A | Engineer Finder | all |
+| Virtual Benches *(was "V Benches")* | benches | #FAF3CF / #9C8A2E | Virtual Benches | all |
+| Performance Log | performance | #EFEDFB / #7462D6 | Performance | all |
+| Subscriptions *(new)* | channels | #E8F1FD / #3B7DD8 | Subscriptions | client Admins |
+| Organisation *(new)* | people | #FCEBF2 / #D0558A | Organisation | client Admins |
+| Brand Profile | brand (TM in circle, same line style) | #E5F4E2 / #4E9A45 | existing Brand Profile page, inside the shell | all |
+| Manager Profile | person | #E4F6F5 / #45BFBA | My profile (SD-3706) | all |
+
+Card styling as SD-3734 §3. Grid reflows with the panel open / closed.
+
+## 4. Prototype parity
+| Open | Compare |
+|---|---|
+| Manager Dashboard → Signed in as → **Welcome screen · after log in** | header + cards (Rachel Ortiz = Admin: 7 cards) |
+| Brand Profile | empty page with DEV note |
+---
+
+## Reference
+- Jira: SD-3735 · Related: SD-3699, SD-3733, SD-3734
+
+## Change log
+- **2026-12-15:** Created.
