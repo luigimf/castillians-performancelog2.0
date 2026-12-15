@@ -13,18 +13,17 @@ The Vetting page (`/admin/vetting`) redesigned to the design system, **inside th
 - Heading **Vetting** (42px) · "Vet skills to add to our platform's database, and reviews obtained by engineers."
 - Tabs **Skills** · **Reviews** (page tab style).
 - **Skills** card:
-  - Filter chips: **All** · **New** (blue dot) · **Previously ignored** (red dot), each with a count. Right: **View platform skills** · **+ Add a skill**.
+  - Filter chips: **All** · **New** (blue dot) · **Previously ignored** (red dot), each with a count. Right: **View platform skills**.
   - Search "Search skills".
   - Line "Click a name to reword it before adding. Newest first." with **Add all shown** · **Ignore all shown** (apply to the rows currently shown).
-  - Rows (newest first): editable name (looks like text; border on hover / focus) · status pill (**New** blue, **Previously ignored** red, **Added by you** grey) · segmented **Add** / **Ignore** (click again to undo). Row tints green when Add, red when Ignore.
+  - Rows (newest first): editable name (looks like text; border on hover / focus) · status pill (**New** blue, **Previously ignored** red) · segmented **Add** / **Ignore** (click again to undo). Row tints green when Add, red when Ignore.
   - **Show more (n remaining)**, 12 at a time.
   - Sticky footer: summary ("3 to add · 2 to ignore", or "Choose Add or Ignore for each skill, then submit.") · **Clear** · **Submit** (disabled until there is a decision).
-- **Reviews** tab: same functions as today; restyle with the same card, filter, search and row patterns.
+- **Reviews** tab: nothing yet. A card: **"This section is coming soon"** (Bricolage 700, 30px) · "Here you’ll be able to view and action reviews obtained by engineers."
 
 ## 3. Rules
 - **Duplicate check** (as today's "Skill name already exists"): a name that matches a platform skill or another row (case-insensitive) shows an inline error under the name ("“Java” is already a platform skill.") and **Add is disabled** for that row; Ignore stays available. Empty name: "Enter a skill name."
 - **Submit** applies every decision: added skills join the platform library (with the reworded name), ignored skills leave the list (they come back as Previously ignored if submitted again). Toast: "2 skills added to the platform · 1 ignored".
-- **Add a skill** adds an empty row at the top (Added by you, set to Add).
 - **View platform skills** opens a modal: count, search, alphabetical list.
 
 ## 4. Responsive
@@ -44,4 +43,5 @@ Rows wrap: name on top, pill and Add / Ignore below on narrow widths. Footer sta
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal Dashboard → Vetting
 
 ## Change log
+- **2026-12-15:** Add a skill removed; Reviews tab shows a "coming soon" card.
 - **2026-12-15:** Created.
