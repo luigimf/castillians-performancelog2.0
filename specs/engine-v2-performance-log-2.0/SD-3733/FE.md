@@ -33,7 +33,7 @@ Cobranded manager accounts get the Castillians **short footer** at the end of ev
 ## 3. Prototype parity
 | Open | Compare |
 |---|---|
-| Manager Dashboard → Signed in as **Elena Kovač · Cobranded** (TD SYNNEX, first in the list) | client logo top of panel, Powered by above Log out (Exertis logo = placeholder upload) |
+| Manager Dashboard → Signed in as **Elena Kovač · Cobranded** (TD SYNNEX, third in the list, after Rachel Ortiz and James Whitmore) | client logo top of panel, Powered by above Log out (Exertis logo = placeholder upload) |
 | Same, collapse the panel | rail shows toggle only |
 | Same, 390px → menu | top bar shows client logo; drawer as expanded |
 | Same, scroll to the end of any page | short footer; resize / toggle the panel to see the tablet and mobile layouts |
