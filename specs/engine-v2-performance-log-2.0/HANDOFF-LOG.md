@@ -453,3 +453,4 @@ All tooltips: white, 1px `--gray-150`, radius 12, `0 8px 30px rgba(0,0,0,.10)`, 
 - 2026-12-15 — **Mobile alert and action cards (SD-3694, SD-3695):** at ≤640, each action's title sits on its own line under the type chip at 18px (Bricolage 700); each alert's subject (engineer or client) is 19px and the divider between alerts is `#E5E5E5`, so alerts are easy to tell apart. Desktop unchanged.
 - 2026-12-15 — **Mobile alerts (SD-3694):** padding 20px top and bottom (equal); spacing between the lines of each alert reduced to 10px (title → chips 12px).
 - 2026-12-15 — **Managers & Clients (SD-3739):** Account admin "Not set" option removed; every client always has an Account admin (defaults to its first manager).
+- 2026-12-15 — **Mobile alerts (SD-3694):** status and time chips sit on top; the name is centred with the avatar; See more expands its details underneath (was above the chips). Order: chips → avatar + name → title → Client • Bench → See more → details → CTAs.
