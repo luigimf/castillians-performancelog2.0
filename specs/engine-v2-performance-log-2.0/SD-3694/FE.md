@@ -31,7 +31,7 @@ Angular handoff for **SD-3694**.
 |---|---|
 | > 1100 | right of the alert |
 | ≤ 1100 | own line under the alert, left-aligned with the text |
-| ≤ 640 | flush left |
+| ≤ 640 | flush left. Subject (engineer or client name) 17px, always on the same line as the avatar (long names wrap beside it); engineer and client avatars both 36px; divider between alerts 1px `#E5E5E5` so each alert reads as its own block. Padding 20px top and bottom (avatar not pulled up); 10px between lines; CTAs 14px below. Order: status + time chips on top → avatar with the name centred beside it → title → Client • Bench → See more → expanded details (under See more) → CTAs |
 
 Card padding matches the Engineers tab.
 
@@ -49,5 +49,9 @@ Card padding matches the Engineers tab.
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-15:** Mobile (≤ 640): engineer and client avatars both 36px; name 17px and always on the avatar's line.
+- **2026-12-15:** Mobile (≤ 640): chips moved to the top; name centred with the avatar; See more now opens its details underneath it, not above.
+- **2026-12-15:** Mobile (≤ 640): equal 20px top and bottom padding; tighter spacing between the lines of each alert.
+- **2026-12-15:** Mobile (≤ 640): subject name larger (19px) and a clearer divider between alerts, so each alert is easy to tell apart.
 - **2026-12-12:** Checked against the prototype: tab order and names, categorised search, Received dropdown, Show dismissed / Restore all, no Unread-only, check-in alert has no View client, See more ×10, shared state.
 - **2026-12-11:** Rewritten to full depth.

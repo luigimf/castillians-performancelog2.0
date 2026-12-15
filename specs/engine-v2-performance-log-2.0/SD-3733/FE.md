@@ -10,6 +10,8 @@ Angular handoff for **SD-3733**.
 Cobranded clients (client record **Cobranded platform = Yes**) have their own URL and, today, their own top menubar (client logo left, "Powered by Castillians" right). The new dashboards have no top menubar when signed in, so the branding moves into the side panel. The cobranded URL is unchanged.
 
 ## 2. Side panel (cobranded account)
+**Every manager associated with a cobranded client** sees the cobranded side panel and short footer; it is a client setting, not a per-manager one.
+
 | Area | Not cobranded (today's new UI) | Cobranded |
 |---|---|---|
 | Top of panel (expanded) | Castillians logo | **Client logo**, the uploaded SVG at **157 × 56px** (`object-fit: contain`, left aligned), in place of the Castillians logo. Collapse button stays to its right. |
@@ -33,7 +35,7 @@ Cobranded manager accounts get the Castillians **short footer** at the end of ev
 ## 3. Prototype parity
 | Open | Compare |
 |---|---|
-| Manager Dashboard → Signed in as **Elena Kovač · Cobranded** (TD SYNNEX, third in the list, after Rachel Ortiz and James Whitmore) | client logo top of panel, Powered by above Log out (Exertis logo = placeholder upload) |
+| Manager Dashboard → Signed in as **Elena Kovač · Cobranded** or **James Whitmore** (both TD SYNNEX, a cobranded client) | client logo top of panel, Powered by above Log out (Exertis logo = placeholder upload) |
 | Same, collapse the panel | rail shows toggle only |
 | Same, 390px → menu | top bar shows client logo; drawer as expanded |
 | Same, scroll to the end of any page | short footer; resize / toggle the panel to see the tablet and mobile layouts |
@@ -45,5 +47,6 @@ Cobranded manager accounts get the Castillians **short footer** at the end of ev
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Manager Dashboard
 
 ## Change log
+- **2026-12-15:** Cobranding applies to every manager of a cobranded client (prototype: all TD SYNNEX managers). Turning it off in Managers & Clients (SD-3739) removes it for them.
 - **2026-12-14:** §2a short footer for cobranded accounts (Figma desktop / tablet / mobile).
 - **2026-12-14:** Created.

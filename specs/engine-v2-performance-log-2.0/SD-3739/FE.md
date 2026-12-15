@@ -11,22 +11,28 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
 
 ## 2. Page
 - Heading **Managers & Clients** · "All clients are created on Zoho and shown below."
-- Two stat tiles: **Total managers** (info: "Total number of registered managers on Zoho.") · **Total clients** (info: "Total number of clients on Zoho.").
+- Two stat tiles: **Total managers** · **Total clients**, each with an info icon and a design-system tooltip on hover / focus: "Total number of registered managers on Zoho." · "Total number of clients created on Zoho."
 - Tabs **Managers** · **Clients**.
 - Card: search (clear ×) and table; **Show more (n remaining)**, 10 at a time; table scrolls sideways on narrow screens.
-  - **Managers:** Manager (avatar, name) · Client (type chip SI / VAD / Enterprise + name, or —) · Contact (email, phone) · Special client · **View details**.
+  - **Managers:** Manager (avatar, name) · Client (type chip SI / VAD / Enterprise + name, or —) · Contact (email, phone) · **View details**. (No Special client column.)
   - **Clients:** Client (avatar, name, type chip) · Account admin · Cobranded (Yes / No pill) · Catalogue access (Yes / No pill) · **View details**.
+
+## 2a. Modals and fields
+- Modals **1060px** wide (max 100%), 36 / 40px padding, scroll inside; sections in bordered cards. Details sections in **2 columns**; Cobranded and Catalogue sections in **3 columns**; one column on mobile.
+- **Every dropdown is the design-system Dropdown** (field variant), never a native select. Multi-selects use the same field look with checkbox options.
+- Grouped fields (vanity URL with `.castillians.com`, `@` domain) carry a 1px #E5E5E5 border on the group.
 
 ## 3. Manage manager (modal)
 "Managing <name> at <client> (<type>). All changes are synced with Zoho."
-- **Account access:** status pill **Not accessed** (red) · **Invite sent** (amber) · **Active** (green). **Send invite** (becomes **Resend invite** once sent). Help: "Send this for a manager to access their account. Typically used once we've set up their benches and are ready to hand over their account."
+- **Account access:** status pill (current statuses, e.g. **Not accessed**) · **Send invite** (always this label). **DEV: keep whatever is current here: invite behaviour, statuses and email templates.** Help: "Send this for a manager to access their account. Typically used once we've set up their benches and are ready to hand over their account."
+- **Client:** read-only, "Set on Zoho." A manager's client is only assigned on Zoho, as today.
 - **Manager details:** First name · Last name · Position · Contact number (country code + number) · Email (read-only, lock icon: "This email is linked to the account and can't be changed.") · Currency (EUR / USD / GBP: "The currency this manager sees across the platform.").
 - **Save changes** · **Cancel**.
 
 ## 4. Manage client (modal)
 "Managing <client>. All changes are synced with Zoho."
-- **Client details:** Client name · Client type (SI / VAD / Enterprise) · Account admin (managers of this client: "Defaults to the first manager to log in for this account.").
-- **Cobranded platform set-up** (SD-3733): Cobranded client Yes / No. When Yes: Vanity URL `<name>.castillians.com` · Publish Yes / No ("No unpublishes the page but keeps the information.") · Logo upload (SVG, 157 × 56px; preview + Delete) · Client domains (`@` list, remove, **+ Add domain**: "Only emails on these domains can sign up on the cobranded platform.").
+- **Client details:** Client name · Client type (SI / VAD / Enterprise) · Account admin (managers of this client: "Defaults to the first manager to log in for this account."). **Always set:** no "Not set" option; a client always has one Account admin.
+- **Cobranded platform set-up** (SD-3733): Cobranded client Yes / No — applies to **every manager of this client**. When Yes: Vanity URL `<name>.castillians.com` · Publish Yes / No ("No unpublishes the page but keeps the information.") · Logo upload (SVG, 157 × 56px; preview + Delete) · Client domains (`@` list, remove, **+ Add domain**: "Only emails on these domains can sign up on the cobranded platform.").
 - **Technology Capacity Catalogue access:** Catalogue access Yes / No. When Yes: **Managers with access** and **Virtual Benches shown** — multi-selects with an **All** option on top ("Managers added later get access while this is on All." / "Benches published later appear automatically while this is on All.").
 - **Save changes** · **Cancel**. Toast: "Changes saved and synced with Zoho."
 
@@ -44,4 +50,7 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal Dashboard → Managers & Clients
 
 ## Change log
+- **2026-12-15:** Account admin is always set: "Not set" option removed.
+- **2026-12-15:** Modals 1060px, 2-column details as the current page; design-system dropdowns; grouped field borders.
+- **2026-12-15:** Special client column removed; always "Send invite" (current invite, statuses and templates kept); client read-only (Zoho only); stat tooltips; Clients table keeps Account admin and Catalogue access.
 - **2026-12-15:** Created.

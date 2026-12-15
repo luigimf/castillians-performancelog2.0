@@ -15,7 +15,7 @@ Add to the signed-in manager's session / shell payload:
 "cobrand": { "enabled": true, "clientName": "TD SYNNEX", "logoUrl": "https://…/logo.svg" }
 ```
 - `enabled: false` (or no logo uploaded) → FE shows the standard Castillians panel.
-- Resolved from the manager's own client account (the client they belong to), not from the benches in view.
+- Resolved from the manager's own client account (the client they belong to), not from the benches in view: **every manager of a cobranded client** gets `enabled: true`.
 - Applies on both the cobranded URL and the standard URL once signed in.
 
 ## Test cases
@@ -26,7 +26,7 @@ Add to the signed-in manager's session / shell payload:
 
 ## Reference
 - Jira: SD-3733
-- Prototype: Manager Dashboard → Elena Kovač · Cobranded
+- Prototype: Manager Dashboard → Elena Kovač · Cobranded or James Whitmore (TD SYNNEX); set in Internal → Managers & Clients (SD-3739)
 
 ## Change log
 - **2026-12-14:** Created.

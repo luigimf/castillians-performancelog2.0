@@ -189,6 +189,7 @@ Responsive: segmented tabs → full-width dropdown at ≤760px; Internal page ta
 ---
 
 ## 5. Layout and navigation
+- **Position by breakpoint (2026-12-15):** desktop (side panel) 72px from the top, 32px from the right. **≤1024px** (top bar showing): always 12px under the top bar (`top: top bar bottom + 12px`), 16px from the right, above the top bar and side panel (z-index over both); never behind or over the top bar. **≤640px (mobile):** full width at the top under the top bar (12px side margins, 8px under the bar) and smaller: padding 10px 14px, 12px corners, 2px border `#88EEA7`, 20px check, "Success!" 15px, message 12px, 10px gap. No longer at the bottom of the screen.
 
 ### 5.1 Page frame
 - Page `#F9F9FB`; content max-width **1184px**, `padding: 40px 32px 80px` (1520px with 40px gutters when the Internal side panel is collapsed on desktop).
@@ -283,6 +284,7 @@ One template for /terms-and-conditions and /privacy-policy; grey `#F8F8F8` heade
 - **2026-12-12:** Modal close: every close button in the Platform Pages modals (work log, invite members, help, upload invoice, hours / plan requests, new Virtual Bench, subscriptions, report and invoicing reports, add brand) moved from a bare 16–18px × to the 35px square (V2 and V3). Info icon: Actions / Alerts header buttons already use the canonical icon.
 - **2026-12-12:** Reference page: avatars now the design-system Avatar; side panel and log-out icons, info and padlock SVGs copied from the build. Second info-icon variant in the prototype (Actions / Alerts headers) recorded.
 - **2026-12-12:** Checked against the build and corrected: segmented tabs (500 15px, selected shadow), dropdown panel (shadow 0 4px 41px, rows 9 × 10px, no check mark), pager (40px buttons, label between), side panel items (46px, weight unchanged when selected), tooltips (1px --gray-150, 12px corners), flag / status chips fully round, check-in amber `#FFF1E0` / `#B4560B`, Trust Rating star glyph. Prototype aligned to the standard: section dividers 2px `#F2F2F2` → 1px `#EDEDED`; Trust Rating and reference modal scrims → `rgba(20,19,19,.4)`. DS override table added (brief PL-FE-07).
+- **2026-12-15:** Toasts sit under the top bar at ≤1024px and are full width and smaller at the top on mobile.
 - **2026-12-12:** Toast and vetted badge recorded as they are in the build (SuccessToast; `vetted.svg`); the reference page corrected to match.
 - **2026-12-12:** Rewritten as one current standard: values consolidated by component (old per-item sections and loose notes merged; superseded values removed — 4px corners, 2px strokes, single 40px button size, 18 → 9px mobile gutters). Component reference page added (`UI Component Reference.dc.html`). Bench rating on cards recorded as figure only (4 Dec decision).
 - **2026-12-11:** Agreed to publish a component reference page with the UI enhancements spec.
