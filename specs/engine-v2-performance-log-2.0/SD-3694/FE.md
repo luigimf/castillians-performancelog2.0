@@ -31,7 +31,7 @@ Angular handoff for **SD-3694**.
 |---|---|
 | > 1100 | right of the alert |
 | ≤ 1100 | own line under the alert, left-aligned with the text |
-| ≤ 640 | flush left |
+| ≤ 640 | flush left. Subject (engineer or client name) 19px; divider between alerts 1px `#E5E5E5` so each alert reads as its own block |
 
 Card padding matches the Engineers tab.
 
@@ -49,5 +49,6 @@ Card padding matches the Engineers tab.
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-15:** Mobile (≤ 640): subject name larger (19px) and a clearer divider between alerts, so each alert is easy to tell apart.
 - **2026-12-12:** Checked against the prototype: tab order and names, categorised search, Received dropdown, Show dismissed / Restore all, no Unread-only, check-in alert has no View client, See more ×10, shared state.
 - **2026-12-11:** Rewritten to full depth.

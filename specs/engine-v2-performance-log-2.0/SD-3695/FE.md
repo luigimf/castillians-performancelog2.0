@@ -25,7 +25,7 @@ Angular handoff for **SD-3695**.
 |---|---|
 | > 1100 | table with column headers |
 | ≤ 1100 | headers hidden, cells labelled inline; chip + title + Client • Bench + manager on one centred row; Issue under Owner, Outcome under Priority |
-| ≤ 640 | two columns; buttons full width; chevron → full-width `See more / See less` + chevron; Create action / Mark all as resolved left-aligned |
+| ≤ 640 | action title on its own line under the type chip, Bricolage 700 18px; two columns; buttons full width; chevron → full-width `See more / See less` + chevron; Create action / Mark all as resolved left-aligned |
 
 ## 4. Prototype parity
 | Open | Compare |
@@ -40,6 +40,7 @@ Angular handoff for **SD-3695**.
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-15:** Mobile (≤ 640): action title moved to its own line under the type chip and set larger (18px) so it stands out.
 - **2026-12-12:** Row: due date removed (actions have none) and "Issue / Outcome" inputs replaced by the issue chip; Outcome is derived (SD-3684).
 - **2026-12-12:** Checked against the prototype: filter options and defaults, sort options, derived outcome, disregarded rows, See more ×10.
 - **2026-12-11:** Rewritten to full depth.
