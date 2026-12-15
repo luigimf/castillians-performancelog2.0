@@ -27,6 +27,8 @@ Icons are the **side panel icons**; tiles keep the live page's colour coding.
 
 Cards follow the **side panel order**, then Brand Profile and Manager Profile. Card styling and grid as SD-3734 §3 (max 3 columns, equal heights). Grid reflows with the panel open / closed.
 
+Card copy (body text): Performance Log "Rate and track the progress of engineers on your Virtual Benches." · Virtual Benches "View your ongoing benches of engineering capacity." · Engineer Finder "Proactively search through our vetted engineering network."
+
 ## 4. Prototype parity
 | Open | Compare |
 |---|---|
