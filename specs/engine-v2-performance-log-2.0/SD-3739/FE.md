@@ -26,7 +26,7 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
 ## 4. Manage client (modal)
 "Managing <client>. All changes are synced with Zoho."
 - **Client details:** Client name · Client type (SI / VAD / Enterprise) · Account admin (managers of this client: "Defaults to the first manager to log in for this account.").
-- **Cobranded platform set-up** (SD-3733): Cobranded client Yes / No. When Yes: Vanity URL `<name>.castillians.com` · Publish Yes / No ("No unpublishes the page but keeps the information.") · Logo upload (SVG, 157 × 56px; preview + Delete) · Client domains (`@` list, remove, **+ Add domain**: "Only emails on these domains can sign up on the cobranded platform.").
+- **Cobranded platform set-up** (SD-3733): Cobranded client Yes / No — applies to **every manager of this client**. When Yes: Vanity URL `<name>.castillians.com` · Publish Yes / No ("No unpublishes the page but keeps the information.") · Logo upload (SVG, 157 × 56px; preview + Delete) · Client domains (`@` list, remove, **+ Add domain**: "Only emails on these domains can sign up on the cobranded platform.").
 - **Technology Capacity Catalogue access:** Catalogue access Yes / No. When Yes: **Managers with access** and **Virtual Benches shown** — multi-selects with an **All** option on top ("Managers added later get access while this is on All." / "Benches published later appear automatically while this is on All.").
 - **Save changes** · **Cancel**. Toast: "Changes saved and synced with Zoho."
 
