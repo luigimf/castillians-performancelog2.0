@@ -12,7 +12,7 @@ The page an engineer lands on after log in (today `castillians.com/engineer-dash
 ## 2. Header
 - `Welcome back, <first name>` (no account eyebrow above it) (Bricolage 700, 52px).
 - No avatar and no "Open to work" status on this page.
-- Right: **Vetted** card (#EAF4FE, 1px #BFDDFB, badge + VETTED, button **What it means** → Vetted modal) and **Castillian** card (#DADADA, CASTILLIAN, button **Learn More** → Castillian modal). Compact: column 236px wide (min 220px), 8px apart; each card 8px / 14px padding, label Bricolage 700 13px, 18px badge, 32px button (13px text). Buttons 35px tertiary. Show / grey them per the engineer's status exactly as the live page does.
+- No Vetted or Castillian status cards, and no Vetted / Castillian modals (removed 15 Dec).
 
 ## 3. Cards (one grid: max 3 columns, min 240px each so it drops to 2 / 1 when narrow; 16px gap; all rows the same height)
 Cards follow the **side panel order** (Work Log, Invoices, Performance, Specialist Work, Work Tracker), then CV Summary and Profile.
@@ -34,19 +34,13 @@ Card copy (body text): Work Log "Log the hours you work on each Virtual Bench yo
 
 **DEV: card links.** Each card links to its page. The page opens in the same screen, inside the new shell: side panel beside it (same open / closed state), the matching panel item highlighted, no old navbar / menubar and no new tab.
 
-## 4. Modals (redesigned to the design system)
-White, 12px corners, 1px #E5E5E5 + soft shadow, max 820px, 48/40px padding, centred text, 35px square close (×), scrim closes.
-- **Vetted:** Vetted chip · "Well done! You're part of our vetted network." · body copy as live · three points with 56px tinted circle icons (Reviewed by past managers or clients · Proven track record on hard and soft skills · Top 5% of specialists in our network) · **Back to page** (40px secondary, closes).
-- **Castillian:** overlapping avatars of Castillians · eyebrow BECOME A CASTILLIAN · "Join the elite of the network and accelerate to interviews" · three points (Reach our benchmark · Become a Castillian · Top projects that pay, copy as live) · **Become a Castillian** (40px primary) → existing Castillian application flow.
-
-## 5. Responsive
-Header wraps (status cards drop below the name), card grid reflows with the panel open / closed; modals fit the screen with 24px margin and scroll inside.
+## 4. Responsive
+Card grid reflows with the panel open / closed.
 
 ## 6. Prototype parity
 | Open | Compare |
 |---|---|
-| Engineer Dashboard → Signed in as → **Welcome screen · after log in** | header, status cards, seven cards |
-| What it means / Learn More | the two modals |
+| Engineer Dashboard → Signed in as → **Welcome screen · after log in** | header, seven cards |
 | Each card | opens its page inside the shell (CV Summary = empty page with DEV note) |
 ---
 
@@ -56,3 +50,4 @@ Header wraps (status cards drop below the name), card grid reflows with the pane
 
 ## Change log
 - **2026-12-15:** Created.
+- **2026-12-15:** Vetted and Castillian cards and their modals removed.
