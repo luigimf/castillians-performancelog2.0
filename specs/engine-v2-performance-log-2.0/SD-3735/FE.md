@@ -10,7 +10,7 @@ Angular handoff for **SD-3735**.
 The page a client manager lands on after log in is rebuilt **inside the new Manager dashboard shell** (side panel beside it, no old menubar; cobranded accounts get their side panel branding and short footer, SD-3733). Same route; remains the post-login landing page.
 
 ## 2. Header
-Eyebrow `MANAGER ACCOUNT` + `Welcome back, <name>` (as the Engineer Welcome screen, SD-3734).
+`Welcome back, <first name>`, no account eyebrow (as the Engineer Welcome screen, SD-3734).
 
 ## 3. Cards
 Icons are the **side panel icons**; tiles keep the live page's colour coding.

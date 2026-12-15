@@ -10,8 +10,7 @@ Angular handoff for **SD-3734**.
 The page an engineer lands on after log in (today `castillians.com/engineer-dashboard/welcome`) is rebuilt **inside the new Engineer dashboard shell** (side panel beside it, no old navbar / menubar). Same route; it remains the post-login landing page.
 
 ## 2. Header
-- Eyebrow `ENGINEER ACCOUNT` (Bricolage 600, 14px, 0.08em, uppercase, #525252).
-- `Welcome back, <full name>` (Bricolage 700, 52px).
+- `Welcome back, <first name>` (no account eyebrow above it) (Bricolage 700, 52px).
 - Avatar 64px with the blue vetted badge (when vetted) + status `Open to work` (green dot) — same status as today.
 - Right: **Vetted** card (#EAF4FE, 1px #BFDDFB, badge + VETTED, button **What it means** → Vetted modal) and **Castillian** card (#DADADA, CASTILLIAN, button **Learn More** → Castillian modal). Buttons 35px tertiary. Show / grey them per the engineer's status exactly as the live page does.
 
@@ -27,7 +26,7 @@ Icons are the **side panel icons** (20px line icons at 32px); tiles keep the liv
 | My CV Summary | CV (doc + person, same line style) | #FCF0E4 / #E59B45 | existing CV Summary page, inside the shell |
 | My Profile | person (same line style) | #E4F6F5 / #45BFBA | My Profile (SD-3732) |
 
-Card: white, 1px #E5E5E5, 12px corners, 28px padding, 64px tile (8px corners), title Bricolage 700 24px, text 15px #525252, subtle hover. Copy fix: "Build your track record **by** requesting performance reviews for your work."
+Card: white, 1px #E5E5E5, 12px corners, 20px padding, 40px tile (8px corners, 20px icon), title Bricolage 700 17px (12px below the tile), text 15px #525252 (4px below the title), subtle hover. Copy fix: "Build your track record **by** requesting performance reviews for your work."
 
 ## 4. Modals (redesigned to the design system)
 White, 12px corners, 1px #E5E5E5 + soft shadow, max 820px, 48/40px padding, centred text, 35px square close (×), scrim closes.
