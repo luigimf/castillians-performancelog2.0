@@ -17,6 +17,11 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
   - **Managers:** Manager (avatar, name) · Client (type chip SI / VAD / Enterprise + name, or —) · Contact (email, phone) · **View details**. (No Special client column.)
   - **Clients:** Client (avatar, name, type chip) · Account admin · Cobranded (Yes / No pill) · Catalogue access (Yes / No pill) · **View details**.
 
+## 2a. Modals and fields
+- Modals **1060px** wide (max 100%), 36 / 40px padding, scroll inside; sections in bordered cards. Details sections in **2 columns**; Cobranded and Catalogue sections in **3 columns**; one column on mobile.
+- **Every dropdown is the design-system Dropdown** (field variant), never a native select. Multi-selects use the same field look with checkbox options.
+- Grouped fields (vanity URL with `.castillians.com`, `@` domain) carry a 1px #E5E5E5 border on the group.
+
 ## 3. Manage manager (modal)
 "Managing <name> at <client> (<type>). All changes are synced with Zoho."
 - **Account access:** status pill (current statuses, e.g. **Not accessed**) · **Send invite** (always this label). **DEV: keep whatever is current here: invite behaviour, statuses and email templates.** Help: "Send this for a manager to access their account. Typically used once we've set up their benches and are ready to hand over their account."
@@ -45,5 +50,6 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal Dashboard → Managers & Clients
 
 ## Change log
+- **2026-12-15:** Modals 1060px, 2-column details as the current page; design-system dropdowns; grouped field borders.
 - **2026-12-15:** Special client column removed; always "Send invite" (current invite, statuses and templates kept); client read-only (Zoho only); stat tooltips; Clients table keeps Account admin and Catalogue access.
 - **2026-12-15:** Created.
