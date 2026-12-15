@@ -11,7 +11,7 @@ The page an engineer lands on after log in (today `castillians.com/engineer-dash
 
 ## 2. Header
 - `Welcome back, <first name>` (no account eyebrow above it) (Bricolage 700, 52px).
-- Avatar 64px with the blue vetted badge (when vetted) + status `Open to work` (green dot) — same status as today.
+- No avatar and no "Open to work" status on this page.
 - Right: **Vetted** card (#EAF4FE, 1px #BFDDFB, badge + VETTED, button **What it means** → Vetted modal) and **Castillian** card (#DADADA, CASTILLIAN, button **Learn More** → Castillian modal). Buttons 35px tertiary. Show / grey them per the engineer's status exactly as the live page does.
 
 ## 3. Cards (one grid: max 3 columns, min 240px each so it drops to 2 / 1 when narrow; 16px gap; all rows the same height)
@@ -30,6 +30,8 @@ Icons are the **side panel icons** (20px line icons at 32px); tiles keep the liv
 Card: white, 1px #E5E5E5, 12px corners, 20px padding, 40px tile (8px corners, 20px icon), title Bricolage 700 17px (12px below the tile), text 15px #525252 (4px below the title), subtle hover. 
 
 Card copy (body text): Work Log "Log the hours you work on each Virtual Bench you service." · Invoices "View and download the invoices generated from your approved work logs." · My Performance Log "View your performance on the Virtual Benches you service and request professional references." · My Work "View your saved work and the work you've applied for." (no matches) · My CV Summary and My Profile as live.
+
+**DEV: card links.** Each card links to its page. The page opens in the same screen, inside the new shell: side panel beside it (same open / closed state), the matching panel item highlighted, no old navbar / menubar and no new tab.
 
 ## 4. Modals (redesigned to the design system)
 White, 12px corners, 1px #E5E5E5 + soft shadow, max 820px, 48/40px padding, centred text, 35px square close (×), scrim closes.

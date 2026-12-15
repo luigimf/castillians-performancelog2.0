@@ -29,6 +29,8 @@ Cards follow the **side panel order**, then Brand Profile and Manager Profile. C
 
 Card copy (body text): Performance Log "Rate and track the progress of engineers on your Virtual Benches." · Virtual Benches "View your ongoing benches of engineering capacity." · Engineer Finder "Proactively search through our vetted engineering network."
 
+**DEV: card links.** Each card links to its page. The page opens in the same screen, inside the new shell: side panel beside it (same open / closed state), the matching panel item highlighted, no old menubar and no new tab.
+
 ## 4. Prototype parity
 | Open | Compare |
 |---|---|
