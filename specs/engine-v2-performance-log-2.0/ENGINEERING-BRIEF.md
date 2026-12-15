@@ -249,6 +249,9 @@ Every page ends with the existing castillians.com footer, even where the prototy
 | **References only** (Engineer) | 0 reviews → 100% references; no Reviews tab |
 | **Rachel Ortiz** (Manager, Admin on Amazon) | Lineage Amazon → TD SYNNEX visibility |
 | **James Whitmore** (Manager, TD SYNNEX) | Single-client scope |
+| **Elena Kovač** (Manager, TD SYNNEX, cobranded) | Cobranded side panel and short footer (SD-3733) |
+
+In the prototype these three managers are listed first in Manager Dashboard → Signed in as, each labelled "Spec ref: …". The other managers are sample data only.
 
 ---
 
