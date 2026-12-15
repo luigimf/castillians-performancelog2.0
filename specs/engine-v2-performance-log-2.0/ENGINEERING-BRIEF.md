@@ -248,7 +248,7 @@ Every page ends with the existing castillians.com footer, even where the prototy
 | **Paolo Torres** (Engineer) | 2.0 only → ramp |
 | **References only** (Engineer) | 0 reviews → 100% references; no Reviews tab |
 | **Rachel Ortiz** (Manager, Admin on Amazon) | Lineage Amazon → TD SYNNEX visibility |
-| **James Whitmore** (Manager, TD SYNNEX) | Single-client scope |
+| **James Whitmore** (Manager, Admin on TD SYNNEX) | Single-client scope; Admin sees Subscriptions and Organisation |
 | **Elena Kovač** (Manager, TD SYNNEX, cobranded) | Cobranded side panel and short footer (SD-3733) |
 
 In the prototype these three managers are listed first in Manager Dashboard → Signed in as, labelled by type (Multi-client Admin, Single-client Admin, Cobranded), with "Welcome screen · after log in" right after them. The other managers are sample data only.
