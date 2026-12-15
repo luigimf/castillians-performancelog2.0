@@ -22,14 +22,14 @@ Icons are the **side panel icons** (20px line icons at 32px); tiles keep the liv
 |---|---|---|---|
 | Work Log *(new)* | worklog | #E8F1FD / #3B7DD8 | Work Log |
 | Invoices *(new)* | invoice | #FCEBF2 / #D0558A | Invoices |
-| My Performance Log | performance | #EFEDFB / #7462D6 | Performance |
+| Performance | performance | #EFEDFB / #7462D6 | Performance |
 | My Work | engagements (Work Tracker) | #F2F6D9 / #A3B83A | Work Tracker |
 | My CV Summary | CV (doc + person, same line style) | #FCF0E4 / #E59B45 | existing CV Summary page, inside the shell |
 | My Profile | person (same line style) | #E4F6F5 / #45BFBA | My Profile (SD-3732) |
 
 Card: white, 1px #E5E5E5, 12px corners, 20px padding, 40px tile (8px corners, 20px icon), title Bricolage 700 17px (12px below the tile), text 15px #525252 (4px below the title), subtle hover. 
 
-Card copy (body text): Work Log "Log the hours you work on each Virtual Bench you service." · Invoices "View and download the invoices generated from your approved work logs." · My Performance Log "View your performance on the Virtual Benches you service and request professional references." · My Work "View your saved work and the work you've applied for." (no matches) · My CV Summary and My Profile as live.
+Card copy (body text): Work Log "Log the hours you work on each Virtual Bench you service." · Invoices "View and download the invoices generated from your approved work logs." · Performance "View your performance on the Virtual Benches you service and request professional references." · My Work "View your saved work and the work you've applied for." (no matches) · My CV Summary and My Profile as live.
 
 **DEV: card links.** Each card links to its page. The page opens in the same screen, inside the new shell: side panel beside it (same open / closed state), the matching panel item highlighted, no old navbar / menubar and no new tab.
 

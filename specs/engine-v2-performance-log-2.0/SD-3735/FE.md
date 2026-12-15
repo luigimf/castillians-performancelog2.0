@@ -17,7 +17,7 @@ Icons are the **side panel icons**; tiles keep the live page's colour coding.
 
 | Card | Icon | Tile / icon | Opens (inside the shell) | Who |
 |---|---|---|---|---|
-| Performance Log | performance | #EFEDFB / #7462D6 | Performance | all |
+| Performance | performance | #EFEDFB / #7462D6 | Performance | all |
 | Virtual Benches *(was "V Benches")* | benches | #FAF3CF / #9C8A2E | Virtual Benches | all |
 | Engineer Finder | finder | #F7E1D9 / #C95F3A | Engineer Finder | all |
 | Subscriptions *(new)* | channels | #E8F1FD / #3B7DD8 | Subscriptions | client Admins |
@@ -27,7 +27,7 @@ Icons are the **side panel icons**; tiles keep the live page's colour coding.
 
 Cards follow the **side panel order**, then Brand Profile and Manager Profile. Card styling and grid as SD-3734 §3 (max 3 columns, equal heights). Grid reflows with the panel open / closed.
 
-Card copy (body text): Performance Log "Rate and track the progress of engineers on your Virtual Benches." · Virtual Benches "View your ongoing benches of engineering capacity." · Engineer Finder "Proactively search through our vetted engineering network."
+Card copy (body text): Performance "Rate and track the progress of engineers on your Virtual Benches." · Virtual Benches "View your ongoing benches of engineering capacity." · Engineer Finder "Proactively search through our vetted engineering network."
 
 **DEV: card links.** Each card links to its page. The page opens in the same screen, inside the new shell: side panel beside it (same open / closed state), the matching panel item highlighted, no old menubar and no new tab.
 
