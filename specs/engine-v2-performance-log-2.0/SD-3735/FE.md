@@ -22,10 +22,9 @@ Icons are the **side panel icons**; tiles keep the live page's colour coding.
 | Engineer Finder | finder | #F7E1D9 / #C95F3A | Engineer Finder | all |
 | Subscriptions *(new)* | channels | #E8F1FD / #3B7DD8 | Subscriptions | client Admins |
 | Organisation *(new)* | people | #FCEBF2 / #D0558A | Organisation | client Admins |
-| Brand Profile | brand (TM in circle, same line style) | #E5F4E2 / #4E9A45 | existing Brand Profile page, inside the shell | all |
 | Manager Profile | person | #E4F6F5 / #45BFBA | My profile (SD-3706) | all |
 
-Cards follow the **side panel order**, then Brand Profile and Manager Profile. Card styling and grid as SD-3734 §3 (max 3 columns, equal heights). Grid reflows with the panel open / closed.
+Cards follow the **side panel order**, then Manager Profile. **No Brand Profile card**: we no longer offer it. Card styling and grid as SD-3734 §3 (max 3 columns, equal heights). Grid reflows with the panel open / closed.
 
 Card copy (body text): Performance "Rate and track the progress of engineers on your Virtual Benches." · Virtual Benches "View your ongoing benches of engineering capacity." · Engineer Finder "Proactively search through our vetted engineering network."
 
@@ -34,8 +33,7 @@ Card copy (body text): Performance "Rate and track the progress of engineers on 
 ## 4. Prototype parity
 | Open | Compare |
 |---|---|
-| Manager Dashboard → Signed in as → **Welcome screen · after log in** | header + cards (Rachel Ortiz = Admin: 7 cards) |
-| Brand Profile | empty page with DEV note |
+| Manager Dashboard → Signed in as → **Welcome screen · after log in** | header + cards (Rachel Ortiz = Admin: 6 cards) |
 ---
 
 ## Reference

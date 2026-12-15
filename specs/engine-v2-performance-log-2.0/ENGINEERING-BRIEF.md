@@ -251,7 +251,7 @@ Every page ends with the existing castillians.com footer, even where the prototy
 | **James Whitmore** (Manager, TD SYNNEX) | Single-client scope |
 | **Elena Kovač** (Manager, TD SYNNEX, cobranded) | Cobranded side panel and short footer (SD-3733) |
 
-In the prototype these three managers are listed first in Manager Dashboard → Signed in as, each labelled "Spec ref: …". The other managers are sample data only.
+In the prototype these three managers are listed first in Manager Dashboard → Signed in as, labelled by type (Multi-client Admin, Single-client Admin, Cobranded), with "Welcome screen · after log in" right after them. The other managers are sample data only.
 
 ---
 
