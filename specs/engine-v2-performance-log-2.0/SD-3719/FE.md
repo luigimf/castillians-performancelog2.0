@@ -16,6 +16,7 @@ Every page in the Internal, Manager and Engineer shells ends with the castillian
 - 25px red bar `#D01329` · black · slogan "The world's trusted engineering network." (Bricolage **600**) · columns **Engineers** (Get Vetted for Work · Vetted Engineer Page · Why Join Us · Specialist Work) · **Companies** (Engineer Finder · Book a Demo · Our Vetting Process · How It Works) · **Resources** (About Us · Our People) · **Contact Us** (brand@castillians.com) · rule · social icons · legal links · Castille Technologies (IE) + flag + address.
 - Below 1188px content width (the tightest point where the desktop row still fits): Engineers / Companies / Resources become accordions (chevron, one open at a time, all closed by default); Contact Us email sits right (tablet) or under the heading (≤560px). Mobile legal links: Accessibility · Cookie Policy · Privacy Policy (as the Figma mobile frame).
 - Breakpoints follow the **content width**, so the footer responds to the side panel open / closed.
+- Below the red bar, top and bottom padding are **equal**: 104px desktop, 110px tablet, 62px mobile (full and short footer).
 - **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (prototype links are `#`).
 
 ## Prototype parity
@@ -27,6 +28,7 @@ Open every listed page inside the Engine V2 shell at 1440 / 1024 / 760 / 640 / 3
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-15:** Footer top and bottom padding made equal (red bar excluded).
 - **2026-12-14:** Website footer on every dashboard page (full footer; short footer for cobranded accounts, SD-3733).
 - **2026-12-14:** Engineer scope adds the pages SD-3732 brings into the shell.
 - **2026-12-11:** Rewritten to full depth.

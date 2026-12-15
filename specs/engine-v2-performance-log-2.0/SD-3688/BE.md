@@ -31,5 +31,6 @@ Backend handoff for **SD-3688**.
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-15:** Vetting and Managers & Clients redesigned in SD-3738 / SD-3739 (functions and data handling unchanged).
 - **2026-12-14:** Existing internal pages render inside the shell, not in a new tab.
 - **2026-12-11:** Rewritten to full depth.
