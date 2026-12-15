@@ -27,7 +27,9 @@ Icons are the **side panel icons** (20px line icons at 32px); tiles keep the liv
 | My CV Summary | CV (doc + person, same line style) | #FCF0E4 / #E59B45 | existing CV Summary page, inside the shell |
 | My Profile | person (same line style) | #E4F6F5 / #45BFBA | My Profile (SD-3732) |
 
-Card: white, 1px #E5E5E5, 12px corners, 20px padding, 40px tile (8px corners, 20px icon), title Bricolage 700 17px (12px below the tile), text 15px #525252 (4px below the title), subtle hover. Copy fix: "Build your track record **by** requesting performance reviews for your work."
+Card: white, 1px #E5E5E5, 12px corners, 20px padding, 40px tile (8px corners, 20px icon), title Bricolage 700 17px (12px below the tile), text 15px #525252 (4px below the title), subtle hover. 
+
+Card copy (body text): Work Log "Log the hours you work on each Virtual Bench you service." · Invoices "View and download the invoices generated from your approved work logs." · My Performance Log "View your performance on the Virtual Benches you service and request professional references." · My Work "View your saved work and the work you've applied for." (no matches) · My CV Summary and My Profile as live.
 
 ## 4. Modals (redesigned to the design system)
 White, 12px corners, 1px #E5E5E5 + soft shadow, max 820px, 48/40px padding, centred text, 35px square close (×), scrim closes.
