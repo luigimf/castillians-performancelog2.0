@@ -14,15 +14,16 @@ The page an engineer lands on after log in (today `castillians.com/engineer-dash
 - Avatar 64px with the blue vetted badge (when vetted) + status `Open to work` (green dot) — same status as today.
 - Right: **Vetted** card (#EAF4FE, 1px #BFDDFB, badge + VETTED, button **What it means** → Vetted modal) and **Castillian** card (#DADADA, CASTILLIAN, button **Learn More** → Castillian modal). Buttons 35px tertiary. Show / grey them per the engineer's status exactly as the live page does.
 
-## 3. Cards (one grid, auto-fill min 260px, 16px gap)
+## 3. Cards (one grid: max 3 columns, min 240px each so it drops to 2 / 1 when narrow; 16px gap; all rows the same height)
+Cards follow the **side panel order** (Specialist Work has no card), then CV Summary and Profile.
 Icons are the **side panel icons** (20px line icons at 32px); tiles keep the live page's colour coding.
 
 | Card | Icon | Tile / icon | Opens (inside the shell) |
 |---|---|---|---|
 | Work Log *(new)* | worklog | #E8F1FD / #3B7DD8 | Work Log |
 | Invoices *(new)* | invoice | #FCEBF2 / #D0558A | Invoices |
-| My Work | engagements (Work Tracker) | #F2F6D9 / #A3B83A | Work Tracker |
 | My Performance Log | performance | #EFEDFB / #7462D6 | Performance |
+| My Work | engagements (Work Tracker) | #F2F6D9 / #A3B83A | Work Tracker |
 | My CV Summary | CV (doc + person, same line style) | #FCF0E4 / #E59B45 | existing CV Summary page, inside the shell |
 | My Profile | person (same line style) | #E4F6F5 / #45BFBA | My Profile (SD-3732) |
 
