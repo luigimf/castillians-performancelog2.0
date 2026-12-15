@@ -31,7 +31,7 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
 
 ## 4. Manage client (modal)
 "Managing <client>. All changes are synced with Zoho."
-- **Client details:** Client name · Client type (SI / VAD / Enterprise) · Account admin (managers of this client: "Defaults to the first manager to log in for this account.").
+- **Client details:** Client name · Client type (SI / VAD / Enterprise) · Account admin (managers of this client: "Defaults to the first manager to log in for this account."). **Always set:** no "Not set" option; a client always has one Account admin.
 - **Cobranded platform set-up** (SD-3733): Cobranded client Yes / No — applies to **every manager of this client**. When Yes: Vanity URL `<name>.castillians.com` · Publish Yes / No ("No unpublishes the page but keeps the information.") · Logo upload (SVG, 157 × 56px; preview + Delete) · Client domains (`@` list, remove, **+ Add domain**: "Only emails on these domains can sign up on the cobranded platform.").
 - **Technology Capacity Catalogue access:** Catalogue access Yes / No. When Yes: **Managers with access** and **Virtual Benches shown** — multi-selects with an **All** option on top ("Managers added later get access while this is on All." / "Benches published later appear automatically while this is on All.").
 - **Save changes** · **Cancel**. Toast: "Changes saved and synced with Zoho."
@@ -50,6 +50,7 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal Dashboard → Managers & Clients
 
 ## Change log
+- **2026-12-15:** Account admin is always set: "Not set" option removed.
 - **2026-12-15:** Modals 1060px, 2-column details as the current page; design-system dropdowns; grouped field borders.
 - **2026-12-15:** Special client column removed; always "Send invite" (current invite, statuses and templates kept); client read-only (Zoho only); stat tooltips; Clients table keeps Account admin and Catalogue access.
 - **2026-12-15:** Created.
