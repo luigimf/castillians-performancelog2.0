@@ -14,7 +14,7 @@ The page an engineer lands on after log in (today `castillians.com/engineer-dash
 - Avatar 64px with the blue vetted badge (when vetted) + status `Open to work` (green dot) — same status as today.
 - Right: **Vetted** card (#EAF4FE, 1px #BFDDFB, badge + VETTED, button **What it means** → Vetted modal) and **Castillian** card (#DADADA, CASTILLIAN, button **Learn More** → Castillian modal). Buttons 35px tertiary. Show / grey them per the engineer's status exactly as the live page does.
 
-## 3. Cards (one grid, auto-fill min 280px, 20px gap)
+## 3. Cards (one grid, auto-fill min 260px, 16px gap)
 Icons are the **side panel icons** (20px line icons at 32px); tiles keep the live page's colour coding.
 
 | Card | Icon | Tile / icon | Opens (inside the shell) |
