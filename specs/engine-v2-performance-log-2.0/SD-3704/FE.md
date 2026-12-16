@@ -6,6 +6,11 @@ Angular handoff for **SD-3704**.
 
 ---
 
+## 0. Scope: logged in and logged out
+The redesign applies to **both**:
+- **Logged in** — inside the Manager dashboard shell, as in the prototype.
+- **Logged out** — the public page uses the **same redesigned content**, wrapped in the **logged-out website menubar and footer** (no dashboard side panel). Behaviour as today for logged-out users.
+
 ## 1. Search card — two columns
 | Left | Right |
 |---|---|
@@ -34,5 +39,6 @@ Angular handoff for **SD-3704**.
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log
+- **2026-12-16:** Scope: redesign applies logged in (Manager dashboard) and logged out (same content inside the logged-out website menubar and footer).
 - **2026-12-12:** Time zone labels and country picker label recorded from the prototype; search controls moved from 45px to 40px in the prototype (product decision).
 - **2026-12-11:** Rewritten to full depth.

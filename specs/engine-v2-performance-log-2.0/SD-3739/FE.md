@@ -50,6 +50,7 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal Dashboard → Managers & Clients
 
 ## Change log
+- **2026-12-16:** Multi-select triggers (managers with access, Virtual Benches shown) use the standard chevron, rotating up when open.
 - **2026-12-15:** Account admin is always set: "Not set" option removed.
 - **2026-12-15:** Modals 1060px, 2-column details as the current page; design-system dropdowns; grouped field borders.
 - **2026-12-15:** Special client column removed; always "Send invite" (current invite, statuses and templates kept); client read-only (Zoho only); stat tooltips; Clients table keeps Account admin and Catalogue access.

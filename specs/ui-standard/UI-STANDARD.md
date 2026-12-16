@@ -278,7 +278,13 @@ One template for /terms-and-conditions and /privacy-policy; grey `#F8F8F8` heade
 
 ---
 
+
+### Dropdown arrow (16 Dec 2026)
+- One chevron everywhere: the design-system chevron-down (`assets/icons/chevron-down.svg`, 11.46 × 7, ink fill) on every dropdown, filter, multi-select and accordion trigger. No other chevron drawings.
+- **Animates:** points down when closed and rotates 180° to point up when open, `transform 220ms cubic-bezier(0.35,0,0.25,1)` (the Dropdown component uses the same rotation).
+
 ## Change log
+- **2026-12-16:** One dropdown chevron everywhere; rotates up when open (220ms).
 - **2026-12-12:** No 45px controls remain: Engineer Finder search card, review-page read-only fields, My profile fields, Platform Pages DS buttons and domain fields → 40px; Add / Edit action modal buttons → 35px. Any 45px control found later is moved to 40px (35px in modals and rows).
 - **2026-12-12:** §6 bench rating: Virtual Bench engineer cards keep label + pills + figure (checked against the build); figure only applies to Performance / Inbox / Alerts cards and strips.
 - **2026-12-12:** Modal close: every close button in the Platform Pages modals (work log, invite members, help, upload invoice, hours / plan requests, new Virtual Bench, subscriptions, report and invoicing reports, add brand) moved from a bare 16–18px × to the 35px square (V2 and V3). Info icon: Actions / Alerts header buttons already use the canonical icon.
