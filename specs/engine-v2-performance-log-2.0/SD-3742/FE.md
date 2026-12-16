@@ -12,7 +12,7 @@ Renders inside the Engineer shell (SD-3732): side panel beside it, **Specialist 
 |---|---|
 | Header card | white, 12px corners, 1px `#E5E5E5` inset. Title "Specialist Work" Bricolage 700 42px; line "Explore open work opportunities with our leading partner brands." Montserrat 16px `gray-700`; 1px `#EDEDED` divider |
 | Search row | 40px field (search icon, "Search skills…", suggestions popover 12px corners, 14px rows); **Search** primary 40px; **Clear all** outline (1px ink) 40px |
-| Filter row | 40px field-style triggers (`padding 0 14px`, Bricolage 500 15px, 12px corners, 1px `#E5E5E5` inset): icon + label + `(n)` + chevron. Open: 1px ink. With selections: warning tint. **Positions** (search + checkboxes) · **Seniority** (label + years) · **Time Zone Group** (Work from anywhere + UTC groups) → popover with **Apply** / **Clear** (35px). **Open Work** single-select: All Work · Open Work · Ongoing Work, each with its current description, tick on the selected row. **Reset** ghost button right. Popovers close on outside click |
+| Filter row | 40px field-style triggers (`padding 0 14px`, Bricolage 500 15px, 12px corners, 1px `#E5E5E5` inset): icon + label + `(n)` + chevron. Open or with selections: white with a 1px ink outline (no tint). Count `(n)` always ink `#141313`, 600. **Positions** (search + checkboxes) · **Seniority** (label + years) · **Time Zone Group** (Work from anywhere + UTC groups) → popover with **Apply** / **Clear** (35px). **Open Work** single-select: All Work · Open Work · Ongoing Work, each with its current description, tick on the selected row. **Reset** ghost button right. Popovers close on outside click |
 | Count | "Opportunities (n)" Bricolage 700 20px |
 | Grid | 3 columns, 16px gap; 2 at ≤1100px; 1 at ≤640px |
 | Card | white, 12px, 1px `#E5E5E5`; hover 1px `#BDBDBD` + soft shadow; padding 22. Chips: **Work from anywhere** (green `#EAF8F1` / border `#BFE8D4` / text `#0B6B4B`, globe icon) and status (`gray-50` chip; dot `#10b77f` Open, `#9A9A9A` Ongoing). Title Bricolage 700 20px. Position (grid icon) and seniority (bars icon) Montserrat 500 13px `#4D4D4D`. Skill chips 26px, 8px corners, 1px `#E5E5E5`. Footer (1px `#F0F0F0` top): **Save** 35px icon button (bookmark outline / filled ink when saved; tooltip Save / Saved) · "View work →" Bricolage 600 14px. Whole card is a link (focus ring 2px ink; Enter opens) |
@@ -48,4 +48,5 @@ SD-3737 skin: header card, search, four filter pills, count, 6 card skeletons.
 | 1024 / 390px | bottom action bar, wrapped filters |
 
 ## Change log
+- **2026-12-16:** Active filters: black outline only (no yellow tint); count always black.
 - **2026-12-16:** Created (redesign of the existing pages, UI only).
