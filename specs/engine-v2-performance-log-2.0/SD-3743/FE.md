@@ -8,7 +8,7 @@ Angular handoff for **SD-3743** · Epic SD-3741 (existing page redesigns, UI onl
 | Block | Spec |
 |---|---|
 | Header | "Work Tracker" Bricolage 700 42px · "The work you've saved and applied for." Montserrat 16px `gray-700`; **Search Work** primary 40px with search icon, right-aligned → Specialist Work list |
-| Tabs | design-system page tabs (as Vetting): **Saved (n)** · **Applied (n)** |
+| Tabs | design-system page tabs (as Vetting): **Saved (n)** · **Applied (n)**; Grid / Rows toggle on the right (same as SD-3742, shared choice) |
 | Grid | the SD-3742 work card; 3 / 2 / 1 columns (≤1100 / ≤640) |
 | Saved card | bookmark filled; tap = unsave (card leaves the list, count updates) |
 | Applied card | "Applied" chip (`#EAF2FD`, border `#C9DDF7`, text `#1F5FAF`, tick) in place of the bookmark |
@@ -25,4 +25,5 @@ SD-3737 skin: title + button, two tabs, 3 card skeletons.
 | open a card | lands on the work description |
 
 ## Change log
+- **2026-12-16:** Grid / Rows toggle (as SD-3742).
 - **2026-12-16:** Created (redesign of the existing page, UI only).
