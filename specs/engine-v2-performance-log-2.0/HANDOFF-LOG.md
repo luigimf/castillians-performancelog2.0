@@ -463,3 +463,4 @@ All tooltips: white, 1px `--gray-150`, radius 12, `0 8px 30px rgba(0,0,0,.10)`, 
 - 2026-12-16 — **Work cards (SD-3742 / SD-3743):** seniority bars icon is dark grey #787878 (inactive #E0E0E0), matching the position icon.
 - 2026-12-16 — **Work cards (SD-3742 / SD-3743):** job title 22px (was 20px).
 - 2026-12-16 — **Specialist Work + Work Tracker (SD-3742 / SD-3743):** **Grid / Rows** view toggle beside the count / tabs (new function, approved by Luigi), remembered for the session, hidden ≤900px; skill tags use the design-system SkillTag; Ongoing status dot is yellow (#F6BD2A).
+- 2026-12-16 — **Arrows platform-wide:** every dropdown / filter / multi-select uses the one design-system chevron and rotates 180° (up) when open, animated 220ms. Fixed: Specialist Work filters (SD-3742) and Managers & Clients multi-selects (SD-3739), which used other chevrons. UI-STANDARD updated.

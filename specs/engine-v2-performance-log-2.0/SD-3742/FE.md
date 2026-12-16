@@ -54,6 +54,7 @@ SD-3737 skin: header card, search, four filter pills, count, 6 card skeletons.
 | 1024 / 390px | bottom action bar, wrapped filters |
 
 ## Change log
+- **2026-12-16:** Filter chevrons use the standard chevron and rotate up when open.
 - **2026-12-16:** Grid / Rows view toggle (approved new function); skill tags use the DS SkillTag; Ongoing dot yellow.
 - **2026-12-16:** Work card title 22px (was 20px).
 - **2026-12-16:** Seniority bars icon dark grey (#787878) like the position icon.
