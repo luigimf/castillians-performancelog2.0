@@ -4,6 +4,11 @@ Angular handoff for **SD-3742** · Epic SD-3741 (existing page redesigns, UI onl
 
 > **UI treatment only.** Every function stays as today: search + skill suggestions, filters, Open Work, pagination size, save, apply (message), forward by email, copy link, keyboard ← / →, Relevant Opportunities, toasts and URLs. Rules → `../ENGINEERING-BRIEF.md` §S.
 
+## 0. Scope: logged in and logged out
+The redesign applies to **both**:
+- **Logged in** — inside the dashboard shell (side panel / top bar + drawer), as in the prototype.
+- **Logged out** — the public page uses the **same redesigned content**, wrapped in the **logged-out website menubar and footer** (no dashboard side panel). Behaviour as today for logged-out users.
+
 ## 1. Shell
 Renders inside the Engineer shell (SD-3732): side panel beside it, **Specialist Work** active on the list and on every work description. Page max width 1184px, padding 40/32/80.
 
@@ -48,5 +53,6 @@ SD-3737 skin: header card, search, four filter pills, count, 6 card skeletons.
 | 1024 / 390px | bottom action bar, wrapped filters |
 
 ## Change log
+- **2026-12-16:** Scope: redesign applies logged in (dashboard shell) and logged out (same content inside the logged-out website menubar and footer).
 - **2026-12-16:** Active filters: black outline only (no yellow tint); count always black.
 - **2026-12-16:** Created (redesign of the existing pages, UI only).
