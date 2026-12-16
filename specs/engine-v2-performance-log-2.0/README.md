@@ -59,8 +59,19 @@ All paths in Jira and the specs are relative to the repository root.
 - SD-3718 → `specs/engine-v2-performance-log-2.0/SD-3718/`
 - SD-3719 → `specs/engine-v2-performance-log-2.0/SD-3719/`
 - SD-3720 → `specs/engine-v2-performance-log-2.0/SD-3720/`
+- SD-3732 → `specs/engine-v2-performance-log-2.0/SD-3732/`
+- SD-3733 → `specs/engine-v2-performance-log-2.0/SD-3733/`
+- SD-3734 → `specs/engine-v2-performance-log-2.0/SD-3734/`
+- SD-3735 → `specs/engine-v2-performance-log-2.0/SD-3735/`
+- SD-3736 → `specs/engine-v2-performance-log-2.0/SD-3736/`
+- SD-3737 → `specs/engine-v2-performance-log-2.0/SD-3737/`
+- SD-3738 → `specs/engine-v2-performance-log-2.0/SD-3738/`
+- SD-3739 → `specs/engine-v2-performance-log-2.0/SD-3739/`
+- SD-3742 → `specs/engine-v2-performance-log-2.0/SD-3742/`
+- SD-3743 → `specs/engine-v2-performance-log-2.0/SD-3743/`
 
 ## Change log
+- **2026-12-16:** Epic SD-3741 "Existing page redesigns (UI only)" holds SD-3738, SD-3739, SD-3742 (Specialist Work + work description) and SD-3743 (Work Tracker).
 - **2026-12-12:** Repo tidied: handoff log moved into this folder, Jira / planning notes into `_admin/`, platform brief renamed `PLATFORM-BRIEF.md`, UI standard moved to `../ui-standard/UI-STANDARD.md`; every path in Jira and the specs updated and the `repo/` prefix dropped.
 - **2026-12-12:** Jira ↔ spec alignment pass: SD-3681 (band colours), SD-3690 (Recurring low tooltip), SD-3692 (Submit Review) fixed in Jira; SD-3692, SD-3695, SD-3696, SD-3678, SD-3679, SD-3711 FE wording fixed.
 - **2026-12-11:** All 45 story folders consolidated here (were split across dashboard folders).

@@ -2,11 +2,12 @@
 
 ## Epics (all new, this release only)
 - SD-3674 Performance Log 2.0 — Core Logic (SD-3676 – SD-3687)
-- SD-3721 Performance Log 2.0 — Internal Dashboard (SD-3688 – SD-3698, SD-3736, SD-3738, SD-3739)
+- SD-3721 Performance Log 2.0 — Internal Dashboard (SD-3688 – SD-3698, SD-3736)
 - SD-3722 Performance Log 2.0 — Manager Dashboard (SD-3699 – SD-3706, SD-3733, SD-3735)
 - SD-3723 Performance Log 2.0 — Engineer Dashboard (SD-3707 – SD-3712, SD-3732, SD-3734)
 - SD-3724 Performance Log 2.0 — Email Notifications (SD-3713 – SD-3718)
-- SD-3675 Performance Log 2.0 — Engine Enhancements (SD-3719 – SD-3720, SD-3737)
+- SD-3675 Performance Log 2.0 — Engine Enhancements (SD-3719 – SD-3720, SD-3737, SD-3740)
+- **SD-3741 Existing page redesigns (UI only)** (SD-3738, SD-3739, SD-3742, SD-3743) — UI treatment only; functions unchanged unless a story says so and Luigi approved it (16 Dec 2026)
 
 Stories were moved off the older epics SD-3460 / SD-3469 / SD-3452 / SD-3492 on 12 Dec 2026.
 

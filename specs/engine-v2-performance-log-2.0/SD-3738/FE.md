@@ -13,12 +13,12 @@ The Vetting page (`/admin/vetting`) redesigned to the design system, **inside th
 - Heading **Vetting** (42px) · "Vet skills to add to our platform's database, and reviews obtained by engineers."
 - Tabs **Skills** · **Reviews** (page tab style).
 - **Skills** card:
-  - Filter chips: **All** · **New** (blue dot) · **Previously ignored** (red dot), each with a count. Right: **View platform skills**.
+  - Filter: one **segmented control** (same as Manager → Clients tabs: grey `#F4F4F2` track, 4px padding, 10px corners; active segment white with 1px `#DCDCDC` inset + soft shadow, 36px, Bricolage 500 15px): **All (n)** · **New (n)** (blue dot) · **Previously ignored (n)** (red dot). Right: **View platform skills**.
   - Search "Search skills".
   - Line "Click a name to reword it before adding. Newest first." with **Add all shown** · **Ignore all shown** (apply to the rows currently shown).
   - Rows (newest first): editable name (looks like text; border on hover / focus) · status pill (**New** blue, **Previously ignored** red) · segmented **Add** / **Ignore** (click again to undo). Row tints green when Add, red when Ignore.
   - **Show more (n remaining)**, 12 at a time.
-  - Sticky footer: summary ("3 to add · 2 to ignore", or "Choose Add or Ignore for each skill, then submit.") · **Clear** · **Submit** (disabled until there is a decision).
+  - Sticky footer (keeps the card's 1px `#E5E5E5` outline on its sides and bottom): summary ("3 to add · 2 to ignore", or "Choose Add or Ignore for each skill, then submit.") · **Clear** · **Submit** (disabled until there is a decision).
 - **Reviews** tab: nothing yet. A card: **"This section is coming soon"** (Bricolage 700, 30px) · "Here you’ll be able to view and action reviews obtained by engineers."
 
 ## 3. Rules
@@ -43,5 +43,6 @@ Rows wrap: name on top, pill and Add / Ignore below on narrow widths. Footer sta
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal Dashboard → Vetting
 
 ## Change log
+- **2026-12-16:** Filter chips replaced by a segmented control (as the Clients tabs); sticky footer keeps the card outline. Epic SD-3741.
 - **2026-12-15:** Add a skill removed; Reviews tab shows a "coming soon" card.
 - **2026-12-15:** Created.
