@@ -20,7 +20,7 @@ Renders inside the Engineer shell (SD-3732): side panel beside it, **Specialist 
 | Filter row | 40px field-style triggers (`padding 0 14px`, Bricolage 500 15px, 12px corners, 1px `#E5E5E5` inset): icon + label + `(n)` + chevron. Open or with selections: white with a 1px ink outline (no tint). Count `(n)` always ink `#141313`, 600. **Positions** (search + checkboxes) · **Seniority** (label + years) · **Time Zone Group** (Work from anywhere + UTC groups) → popover with **Apply** / **Clear** (35px). **Open Work** single-select: All Work · Open Work · Ongoing Work, each with its current description, tick on the selected row. **Reset** ghost button right. Popovers close on outside click |
 | Count | "Opportunities (n)" Bricolage 700 20px |
 | Grid | 3 columns, 16px gap; 2 at ≤1100px; 1 at ≤640px |
-| Card | white, 12px, 1px `#E5E5E5`; hover 1px `#BDBDBD` + soft shadow; padding 22. Chips: **Work from anywhere** (green `#EAF8F1` / border `#BFE8D4` / text `#0B6B4B`, globe icon) and status (`gray-50` chip; dot `#10b77f` Open, `#9A9A9A` Ongoing). Title Bricolage 700 20px. Position (grid icon) and seniority (bars icon) Montserrat 500 13px `#4D4D4D`; both icons dark grey `#787878` (inactive seniority bars `#E0E0E0`), never black. Skill chips 26px, 8px corners, 1px `#E5E5E5`. Footer (1px `#F0F0F0` top): **Save** 35px icon button (bookmark outline / filled ink when saved; tooltip Save / Saved) · "View work →" Bricolage 600 14px. Whole card is a link (focus ring 2px ink; Enter opens) |
+| Card | white, 12px, 1px `#E5E5E5`; hover 1px `#BDBDBD` + soft shadow; padding 22. Chips: **Work from anywhere** (green `#EAF8F1` / border `#BFE8D4` / text `#0B6B4B`, globe icon) and status (`gray-50` chip; dot `#10b77f` Open, `#9A9A9A` Ongoing). Title Bricolage 700 22px. Position (grid icon) and seniority (bars icon) Montserrat 500 13px `#4D4D4D`; both icons dark grey `#787878` (inactive seniority bars `#E0E0E0`), never black. Skill chips 26px, 8px corners, 1px `#E5E5E5`. Footer (1px `#F0F0F0` top): **Save** 35px icon button (bookmark outline / filled ink when saved; tooltip Save / Saved) · "View work →" Bricolage 600 14px. Whole card is a link (focus ring 2px ink; Enter opens) |
 | Pagination | prev 40px · Dropdown field "Page n of N" 150px · next 40px; disabled ends at 45% opacity |
 | Empty | card "No opportunities match these filters. Try fewer filters or Reset." |
 
@@ -53,6 +53,7 @@ SD-3737 skin: header card, search, four filter pills, count, 6 card skeletons.
 | 1024 / 390px | bottom action bar, wrapped filters |
 
 ## Change log
+- **2026-12-16:** Work card title 22px (was 20px).
 - **2026-12-16:** Seniority bars icon dark grey (#787878) like the position icon.
 - **2026-12-16:** Scope: redesign applies logged in (dashboard shell) and logged out (same content inside the logged-out website menubar and footer).
 - **2026-12-16:** Active filters: black outline only (no yellow tint); count always black.

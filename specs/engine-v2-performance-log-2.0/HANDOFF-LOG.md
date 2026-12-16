@@ -461,3 +461,4 @@ All tooltips: white, 1px `--gray-150`, radius 12, `0 8px 30px rgba(0,0,0,.10)`, 
 - 2026-12-16 — **Specialist Work filters (SD-3742):** a filter with selections or open shows a black 1px outline only (no yellow tint); the (n) count is always black.
 - 2026-12-16 — **Scope (SD-3742 Specialist Work + work description, SD-3704 Engineer Finder):** the redesigns apply logged in (dashboard shell) **and** logged out; logged out, the same redesigned content sits inside the logged-out website menubar and footer (no dashboard side panel).
 - 2026-12-16 — **Work cards (SD-3742 / SD-3743):** seniority bars icon is dark grey #787878 (inactive #E0E0E0), matching the position icon.
+- 2026-12-16 — **Work cards (SD-3742 / SD-3743):** job title 22px (was 20px).
