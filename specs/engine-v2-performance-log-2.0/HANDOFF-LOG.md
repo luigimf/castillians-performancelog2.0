@@ -474,3 +474,4 @@ All tooltips: white, 1px `--gray-150`, radius 12, `0 8px 30px rgba(0,0,0,.10)`, 
 - 2026-12-17 — **No pro-rating in tooltips:** Capacity / Subscription tooltips on Virtual Bench cards no longer mention pro-rating (internal workaround: mid-month starts set up with a manually pro-rated sub, updated to the full month at the next month's start). PLATFORM-BRIEF BE-03 note. Mirrored to V3.
 - 2026-12-17 — **Capacity Catalogue (SD-3744):** engineer cards are now the latest Engineer Finder card; bench-type menu tightened.
 - 2026-12-17 — **Prototype last updated** note added before every prototype link (specs, README, Jira). Update it with every prototype change.
+- 2026-12-17 — **Prototype last updated:** one date, at the top of the repo README, updated with every prototype change. Every spec and every release Jira ticket points to it, right before the prototype link.

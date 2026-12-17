@@ -17,7 +17,7 @@ Backend handoff for **SD-3716**.
 
 ## Reference
 - Jira: SD-3716 · Brief: PL-BE-06, PL-BE-09, PL-BE-10a, PL-BE-13
-> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 
 - Prototype: `prototype/engine-v2-performance-log-2.0/emails.html`
 

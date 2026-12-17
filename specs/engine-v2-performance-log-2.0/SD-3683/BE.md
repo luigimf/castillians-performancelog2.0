@@ -73,7 +73,7 @@ Stored on the alert, not per user: `read_at, read_by, pinned_at, pinned_by, dism
 
 ## Reference
 - Jira: SD-3683 · Brief: PL-BE-06, PL-BE-08, PL-BE-13
-> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal → Performance → Alerts
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §2 Alerts

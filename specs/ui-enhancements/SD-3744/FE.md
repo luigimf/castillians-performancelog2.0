@@ -22,7 +22,7 @@ Every dropdown is the design-system Dropdown. Fields 40px.
 
 ## 3. Prototype
 
-> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 Manager Dashboard → signed in as **Rachel Ortiz** (Amazon) → **Capacity Catalogue**. Signed in as **Sinead Doyle** (Insight, no access): no item. Page file: `Engine V2 - Capacity Catalogue.dc.html` (also the Internal view in Engine V3).
 
 ## Change log
