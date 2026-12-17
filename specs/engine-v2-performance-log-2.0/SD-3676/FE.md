@@ -78,7 +78,8 @@ export interface Group10Block extends RatedValue {
 - Single-sector: normal `RatingPills` / `StarScore`.
 - The secondary text names the sector on every sectorial line, even when there is only one.
 - **Sector names are sample data in the prototype.** Fintech, Telecommunications etc. are examples. The real sector is the client's Zoho **Industry** value (BE.md §3a), shown exactly as it comes from the API; never hard-code a sector list.
-- **Client with no Industry:** the review can't be submitted. On `422 client_sector_missing`, keep the form as filled in and show the standard error toast: "This client has no industry set yet. Ask the CX team to add it in Zoho, then submit again."
+- **Client with no Industry:** the review can't be submitted. On `422 client_sector_missing`, keep the form as filled in and show the **error toast** (UI-STANDARD §4.6): title "Can’t submit yet", message "This client has no industry set yet. Ask the CX team to add it in Zoho, then submit again." The locked **Sector** field reads "Not set" with a red line under it: "No industry set for this client in Zoho. Ask the CX team to add it."
+- **Prototype:** on the review page, **Insight** stands in for a client with no Industry (its sample sector is kept elsewhere). Try it: Manager dashboard → signed in as Sinead Doyle → View & Approve Review → Publish review.
 
 ---
 
@@ -107,5 +108,6 @@ export interface Group10Block extends RatedValue {
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 25–26 Nov
 
 ## Change log
+- **2026-12-17:** No-Industry state added to the prototype (Sector "Not set" + red line; error toast on submit).
 - **2026-12-17:** Sector names in the prototype are sample data; real values from Zoho Industry. No-Industry client: submit blocked, error toast, form kept.
 - **2026-12-11:** Rewritten to full depth.

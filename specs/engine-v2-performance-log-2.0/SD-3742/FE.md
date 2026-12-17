@@ -16,8 +16,8 @@ Renders inside the Engineer shell (SD-3732): side panel beside it, **Specialist 
 | Block | Spec |
 |---|---|
 | Header card | white, 12px corners, 1px `#E5E5E5` inset. Title "Specialist Work" Bricolage 700 42px; line "Explore open work opportunities with our leading partner brands." Montserrat 16px `gray-700`; 1px `#EDEDED` divider |
-| Search row | 40px field (search icon, "Search skills…", suggestions popover 12px corners, 14px rows); **Search** primary 40px; **Clear all** outline (1px ink) 40px |
-| Filter row | 40px field-style triggers (`padding 0 14px`, Bricolage 500 15px, 12px corners, 1px `#E5E5E5` inset): icon + label + `(n)` + chevron. Open or with selections: white with a 1px ink outline (no tint). Count `(n)` always ink `#141313`, 600. **Positions** (search + checkboxes) · **Seniority** (label + years) · **Time Zone Group** (Work from anywhere + UTC groups) → popover with **Apply** / **Clear** (35px). **Open Work** single-select: All Work · Open Work · Ongoing Work, each with its current description, tick on the selected row. **Reset** ghost button right. Popovers close on outside click |
+| Search row | 40px field (search icon, "Search skills…" placeholder grey `#787878`, suggestions popover 12px corners, 14px rows); **Search** primary 40px; **Clear all** outline (1px ink) 40px |
+| Filter row | 40px field-style triggers (`padding 0 14px`, Bricolage 500 15px, 12px corners, 1px `#E5E5E5` inset): icon + label + `(n)` + chevron. Open or with selections: white with a 1px ink outline (no tint). Count `(n)` always ink `#141313`, 600; while a popover is open it counts the options ticked so far (updates live), and falls back to the applied count if closed without Apply. **Positions** (search + checkboxes) · **Seniority** (label + years) · **Time Zone Group** (Work from anywhere + UTC groups) → popover with **Apply** / **Clear** (35px). **Open Work** single-select: All Work · Open Work · Ongoing Work, each with its current description, tick on the selected row. **Reset** ghost button right. Popovers close on outside click |
 | Count + view | "Opportunities (n)" Bricolage 700 20px; on the right a **Grid / Rows** toggle (two 36px icon segments on the grey `#F4F4F2` track, as the segmented control). **New function, approved by Luigi 16 Dec.** Choice remembered for the session; hidden ≤900px (cards only) |
 | Grid | 3 columns, 16px gap; 2 at ≤1100px; 1 at ≤640px |
 | Rows view (>900px) | one work per row, 10px gap: chips + title (Bricolage 700 20px) · position + seniority · skill tags · Save + View work, columns 1.8fr / 1fr / 1.1fr / auto, padding 18px 22px |
@@ -59,5 +59,6 @@ SD-3737 skin: header card, search, four filter pills, count, 6 card skeletons.
 - **2026-12-16:** Work card title 22px (was 20px).
 - **2026-12-16:** Seniority bars icon dark grey (#787878) like the position icon.
 - **2026-12-16:** Scope: redesign applies logged in (dashboard shell) and logged out (same content inside the logged-out website menubar and footer).
+- **2026-12-17:** Filter count updates live as options are ticked; search placeholder grey.
 - **2026-12-16:** Active filters: black outline only (no yellow tint); count always black.
 - **2026-12-16:** Created (redesign of the existing pages, UI only).
