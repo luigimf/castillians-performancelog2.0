@@ -92,8 +92,9 @@ Zoho already has an **Industry** field on the client (Account) record, shown on 
 - **One sector per client:** Industry holds one value, so a client has one sector. An engineer can still have several sectors through benches with different clients; the per-sector rules in §3 still apply.
 - **Backfill** before launch (CX team): every client with a subscription has its Industry filled in. DEV exports the list of subscribed clients with no Industry so CX can fill them in Zoho.
 - **History:** reviews keep `sector_snapshot` (§1); changing a client's sector later never rewrites past reviews.
-- **No sector on a client:** behaviour to be confirmed with product before build (proposed: the review page shows Sectorial as unavailable and submit returns `422 client_sector_missing`, so CX fills the field first).
-- **Test:** client with and without an Industry in Zoho → platform record, review form and `sector_snapshot` match; an engineer on benches with two clients of different Industry → two sector blocks.
+- **Client with no Industry (confirmed by product, 17 Dec 2026):** the review **cannot be submitted** until CX fills in the client's Industry in Zoho. Submit returns `422 client_sector_missing`; nothing is saved. Once the Industry syncs, the review can be submitted as normal.
+- **Sector names in the prototype are sample data.** Fintech, Telecommunications and the other sectors shown are examples only. Real values are whatever is in the Zoho Industry field; do not hard-code the prototype's list.
+- **Test:** client without an Industry → submit returns `422 client_sector_missing`, nothing saved; after Industry is filled and synced → submit succeeds. Client with and without an Industry in Zoho → platform record, review form and `sector_snapshot` match; an engineer on benches with two clients of different Industry → two sector blocks.
 
 ---
 
@@ -166,6 +167,7 @@ Validation order per §G3: auth → scope → shape → business rules.
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 20 Nov (consistency audit), 25 Nov (1.0 in tools)
 
 ## Change log
+- **2026-12-17:** No Industry → review can't be submitted (`422 client_sector_missing`) until CX fills it in. Prototype sector names flagged as sample data.
 - **2026-12-17:** §3a replaced: the sector is the existing Zoho **Industry** field (confirmed by HC/CX), one per client; no new field. CX fills missing Industry for subscribed clients.
 - **2026-12-14:** §3a added: create the client Sector field in Zoho (multi-select), sync, backfill; Zoho has none today.
 - **2026-12-11:** Rewritten to full depth.

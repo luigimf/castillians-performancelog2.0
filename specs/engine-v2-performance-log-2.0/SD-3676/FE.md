@@ -77,6 +77,8 @@ export interface Group10Block extends RatedValue {
 - Multi-sector engineer, headline beside per-sector figures: show `4.6 / 4.3` (each in its band colour) with **no** pill bar. Never an average.
 - Single-sector: normal `RatingPills` / `StarScore`.
 - The secondary text names the sector on every sectorial line, even when there is only one.
+- **Sector names are sample data in the prototype.** Fintech, Telecommunications etc. are examples. The real sector is the client's Zoho **Industry** value (BE.md §3a), shown exactly as it comes from the API; never hard-code a sector list.
+- **Client with no Industry:** the review can't be submitted. On `422 client_sector_missing`, keep the form as filled in and show the standard error toast: "This client has no industry set yet. Ask the CX team to add it in Zoho, then submit again."
 
 ---
 
@@ -105,4 +107,5 @@ export interface Group10Block extends RatedValue {
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 25–26 Nov
 
 ## Change log
+- **2026-12-17:** Sector names in the prototype are sample data; real values from Zoho Industry. No-Industry client: submit blocked, error toast, form kept.
 - **2026-12-11:** Rewritten to full depth.
