@@ -20,6 +20,8 @@ SD-3686 FE graph; engineer search dropdown beside it, options show avatar, name,
 - Sections: 2.0 categories, then Technical, Job-specific (per vertical), Interpersonal.
 
 ## 4. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineers → Analytics | search option layout, ★ positions |

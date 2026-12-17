@@ -25,6 +25,8 @@ Angular handoff for **SD-3691**.
 Empty: `No reviews yet` / `No unread reviews` per filter (prototype copy). Loading: 3 skeleton rows.
 
 ## 4. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Internal → Engineers → Inbox | row layout, chip after manager, change chip, dividers |

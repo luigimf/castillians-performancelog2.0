@@ -15,6 +15,8 @@ Angular handoff for **SD-3705**.
 - `409 request_exists` → inline message from the API under the bench field.
 
 ## 2. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineer Finder → Request to Add | copy, required error, counter, toast |

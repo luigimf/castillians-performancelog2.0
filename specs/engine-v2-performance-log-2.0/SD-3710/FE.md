@@ -13,6 +13,8 @@ Angular / email handoff for **SD-3710**.
 - Ends with `Your skills, rated by your references` (SD-3682 FE).
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineer → References | three states, copy, role chip, reminder receipt |

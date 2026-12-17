@@ -18,6 +18,8 @@ Angular handoff for **SD-3701**.
 Compact chart (larger type, whole-number axis, fewer labels, single change chip); number next to the pills.
 
 ## 3. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Manager → Analytics (Rachel Ortiz) | engineers across Amazon + TD SYNNEX only |

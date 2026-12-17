@@ -7,6 +7,8 @@ What the UI must **not** do as a result:
 - The Vetting References tab list is unchanged.
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Any profile → References tab → bottom | "skills, rated by references" — values come from references only |

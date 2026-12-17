@@ -4,6 +4,8 @@ Release **Engine V2: Performance Log 2.0** (Jira version 10436). Stories SD-3676
 
 > **`PL-BE-nn` / `PL-FE-nn` are numbered rules in this file.** Story specs cite them instead of restating them. Platform-wide interaction patterns (pagination contract, empty / loading / error states, validation order, concurrency, money and dates) are **§G of `specs/PLATFORM-BRIEF.md`** and apply unchanged.
 
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 **Prototype:** `prototype/engine-v2-performance-log-2.0/index.html` (emails: `emails.html`). Source file in the design project: `Engine V2: Performance Log 2.0.dc.html`.
 **Living docs:** `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` (current state + dated change log) · `specs/ui-standard/UI-STANDARD.md` (UI standards).
 

@@ -1,4 +1,6 @@
 # BE — Analytics aggregation
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 
 Backend specification for **SD-3686**. One aggregation layer behind every graph, average and ranked list, so every figure agrees with the reviews a viewer can open.
 

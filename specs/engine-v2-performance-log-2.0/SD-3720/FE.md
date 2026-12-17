@@ -11,6 +11,8 @@ Angular / email handoff for **SD-3720**.
 - Vetting References buttons, one size: `View Profile` (white, black outline) · `Request` (black) · `Remove` (unchanged). Exception to this release being Performance-Log-only.
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Manager → engineer profile | header, tabs, skills |

@@ -46,6 +46,8 @@ Design-system modal 560px, 12px corners, padding 32: eyebrow "Work application" 
 SD-3737 skin: header card, search, four filter pills, count, 6 card skeletons.
 
 ## 7. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineer → Specialist Work | header card, search, filters + popovers, cards, pagination |

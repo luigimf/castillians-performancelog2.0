@@ -55,6 +55,8 @@ A sleek, minimal loading skin on every page and data section of the Internal, Ma
 - If a load fails, replace the skin with the page's error state and a **Retry** button; never leave a skin on screen indefinitely.
 
 ## 5. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Top bar → **Loading skins** → pick a page | that page's skin (pages of the dashboard you are on) |

@@ -1,4 +1,6 @@
 # BE — Trust Rating: engineers with Performance Log history
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 
 Backend specification for **SD-3679**. The fixed 80 / 20 path for engineers who already have historic Performance Log (1.0) reviews. Same function and storage as SD-3678.
 

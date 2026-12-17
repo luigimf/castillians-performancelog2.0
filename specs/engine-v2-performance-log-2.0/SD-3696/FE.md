@@ -25,6 +25,8 @@ Angular handoff for **SD-3696**.
 | `Withdraw` | inline message field pre-filled with #04 body, required, 500 max; Withdraw disabled while empty; confirm |
 
 ## 3. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineers → Submit Review | bench dropdown with pending bench, trend flags, View rating jump |

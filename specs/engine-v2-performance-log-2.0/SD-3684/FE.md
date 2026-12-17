@@ -31,6 +31,8 @@ export type Priority = 'high' | 'medium' | 'low';
 - Source buttons: **Action** becomes **Edit action** once an open / in-progress action exists for that alert or driver.
 
 ## 3. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Internal → Alerts → Action on a review alert | prefilled engineer / bench / criterion, locked |

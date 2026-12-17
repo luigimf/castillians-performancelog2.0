@@ -71,6 +71,8 @@ No accordions, no bars, no "Rating by category" section (category overalls live 
 
 ## 6. Prototype parity
 
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 | Open | State | Compare |
 |---|---|---|
 | Engineer dashboard → any tab → How it's calculated | **Paolo Torres** | Ramp %, Criteria 2.0 list only |

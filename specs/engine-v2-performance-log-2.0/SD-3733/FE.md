@@ -33,6 +33,8 @@ Cobranded manager accounts get the Castillians **short footer** at the end of ev
 - **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (the prototype uses `#` placeholders).
 
 ## 3. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Manager Dashboard → Signed in as **Elena Kovač · Cobranded** or **James Whitmore** (both TD SYNNEX, a cobranded client) | client logo top of panel, Powered by above Log out (Exertis logo = placeholder upload) |

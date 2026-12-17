@@ -30,6 +30,8 @@ The Vetting page (`/admin/vetting`) redesigned to the design system, **inside th
 Rows wrap: name on top, pill and Add / Ignore below on narrow widths. Footer stays visible at the bottom of the card.
 
 ## 5. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Internal Dashboard → **Vetting** | chips, search, rows, bulk buttons, footer |

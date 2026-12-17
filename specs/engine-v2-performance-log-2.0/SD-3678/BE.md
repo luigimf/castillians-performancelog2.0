@@ -1,4 +1,6 @@
 # BE — Trust Rating: engineers without Performance Log history
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 
 Backend specification for **SD-3678**. The ramp calculation, when it recomputes, and the breakdown the UI shows. The historic 80/20 path is SD-3679; both share one function.
 

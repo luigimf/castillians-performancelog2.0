@@ -19,6 +19,8 @@ Angular handoff for **SD-3743** · Epic SD-3741 (existing page redesigns, UI onl
 SD-3737 skin: title + button, two tabs, 3 card skeletons.
 
 ## 3. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineer → Work Tracker | header, tabs, cards (Saved / Applied) |

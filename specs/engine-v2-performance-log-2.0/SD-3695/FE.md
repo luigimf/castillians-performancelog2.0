@@ -28,6 +28,8 @@ Angular handoff for **SD-3695**.
 | ≤ 640 | action title on its own line under the type chip, Bricolage 700 18px; two columns; buttons full width; chevron → full-width `See more / See less` + chevron; Create action / Mark all as resolved left-aligned |
 
 ## 4. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Actions | two-half filter card, uppercase titles, buttons placement |

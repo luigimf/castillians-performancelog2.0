@@ -23,6 +23,8 @@ Avatar (vetted badge) · name + ★ (tooltip with live breakdown, e.g. "bench ra
 Reference cards (role chip `Reference for <role> at <company> • <period>`, Verified / Not verified), `View full reference`; ends with `<First name>'s skills, rated by references`.
 
 ## 5. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Internal → any engineer → profile | header chips, ★ tooltip, tab order + default |

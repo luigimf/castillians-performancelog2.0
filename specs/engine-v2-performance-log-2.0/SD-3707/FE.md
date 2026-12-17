@@ -19,6 +19,8 @@ Order: **Work Log · Invoices · Performance · Specialist Work · Work Tracker*
 Tabs swipe horizontally on one line (not a dropdown). Page frame 24px top, 18px sides. Side panel → 60px top bar + full-height drawer.
 
 ## 5. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineer dashboard → Performance | panel order, header, tabs |

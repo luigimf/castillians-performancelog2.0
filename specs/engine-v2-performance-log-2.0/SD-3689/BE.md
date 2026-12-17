@@ -25,6 +25,8 @@ Backend handoff for **SD-3689**.
 - Item: `{ id, name, logoTile, type, attention, rating{score,band}, benches:[…], engineerCount, openActions, closedActions }`.
 
 ## 2. Severity (prototype `clientHealth`)
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 Client rating per month = average of the overall 2.0 score of every review approved for the client's benches that month; "All clients" weights each client by its engineer count.
 
 | Severity | Rule |

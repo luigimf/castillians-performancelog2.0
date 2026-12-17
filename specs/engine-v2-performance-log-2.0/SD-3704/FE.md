@@ -28,6 +28,8 @@ The redesign applies to **both**:
 `Results (n)` (Bricolage 20px bold). All available engineers on load; Search narrows; Reset returns everyone. Cards per SD-3703 FE (desktop + narrow), actions `View Profile` + `Request to Add` (SD-3705).
 
 ## 3. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Manager → Engineer Finder | two-column card, popular chips, round flags |

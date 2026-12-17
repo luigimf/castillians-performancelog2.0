@@ -20,6 +20,8 @@ Every page in the Internal, Manager and Engineer shells ends with the castillian
 - **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (prototype links are `#`).
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 Open every listed page inside the Engine V2 shell at 1440 / 1024 / 760 / 640 / 390 and compare against the work item checklist.
 ---
 

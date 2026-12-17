@@ -12,6 +12,8 @@ Templates `11-reference-review-reminder.html`, `12-add-request-receipt.html`, `1
 - #13: same details + message; CTA `View engineer profile`; states the engineer has not been notified.
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 `emails.html` → Vetting references and Engineer Finder groups.
 ---
 

@@ -14,6 +14,8 @@ Templates `perflog/emails/01-*.html`, `03-*.html`.
 - Engineer row shows email under the name.
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 `emails.html` → #01, #03.
 ---
 

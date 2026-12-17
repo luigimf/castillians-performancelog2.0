@@ -42,6 +42,8 @@ Same tab — **no new tab** (replaces the "new tab" rule in SD-3707 §1).
 | Refresh on each page | still inside shell |
 
 ## 5. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineer Dashboard → Specialist Work | empty page inside the shell with a DEV note: insert the existing Specialist Work page (and its work description pages) |

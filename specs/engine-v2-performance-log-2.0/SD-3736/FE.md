@@ -33,6 +33,8 @@ Card style and grid exactly as SD-3734 §3: 20px padding, 40px tile (20px icon),
 Card grid reflows with the panel open / closed; top bar + drawer at ≤1024px as the rest of the shell.
 
 ## 5. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Internal Dashboard → Signed in as → **Welcome screen · after log in** | header, seven cards |

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<!-- Design-system date picker (17 Dec 2026). Replaces every native <input type="date"> on the platform.
+     Field: 40px, 12px corners, 1px #E5E5E5 (ink when open), Bricolage 500 15px, calendar icon right.
+     Calendar: white panel, 12px corners, 1px #E5E5E5 + soft shadow; month header with chevron buttons; Mon-first grid;
+     selected = ink fill, today = ink outline, other-month days grey; Clear / Today footer.
+     on-change receives { target: { value: "YYYY-MM-DD" } } (empty string when cleared), same as a native date input. -->
+<div ref="{{ rootRef }}" style="position: relative; display: flex; width: 100%; min-width: 0">
+  <button type="button" onClick="{{ onToggle }}" disabled="{{ disabled }}" aria-haspopup="dialog" aria-expanded="{{ open }}" aria-label="{{ ariaLabel }}" style="{{ btnStyle }}">
+    <span style="{{ labelStyle }}">{{ label }}</span>
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" style="flex: none; display: block"><rect x="1.75" y="2.75" width="12.5" height="11.5" rx="2" fill="none" stroke="#141313" stroke-width="1.5"></rect><path d="M1.75 6.25h12.5M5 1.25v3M11 1.25v3" stroke="#141313" stroke-width="1.5" stroke-linecap="round"></path></svg>
+  </button>
+  <sc-if value="{{ open }}" hint-placeholder-val="{{ false }}">
+    <div role="dialog" aria-label="Choose a date" style="{{ panelStyle }}">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px">
+        <span style="font-family: var(--font-display); font-size: 15px; font-weight: 600; line-height: 1; color: #141313; padding-left: 4px">{{ monthLabel }}</span>
+        <span style="display: inline-flex; gap: 4px">
+          <button type="button" onClick="{{ onPrev }}" aria-label="Previous month" style="{{ navBtn }}" style-hover="background: #F2F2F2"><svg width="7" height="12" viewBox="0 0 7 12" aria-hidden="true"><path d="M6 1 1 6l5 5" fill="none" stroke="#141313" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+          <button type="button" onClick="{{ onNext }}" aria-label="Next month" style="{{ navBtn }}" style-hover="background: #F2F2F2"><svg width="7" height="12" viewBox="0 0 7 12" aria-hidden="true"><path d="m1 1 5 5-5 5" fill="none" stroke="#141313" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        </span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(7, 36px); gap: 2px">
+        <sc-for list="{{ weekdays }}" as="w" hint-placeholder-count="7">
+          <span style="height: 28px; display: flex; align-items: center; justify-content: center; font-family: var(--font-body); font-size: 11px; font-weight: 600; color: #787878">{{ w }}</span>
+        </sc-for>
+        <sc-for list="{{ days }}" as="d" hint-placeholder-count="35">
+          <button type="button" onClick="{{ d.onPick }}" disabled="{{ d.disabled }}" aria-label="{{ d.aria }}" aria-pressed="{{ d.sel }}" style="{{ d.style }}" style-hover="{{ d.hover }}">{{ d.n }}</button>
+        </sc-for>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: space-between; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EDEDED">
+        <button type="button" onClick="{{ onClear }}" style="height: 32px; padding: 0 10px; border: none; border-radius: 8px; background: transparent; font-family: var(--font-display); font-size: 14px; font-weight: 600; color: #787878; cursor: pointer" style-hover="background: #F2F2F2">Clear</button>
+        <button type="button" onClick="{{ onToday }}" style="height: 32px; padding: 0 12px; border: none; border-radius: 8px; background: #FFFFFF; box-shadow: inset 0 0 0 1px #141313; font-family: var(--font-display); font-size: 14px; font-weight: 600; color: #141313; cursor: pointer" style-hover="background: #F2F2F2">Today</button>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;300px&quot;,&quot;height&quot;:&quot;420px&quot;},&quot;value&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;placeholder&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;DD/MM/YYYY&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = { open: false, pos: null, view: null };
+  rootRef = React.createRef();
+  componentDidMount() {
+    this._down = (e) => { if (this.state.open && this.rootRef.current && !this.rootRef.current.contains(e.target)) this.setState({ open: false }); };
+    this._scroll = (e) => { if (!this.state.open) return; const p = this.rootRef.current && this.rootRef.current.querySelector('[role="dialog"]'); if (p && p.contains(e.target)) return; this.setState({ open: false }); };
+    this._key = (e) => { if (e.key === "Escape" && this.state.open) this.setState({ open: false }); };
+    document.addEventListener("mousedown", this._down, true);
+    window.addEventListener("scroll", this._scroll, true);
+    window.addEventListener("resize", this._scroll);
+    document.addEventListener("keydown", this._key);
+  }
+  componentWillUnmount() {
+    document.removeEventListener("mousedown", this._down, true);
+    window.removeEventListener("scroll", this._scroll, true);
+    window.removeEventListener("resize", this._scroll);
+    document.removeEventListener("keydown", this._key);
+  }
+  parse(v) { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v || "")); return m ? new Date(+m[1], +m[2] - 1, +m[3]) : null; }
+  iso(d) { const p = (n) => String(n).padStart(2, "0"); return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()); }
+  emit(v) { this.setState({ open: false }); if (this.props.onChange) this.props.onChange({ target: { value: v } }); }
+  renderVals() {
+    const P = this.props, S = this.state, sel = this.parse(P.value), today = new Date(); today.setHours(0, 0, 0, 0);
+    const min = this.parse(P.min), max = this.parse(P.max);
+    const view = S.view || sel || today, y = view.getFullYear(), mo = view.getMonth();
+    const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    const first = new Date(y, mo, 1), lead = (first.getDay() + 6) % 7, start = new Date(y, mo, 1 - lead);
+    const cells = Math.ceil((lead + new Date(y, mo + 1, 0).getDate()) / 7) * 7;
+    const days = [];
+    for (let k = 0; k < cells; k++) {
+      const d = new Date(start.getFullYear(), start.getMonth(), start.getDate() + k);
+      const isSel = !!sel && d.getTime() === sel.getTime(), isToday = d.getTime() === today.getTime(), inMonth = d.getMonth() === mo;
+      const off = (min && d < min) || (max && d > max);
+      days.push({ n: d.getDate(), sel: isSel ? "true" : "false", disabled: !!off, aria: d.toDateString(),
+        hover: isSel || off ? "" : "background: #F2F2F2",
+        style: { boxSizing: "border-box", width: 36, height: 36, border: "none", borderRadius: 8, cursor: off ? "not-allowed" : "pointer",
+          fontFamily: "var(--font-display)", fontSize: 14, fontWeight: isSel || isToday ? 600 : 500, lineHeight: 1,
+          background: isSel ? "#141313" : "transparent", color: isSel ? "#FFFFFF" : off ? "#D0D0D0" : inMonth ? "#141313" : "#BDBDBD",
+          boxShadow: isToday && !isSel ? "inset 0 0 0 1px #141313" : "none", transition: "background 200ms ease" },
+        onPick: () => { if (!off) this.emit(this.iso(d)); } });
+    }
+    const open = S.open, pos = S.pos || { top: 0, left: 0, up: false };
+    const fmt = sel ? sel.getDate() + " " + MONTHS[sel.getMonth()].slice(0, 3) + " " + sel.getFullYear() : "";
+    return {
+      rootRef: this.rootRef, open, disabled: !!P.disabled, ariaLabel: P.ariaLabel || "Date",
+      label: fmt || P.placeholder || "DD/MM/YYYY",
+      labelStyle: { flex: 1, minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", textAlign: "left", color: fmt ? "#141313" : "#787878" },
+      btnStyle: { boxSizing: "border-box", display: "flex", alignItems: "center", gap: 10, width: "100%", height: 40, padding: "0 14px", border: "none", borderRadius: 12,
+        background: "#FFFFFF", boxShadow: open ? "inset 0 0 0 1px #141313" : "inset 0 0 0 1px #E5E5E5", fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 500,
+        lineHeight: 1.2, outline: "none", cursor: P.disabled ? "not-allowed" : "pointer", opacity: P.disabled ? 0.55 : 1, transition: "box-shadow 300ms cubic-bezier(0.35,0,0.25,1)" },
+      onToggle: () => {
+        if (P.disabled) return;
+        if (open) return this.setState({ open: false });
+        const r = this.rootRef.current.getBoundingClientRect(), up = window.innerHeight - r.bottom < 380 && r.top > 380;
+        this.setState({ open: true, view: null, pos: { top: up ? r.top - 6 : r.bottom + 6, left: Math.max(8, Math.min(r.left, window.innerWidth - 300)), up } });
+      },
+      panelStyle: { position: "fixed", zIndex: 2000, top: pos.top, left: pos.left, transform: pos.up ? "translateY(-100%)" : "none", boxSizing: "border-box",
+        width: 288, padding: 12, background: "#FFFFFF", borderRadius: 12, boxShadow: "inset 0 0 0 1px #E5E5E5, 0 4px 41px rgba(0,0,0,.1)" },
+      navBtn: { width: 32, height: 32, display: "inline-flex", alignItems: "center", justifyContent: "center", border: "none", borderRadius: 8, background: "transparent", cursor: "pointer" },
+      monthLabel: MONTHS[mo] + " " + y,
+      weekdays: ["Mo", "Tu", "We", "Th", "Fr", "Sa", "Su"],
+      days,
+      onPrev: () => this.setState({ view: new Date(y, mo - 1, 1) }),
+      onNext: () => this.setState({ view: new Date(y, mo + 1, 1) }),
+      onClear: () => this.emit(""),
+      onToday: () => this.emit(this.iso(today))
+    };
+  }
+}
+</script>
+</body>
+</html>

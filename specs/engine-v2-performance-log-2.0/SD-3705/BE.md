@@ -28,6 +28,8 @@ On success: email manager receipt (#12) and internal request to **humancapital@c
 
 ## Reference
 - Jira: SD-3705 · Brief: PL-BE-10
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log

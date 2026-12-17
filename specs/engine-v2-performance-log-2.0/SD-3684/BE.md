@@ -1,4 +1,6 @@
 # BE — Actions model (types, owners, priority, status)
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 
 Backend specification for **SD-3684**. The CX follow-up record behind the Actions tab, alert "Action" buttons and client-card "Action" buttons.
 

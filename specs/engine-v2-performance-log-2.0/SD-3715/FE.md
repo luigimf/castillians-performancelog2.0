@@ -12,6 +12,8 @@ Templates `perflog/emails/04-*.html`, `05-*.html`.
 - #05 closing (exact): `If you have any questions or would like to discuss any aspect of this review, please reply to your Castillians contact so we can review it with you.`
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 `emails.html` → #04, #05.
 ---
 

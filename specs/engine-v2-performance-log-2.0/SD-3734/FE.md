@@ -38,6 +38,8 @@ Card copy (body text): Work Log "Log the hours you work on each Virtual Bench yo
 Card grid reflows with the panel open / closed.
 
 ## 6. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Engineer Dashboard → Signed in as → **Welcome screen · after log in** | header, seven cards |

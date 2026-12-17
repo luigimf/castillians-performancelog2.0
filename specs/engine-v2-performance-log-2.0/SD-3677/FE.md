@@ -77,6 +77,8 @@ Reached from #01 / #03 links when the review was withdrawn. Card with engineer a
 
 ## 7. Prototype parity
 
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 | Open | State | Compare |
 |---|---|---|
 | Internal → Engineers → Inbox | default | Chip text, position after bench, size 22px / 11px 600 |

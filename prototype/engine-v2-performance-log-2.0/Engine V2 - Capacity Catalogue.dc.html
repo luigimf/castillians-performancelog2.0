@@ -147,6 +147,8 @@
     [data-catroot] [data-sec-head] img { width: 40px !important; height: 40px !important; }
     [data-catroot] [data-sec-head] [style*="font-size: 26px"] { font-size: 22px !important; }
     [data-catroot] ::placeholder { color: #787878 !important; opacity: 1; }
+    [data-catroot] [data-efcard] [data-tip-body] { opacity: 0; visibility: hidden; transition: opacity 150ms ease; }
+    [data-catroot] [data-efcard] [data-tip]:hover > [data-tip-body], [data-catroot] [data-efcard] [data-tip]:focus-visible > [data-tip-body] { opacity: 1; visibility: visible; }
     [data-cat-search] input::placeholder { color: #787878; }
     @media (max-width: 1024px) { [data-catpad] { padding: 32px 24px 72px !important; } }
     @media (max-width: 720px) { [data-catpad] { padding: 24px 16px 64px !important; } [data-cat-h1] { font-size: 32px !important; } [data-cat-bar] { flex-direction: column; align-items: stretch !important; } [data-cat-search] { flex: 1 1 auto !important; width: 100% !important; } [data-cat-seg] { overflow-x: auto; } }
@@ -191,13 +193,13 @@
             <svg width="11" height="7" viewBox="0 0 11 7" fill="none" style="{{ typeChevronStyle }}"><path d="M1 1L5.5 5.5L10 1" stroke="#141313" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
           </button>
           <sc-if value="{{ typeMenuOpen }}" hint-placeholder-val="{{ false }}">
-            <div data-type-panel="" style="position: absolute; top: calc(100% + 8px); right: 0; width: 380px; max-width: calc(100vw - 40px); z-index: 20; background: #fff; border: 2px solid var(--border); border-radius: 12px; box-shadow: 0 4px 41px rgba(0,0,0,.1); overflow: hidden">
+            <div data-type-panel="" style="position: absolute; top: calc(100% + 6px); right: 0; width: 300px; max-width: calc(100vw - 40px); z-index: 20; background: #fff; border: 2px solid var(--border); border-radius: 12px; box-shadow: 0 4px 41px rgba(0,0,0,.1); overflow: hidden">
               <sc-for list="{{ typeMenuRows }}" as="r" hint-placeholder-count="3">
                 <button onClick="{{ r.onClick }}" style="{{ r.rowStyle }}" style-hover="--row-bg: #F8F8F8">
                   <span style="{{ r.tileStyle }}"><span style="{{ r.iconStyle }}"></span></span>
                   <span style="display: block; min-width: 0">
-                    <span style="display: block; font-family: var(--font-display); font-size: 17px; font-weight: 700; color: var(--ink-900)">{{ r.title }}</span>
-                    <span style="display: block; font-family: var(--font-body); font-size: 13px; font-weight: 500; color: var(--gray-700); line-height: 150%; margin-top: 4px">{{ r.desc }}</span>
+                    <span style="display: block; font-family: var(--font-display); font-size: 15px; font-weight: 600; line-height: 1.2; color: var(--ink-900)">{{ r.title }}</span>
+                    <span style="display: block; font-family: var(--font-body); font-size: 12px; font-weight: 500; color: #787878; line-height: 145%; margin-top: 2px">{{ r.desc }}</span>
                   </span>
                 </button>
               </sc-for>
@@ -624,80 +626,41 @@
         <sc-if value="{{ isManager }}" hint-placeholder-val="{{ false }}">
         <sc-for list="{{ engProfiles }}" as="p" hint-placeholder-count="2">
           <div style="padding: 0 30px 16px">
-            <div style="position: relative; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 40px 24px; border-width: 1px">
-              <div data-vbs-badges="" style="position: absolute; top: 18px; right: 82px; display: flex; align-items: center; gap: 10px">
-                <sc-if value="{{ p.isWfa }}" hint-placeholder-val="{{ false }}">
-                  <span data-tip="" tabindex="0" style="position: relative; display: inline-flex; cursor: default; outline: none">
-                    <img src="assets/icons/label-wfa.svg" width="148" height="29" alt="Work from anywhere" style="display: block; filter: var(--badge-filter, brightness(1) saturate(1)); transition: filter 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--badge-filter: brightness(0.94) saturate(1.06)">
-                    <span data-tip-body="" style="{{ wfaTipStyle }}">This engineer has made themselves available to work on projects across time zones.</span>
-                  </span>
-                </sc-if>
-                <sc-if value="{{ p.isAiReady }}" hint-placeholder-val="{{ false }}">
-                  <span data-tip="" tabindex="0" style="position: relative; display: inline-flex; cursor: default; outline: none">
-                    <img src="assets/icons/label-ai-ready.svg" width="83" height="29" alt="AI ready" style="display: block; filter: var(--badge-filter, brightness(1) saturate(1)); transition: filter 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--badge-filter: brightness(0.94) saturate(1.06)">
-                    <span data-tip-body="" style="{{ aiTipStyle }}">This engineer has been rated on their AI skills and is ready for AI-related projects.</span>
-                  </span>
-                </sc-if>
-              </div>
-              <span data-tip="" tabindex="0" style="position: absolute; top: 0; right: 26px; display: inline-flex; cursor: default; outline: none">
-                <img src="assets/icons/badge-castillian.svg" width="42" height="60" alt="Castillian" style="display: block; filter: var(--badge-filter, brightness(1) saturate(1)); transition: filter 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--badge-filter: brightness(0.94) saturate(1.06)">
-                <span data-tip-body="" style="{{ castillianTipStyle }}">This engineer is not only vetted on their skills and experiences, but has passed all KYC checks and preliminary interviews, and is ready-to-engage.</span>
-              </span>
-              <div data-prof-head="" style="display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap">
-                <span style="position: relative; display: inline-flex; flex: none"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Avatar" name="{{ p.name }}" size="{{ n56 }}" hint-size="56px,56px"></x-import><span style="position: absolute; right: -2px; bottom: -2px; width: 18px; height: 18px; background-image: url(assets/icons/vetted.svg); background-size: contain; background-repeat: no-repeat; pointer-events: none"></span></span>
-                <div style="flex: 1; min-width: 0">
-                  <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
-                    <span style="font-family: var(--font-display); font-size: 26px; font-weight: 700; line-height: 100%">{{ p.name }}</span>
-                    <span style="display: inline-flex; gap: 3px; align-items: center">
-                      <sc-for list="{{ p.bars }}" as="b" hint-placeholder-count="5"><span style="{{ b.style }}"></span></sc-for>
-                    </span>
-                    <span style="font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 100%">{{ p.score }}</span>
-                    <span style="font-family: var(--font-body); font-size: 11px; color: var(--gray-700)">{{ p.reviews }}</span>
-                  </div>
-                  <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px">
-                    <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><span style="width: 9px; height: 9px; border-radius: 50%; background: #10b77f; flex: none"></span>{{ p.availability }}</span>
-                    <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap">{{ p.seniority }}</span>
-                    <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><span style="{{ p.flagStyle }}"></span>{{ p.country }}</span>
-                    <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><strong style="font-weight: 600">{{ p.tzCode }}</strong>{{ p.tzCities }}</span>
-                  </div>
-                </div>
-              </div>
-              <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin: 30px 0">
-                <div>
-                  <div style="font-family: var(--font-display); font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 700; margin-bottom: 10px">Top technical skills</div>
-                  <div style="display: flex; align-items: flex-start; gap: 12px; flex-wrap: wrap">
-                    <sc-for list="{{ p.techSkills }}" as="sk" hint-placeholder-count="3">
-                      <div>
-                        <span style="display: inline-flex; align-items: center; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 9px 11px; font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 100%; white-space: nowrap">{{ sk.label }}</span>
-                        <div style="display: flex; gap: 3px; margin-top: 8px">
-                          <sc-for list="{{ sk.bars }}" as="b" hint-placeholder-count="5"><span style="{{ b.style }}"></span></sc-for>
-                        </div>
+                <!-- Latest engineer card (same as Engineer Finder): trust rating, chips, top technical skills. -->
+                <div data-efcard="" style="position: relative; container-type: inline-size; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 28px 24px">
+                  
+                  <div style="display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap">
+                    <span style="position: relative; display: block; width: 56px; height: 56px; flex: none"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Avatar" name="{{ p.name }}" size="{{ n56 }}" hint-size="56px,56px"></x-import><span style="position: absolute; right: -2px; bottom: -2px; width: 18px; height: 18px; background-image: url(assets/icons/vetted.svg); background-size: contain; background-repeat: no-repeat; pointer-events: none"></span></span>
+                    <div data-efcol="" style="flex: 1; min-width: 0">
+                      <div data-efname="" style="display: flex; align-items: center; gap: 9px; flex-wrap: wrap; padding-right: 0">
+                        <span style="font-family: var(--font-display); font-size: 26px; font-weight: 700; line-height: 100%; color: #141313; white-space: nowrap">{{ p.name }}</span>
+                        <span data-tip="" tabindex="0" style="position: relative; display: inline-flex; align-items: center; gap: 6px; flex: none; cursor: default; outline: none"><svg width="20" height="20" viewBox="0 0 24 24" style="flex: none; display: block"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#F5B301"></path></svg><span style="font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 100%; color: #141313">{{ p.score }}</span><span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">Trust Rating: the engineer's overall rating across performance reviews for all Virtual Benches they've serviced, and their qualifying references.</span></span>
                       </div>
-                    </sc-for>
-                    <span style="font-family: var(--font-display); font-size: 12px; font-weight: 700; align-self: center">{{ p.techMore }}</span>
-                  </div>
-                </div>
-                <div>
-                  <div style="font-family: var(--font-display); font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 700; margin-bottom: 10px">Top interpersonal skills</div>
-                  <div style="display: flex; align-items: flex-start; gap: 12px; flex-wrap: wrap">
-                    <sc-for list="{{ p.softSkills }}" as="sk" hint-placeholder-count="3">
-                      <div>
-                        <div style="font-family: var(--font-body); font-size: 12px; font-weight: 500; white-space: nowrap">{{ sk.label }}</div>
-                        <div style="display: flex; gap: 3px; margin-top: 8px">
-                          <sc-for list="{{ sk.bars }}" as="b" hint-placeholder-count="5"><span style="{{ b.style }}"></span></sc-for>
-                        </div>
+                      <div data-efchips="" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px">
+                        <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><span style="width: 9px; height: 9px; border-radius: 50%; background: #10b77f; flex: none"></span>{{ p.availability }}</span>
+                        <span data-tip="" data-castchip="" tabindex="0" aria-label="Castillian: This engineer is not only vetted on their skills and experiences, but has passed all KYC checks and preliminary interviews, and is ready-to-engage." style="position: relative; cursor: default; outline: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid #F1DFA8; border-radius: var(--radius-md); background: #FCF5E2; padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><svg width="9" height="14" viewBox="13 18 16 24.5" aria-hidden="true" style="flex: none; display: block"><path d="M13.0955 19.1033C13.0955 18.494 13.6011 18 14.2247 18H27.7754C28.399 18 28.9046 18.494 28.9046 19.1033V24.6199C28.9046 25.0653 28.6305 25.4671 28.2097 25.6384L22.5452 27.9444L24.073 30.969L27.5479 31.4624C28.937 31.6596 29.4921 33.3277 28.4866 34.2854L25.9722 36.6801L26.5658 40.0616C26.8031 41.4138 25.3505 42.4443 24.1081 41.8063L21 40.2097L17.8919 41.8063C16.6495 42.4444 15.1969 41.4138 15.4343 40.0616L16.0279 36.6801L13.5134 34.2853C12.5079 33.3276 13.0631 31.6596 14.4521 31.4624L17.9271 30.969L19.4549 27.9444L13.7904 25.6384C13.3696 25.4671 13.0955 25.0653 13.0955 24.6199V19.1033Z" fill="#E0A40F"></path></svg>Castillian<span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">This engineer is not only vetted on their skills and experiences, but has passed all KYC checks and preliminary interviews, and is ready-to-engage.</span></span>
+                        <span data-tip="" tabindex="0" style="position: relative; cursor: default; outline: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><svg width="12" height="11" viewBox="0 0 12 11" style="flex: none; display: block"><sc-for list="{{ p.senBars }}" as="b" hint-placeholder-count="3"><rect x="{{ b.x }}" y="{{ b.y }}" width="3" height="{{ b.h }}" rx="0.8" fill="{{ b.fill }}"></rect></sc-for></svg>{{ p.seniority }}<span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">{{ p.senTip }}</span></span>
+                        <sc-if value="{{ p.isAiReady }}" hint-placeholder-val="{{ true }}"><span data-tip="" tabindex="0" style="position: relative; cursor: default; outline: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#141313" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block"><path d="M10 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7z"></path><path d="M19 15v6"></path><path d="M16 18h6"></path></svg>AI Ready<span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">This engineer has been rated on their AI skills and is ready for AI-related projects.</span></span></sc-if>
+                        <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><span style="{{ p.flagStyle }}"></span><span>{{ p.country }} · <strong style="font-weight: 600">{{ p.tzCode }}</strong></span></span>
+                        <sc-if value="{{ p.isWfa }}" hint-placeholder-val="{{ true }}"><span data-tip="" tabindex="0" style="position: relative; cursor: default; outline: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#141313" stroke-width="2.2" stroke-linecap="round" style="flex: none; display: block"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2c2.6 2.8 4 6.2 4 10s-1.4 7.2-4 10c-2.6-2.8-4-6.2-4-10s1.4-7.2 4-10z"></path></svg>Working from Anywhere<span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">This engineer has made themselves available to work on projects across time zones.</span></span></sc-if>
                       </div>
-                    </sc-for>
-                    <span style="font-family: var(--font-display); font-size: 12px; font-weight: 700; align-self: center">{{ p.softMore }}</span>
+                    </div>
+                  </div>
+                  <div style="margin-top: 22px; margin-bottom: 22px">
+                    <div>
+                      <div style="font-family: var(--font-display); font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 700; margin-bottom: 10px; color: #141313">Top technical skills</div>
+                      <div data-efskills="" style="display: flex; align-items: center; gap: 10px 16px; flex-wrap: wrap">
+                        <sc-for list="{{ p.techStars }}" as="t" hint-placeholder-count="6"><div><span style="display: inline-flex; align-items: center; font-family: var(--font-body); font-size: 12px; font-weight: 500; white-space: nowrap; color: #141313">{{ t.label }}<span style="display: inline-flex; align-items: center; gap: 3px; margin-left: 4px"><svg width="12" height="12" viewBox="0 0 24 24" style="flex: none; display: block"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#F5B301"></path></svg><span style="font-family: var(--font-display); font-size: 12px; font-weight: 700; line-height: 1; color: #141313">{{ t.val }}</span></span></span></div></sc-for>
+                        <span style="font-family: var(--font-display); font-size: 12px; font-weight: 700; color: var(--ink-900)">{{ p.techMore }}</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div data-efacts="" style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+                    <a href="{{ p.profileHref }}" target="_blank" rel="noopener" style="box-sizing: border-box; display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 12px; background: var(--ev-bg, #141313); font-family: var(--font-display); font-size: 15px; font-weight: 600; color: #FFFFFF; text-decoration: none; transition: background 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--ev-bg: #2C2926">View Profile</a>
                   </div>
                 </div>
-              </div>
-              <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
-                <span data-font="" style="display: inline-flex; font-family: var(--font-display)" style-hover="--btn-bg: #020202"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnPrimaryMd }}" variant="solid" color="secondary" as="a" href="{{ p.profileHref }}" target="_blank" rel="noopener" hint-size="150px,40px">View Profile</x-import></span>
-              </div>
-            </div>
           </div>
-        </sc-for>
+              </sc-for>
         <sc-if value="{{ engRowsEmpty }}" hint-placeholder-val="{{ false }}">
           <div style="padding: 0 30px 26px; font-family: var(--font-body); font-size: 14px; color: var(--gray-700)">No engineers in this list yet.</div>
         </sc-if>
@@ -730,16 +693,11 @@
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; align-items: end; margin-top: 26px">
         <div style="min-width: 0">
           <label style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900); margin-bottom: 8px">Capacity (hours per month)</label>
-          <select value="{{ enqHours }}" onChange="{{ onEnqHours }}" style="{{ enqHoursStyle }}">
-            <option value="">Select capacity</option>
-            <sc-for list="{{ enqHourOptions }}" as="h" hint-placeholder-count="0">
-              <option value="{{ h.value }}">{{ h.label }}</option>
-            </sc-for>
-          </select>
+          <dc-import name="Dropdown" value="{{ enqHours }}" options="{{ enqHourOptions }}" placeholder="Select capacity" on-change="{{ onEnqHours }}" variant="field" aria-label="Monthly capacity" style="width: 100%" hint-size="100%,40px"></dc-import>
         </div>
         <div style="min-width: 0">
           <label style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900); margin-bottom: 8px">Preferred start</label>
-          <input type="date" value="{{ enqStart }}" onChange="{{ onEnqStart }}" style="{{ enqStartStyle }}">
+          <dc-import name="DatePicker" value="{{ enqStart }}" on-change="{{ onEnqStart }}" aria-label="Preferred start" style="width: 100%" hint-size="100%,40px"></dc-import>
         </div>
       </div>
       <div style="margin-top: 22px">
@@ -1095,6 +1053,9 @@ class Component extends DCLogic {
   SOFT_SKILLS = ["Communication", "Ownership", "Collaboration", "Problem solving", "Mentoring"];
   // The manager dashboard shows the platform's full engineer profile card, minus anything
   // rate-related: commercials stay on the internal side.
+  senLevel(s) { return ({ Junior: 1, Mid: 2, Intermediate: 2, Senior: 3, Lead: 3, Principal: 3 })[s] || 2; }
+  senBars(s) { const n = this.senLevel(s); return [0, 1, 2].map((k) => ({ x: k * 4.5, y: 11 - (k + 1) * 3.6, h: (k + 1) * 3.6, fill: k < n ? "#141313" : "#D9D9D9" })); }
+  senTip(s) { return ({ 1: "Junior: up to 2 years of professional experience.", 2: s + ": 2–5 years of professional experience.", 3: s + ": 5+ years of professional experience." })[this.senLevel(s)]; }
   engProfile(name) {
     const e = this.eng(name) || { email: "", score: 4.5, skills: [] };
     const h = this.hash(name);
@@ -1115,6 +1076,9 @@ class Component extends DCLogic {
       techSkills: mk(e.skills.length ? e.skills : ["Engineering"]),
       softSkills: mk(this.SOFT_SKILLS.slice(h % 2, (h % 2) + 3)),
       techMore: "+" + (4 + (h % 8)) + " more", softMore: "+" + (2 + (h % 4)) + " more",
+      // Latest engineer card (Engineer Finder): seniority bars + tip, skills with star ratings.
+      senBars: this.senBars(this.SENIORITY[(h >> 1) % this.SENIORITY.length]), senTip: this.senTip(this.SENIORITY[(h >> 1) % this.SENIORITY.length]),
+      techStars: (e.skills.length ? e.skills : ["Engineering"]).slice(0, 6).map((label, i) => ({ label, val: (3.8 + ((this.hash(label + name) + i) % 12) / 10).toFixed(1) })),
       profileHref: "https://castillians.com/engineers/" + name.toLowerCase().replace(/[^a-z]+/g, "-") };
   }
   money(n) { return "€" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
@@ -1416,14 +1380,14 @@ class Component extends DCLogic {
           bg: "#2F6BF5", fg: "#9CE8FF", icon: "vb-eu.svg", iw: 13, ih: 15 },
       ].map((r) => ({
         title: r.title, desc: r.desc,
-        rowStyle: { display: "flex", alignItems: "flex-start", gap: 16, width: "100%", boxSizing: "border-box",
-          padding: "18px 20px", cursor: "pointer", textAlign: "left", border: "none",
+        rowStyle: { display: "flex", alignItems: "flex-start", gap: 12, width: "100%", boxSizing: "border-box",
+          padding: "12px 14px", cursor: "pointer", textAlign: "left", border: "none",
           borderBottom: r.key === "Data Regulated" ? "none" : "1px solid var(--gray-75)",
           background: (s.typeFilter || "All") === r.key ? "#F2F2F2" : "var(--row-bg, #fff)",
           transition: "background-color 300ms cubic-bezier(0.35,0,0.25,1)" },
         tileStyle: { flex: "none", display: "inline-flex", alignItems: "center", justifyContent: "center",
-          width: 40, height: 40, borderRadius: 8, background: r.bg },
-        iconStyle: { display: "block", width: r.iw, height: r.ih, background: r.fg,
+          width: 28, height: 28, borderRadius: 7, background: r.bg },
+        iconStyle: { display: "block", width: Math.round(r.iw * 0.8), height: Math.round(r.ih * 0.8), background: r.fg,
           WebkitMaskImage: "url(assets/icons/" + r.icon + ")", maskImage: "url(assets/icons/" + r.icon + ")",
           WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat",
           WebkitMaskPosition: "center", maskPosition: "center" },

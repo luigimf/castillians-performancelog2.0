@@ -18,6 +18,8 @@ First name · Last name · Castillians email = name input joined to a **locked d
 - Toasts: `Invite sent to …` / `Email updated to …`. Remove asks to confirm.
 
 ## 4. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Internal → Admin | chips, legacy users (Gilbert Galea, Atikha Mall, Rebecca Zammit, Samuel Test, Kurt Borg) |

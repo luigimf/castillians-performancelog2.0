@@ -25,6 +25,8 @@ Angular handoff for **SD-3686**. The rating line graph used on Internal Clients,
 | Error | inline retry |
 
 ## 3. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Internal → Clients → expand a client | fill colours, locking, contributor rows |

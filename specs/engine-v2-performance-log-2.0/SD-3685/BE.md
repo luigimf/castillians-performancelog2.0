@@ -1,4 +1,6 @@
 # BE — Manager-dashboard visibility and permissions
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 
 Backend specification for **SD-3685**. One scoping function, applied by every Manager-dashboard endpoint.
 

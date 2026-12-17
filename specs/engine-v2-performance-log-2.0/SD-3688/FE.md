@@ -48,6 +48,8 @@ Manage V Benches (`/admin/virtual-benches`), Vetting (`/admin/vetting`) and Mana
 | ≤ 640 | full-width design-system dropdown, 48px, 18px bold current tab; options show badges e.g. `Alerts · 16 new` |
 
 ## 5. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Internal → Performance, each tab | header position identical across tabs |

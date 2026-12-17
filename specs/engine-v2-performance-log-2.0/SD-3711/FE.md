@@ -11,6 +11,8 @@ Fully specified in **`../SD-3678/FE.md` §4** (modal layout, weight lists, toolt
 - Modal opens centred; closes on ×, Esc and backdrop.
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 Personas Aham Dean, Paolo Torres, References only — see SD-3678 FE §6.
 ---
 

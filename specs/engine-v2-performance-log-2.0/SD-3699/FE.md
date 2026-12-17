@@ -23,6 +23,8 @@ Search · Virtual Bench dropdown (`Client • Bench`) · Sort (A–Z default · 
 `Showing x–y of n engineers` + chevrons; centred and stacked ≤640.
 
 ## 5. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Manager → Performance (Rachel Ortiz) | pinned group, pending cards, horizontal single card |

@@ -1,4 +1,6 @@
 # Castillians Platform — Engineering Brief
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 
 Scope of work represented by the interactive prototype (`Castillians Platform.dc.html`).
 
@@ -85,6 +87,8 @@ Subscriptions bill on **calendar months**, with one exception for the first peri
 - Reconciliation: over a first period, the engineer's calendar-month invoices sum to the client's first-period hours.
 
 ### BE-03 — Pro-rated first-period capacity
+
+> **UI (17 Dec 2026):** no tooltip or label mentions pro-rating. Capacity and Subscription tooltips read "Your plan's hours for the current monthly billing period." / "Your subscription for the current monthly billing period." Internally, the team currently sets up a mid-month start with a manually pro-rated capacity and cost, then updates the subscription to the full month at the start of the next month.
 `firstPeriodCapacity = round(includedHours × (daysRemainingInStartMonth ÷ daysInStartMonth)) + includedHours`
 
 **Acceptance criteria**

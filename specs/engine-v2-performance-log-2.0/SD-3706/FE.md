@@ -16,6 +16,8 @@ Current password · New · Confirm, each with show / hide eye; `Save new passwor
 Required reason dropdown: "I'm no longer interested in your services" · "I couldn't find the right people for my projects" · "I didn't find the platform useful" · "I prefer using another platform"; missing → red outline + `Kindly select an option to proceed`. `Yes, delete account` / `No, cancel`. Copy `This action cannot be undone.`
 
 ## 4. Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 | Open | Compare |
 |---|---|
 | Manager → user row → My profile | layout, upload states |

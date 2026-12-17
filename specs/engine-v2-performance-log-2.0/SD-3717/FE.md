@@ -9,6 +9,8 @@ Angular / email handoff for **SD-3717**.
 Templates `perflog/emails/09-*.html`, `10-*.html`. Copy verbatim from the templates.
 
 ## Prototype parity
+
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
 `emails.html` → #09, #10.
 ---
 

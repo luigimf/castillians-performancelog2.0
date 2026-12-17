@@ -22,6 +22,8 @@ Angular handoff for **SD-3679**. Display is shared with SD-3678 (`../SD-3678/FE.
 
 ## 2. Prototype parity
 
+> **Prototype last updated: 17 Dec 2026, 19:45 CET.** Always use the latest `main` (pull before building); a copy from earlier, even an hour ago, may be out of date.
+
 | Open | State | Compare |
 |---|---|---|
 | Engineer dashboard → Analytics | **Aham Dean** | 1.0 row present, under 2.0; See more modal tabs cover 2.0 and 1.0 |
