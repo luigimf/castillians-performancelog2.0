@@ -68,9 +68,8 @@ overall          = Σ categoryScore(c) × weight(c)
 
 ## 3. Sectors
 
-- A review is for one bench → one client → that client's sector(s) at submission.
-- A client with **one** sector: Sectorial criteria are rated once.
-- A client with **several** sectors: each sector-scoped criterion is rated **per sector**; the Sectorial category score for the review is the mean across all its sector ratings (it is still one review).
+- A review is for one bench → one client → that client's sector at submission.
+- A client has **one** sector (its Zoho Industry, §3a).
 - **Engineer-level** sector figures (profiles, analytics) are **per sector, never pooled**. Response shape:
 
 ```json
@@ -83,17 +82,18 @@ overall          = Σ categoryScore(c) × weight(c)
 
 ---
 
-## 3a. Client sector field in Zoho (new — dev task)
+## 3a. Client sector = Zoho **Industry** field (existing)
 
-Zoho has **no sector field or tag** on clients today, so Sectorial ratings have nothing to read. This story creates it.
+Zoho already has an **Industry** field on the client (Account) record, shown on the Business Card and under Client Information (e.g. CGI NI → *Technology & IT Services*). Confirmed by HC/CX (Christian Xuereb) on 17 Dec 2026. **No new field or tag is created.** The client's Industry is its sector for Sectorial Performance.
 
-- **Create** a field **Sector** on the Zoho client (Account) record: **multi-select picklist** (a client can be in several sectors).
-- **Values** = the platform sector list (`pl2_sectors`, the same list the Analytics sector filter uses, e.g. Fintech, Telecommunications, Healthcare, Retail, Public Sector, Manufacturing). Zoho and the platform share one list: adding a sector is done in both, by id.
-- **Sync** Zoho → platform client record on create / update (same sync path as other client fields); the platform stores sector ids, not labels.
-- **Backfill** before launch: every client with an active bench has at least one sector. Export the list of active clients without a sector for the team to fill in Zoho.
+- **Source:** Zoho client → `Industry`. The UI says **Sector**; the value is the Industry label as in Zoho.
+- **Sector list** (`pl2_sectors`, used by the review form and the Analytics sector filter) = the Zoho Industry values, synced from Zoho by id. No separate list is kept on the platform.
+- **Sync** Zoho → platform client record on create / update (same sync path as other client fields); the platform stores the Industry id, not the label.
+- **One sector per client:** Industry holds one value, so a client has one sector. An engineer can still have several sectors through benches with different clients; the per-sector rules in §3 still apply.
+- **Backfill** before launch (CX team): every client with a subscription has its Industry filled in. DEV exports the list of subscribed clients with no Industry so CX can fill them in Zoho.
 - **History:** reviews keep `sector_snapshot` (§1); changing a client's sector later never rewrites past reviews.
 - **No sector on a client:** behaviour to be confirmed with product before build (proposed: the review page shows Sectorial as unavailable and submit returns `422 client_sector_missing`, so CX fills the field first).
-- **Test:** client with 0 / 1 / 2 sectors in Zoho → platform record, review form and `sector_snapshot` match.
+- **Test:** client with and without an Industry in Zoho → platform record, review form and `sector_snapshot` match; an engineer on benches with two clients of different Industry → two sector blocks.
 
 ---
 
@@ -152,7 +152,7 @@ Validation order per §G3: auth → scope → shape → business rules.
 1. Weights sum ≠ 1.00 → migration fails (check constraint).
 2. Worked example in §2 returns `overall 4.0`, categories `4.3 / 3.5 / 4.0`.
 3. Invariant in §2 holds over 1,000 random reviews.
-4. Two-sector client: Sectorial rated per sector; engineer profile returns two sector figures, no pooled sectorial.
+4. Engineer on benches with two clients of different Industry: engineer profile returns two sector figures, no pooled sectorial.
 5. Engineer's second-sector bench ends → profile returns one sector figure.
 6. Missing one sector-scoped rating → `422 ratings_incomplete` naming the criterion and sector.
 7. Value `0`, `6`, `3.5` → `422 rating_out_of_range`.
@@ -166,5 +166,6 @@ Validation order per §G3: auth → scope → shape → business rules.
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 20 Nov (consistency audit), 25 Nov (1.0 in tools)
 
 ## Change log
+- **2026-12-17:** §3a replaced: the sector is the existing Zoho **Industry** field (confirmed by HC/CX), one per client; no new field. CX fills missing Industry for subscribed clients.
 - **2026-12-14:** §3a added: create the client Sector field in Zoho (multi-select), sync, backfill; Zoho has none today.
 - **2026-12-11:** Rewritten to full depth.
