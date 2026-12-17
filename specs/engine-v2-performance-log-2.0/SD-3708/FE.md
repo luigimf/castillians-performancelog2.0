@@ -13,6 +13,8 @@ Angular / email handoff for **SD-3708**.
 - Mobile: compact chart; criteria not boxed.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Engineer → Analytics (Paolo Torres / Aham Dean) | bench rows, 1.0 row only for Aham |

@@ -55,6 +55,8 @@ Figure-only label: "Bench rating" Montserrat 500 12px `#787878`, figure Bricolag
 
 ## 3. Prototype parity
 
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 | Open | State | Compare |
 |---|---|---|
 | Manager → Virtual Benches → bench → Engineers → Activated | Rachel Ortiz | Divider, pills, "Based on n reviews"; hidden when 0 |

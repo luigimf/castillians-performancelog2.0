@@ -11,6 +11,8 @@ Angular / email handoff for **SD-3712**.
 - No 1.0 / 2.0 criteria switcher anywhere.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 Any profile on any dashboard: no Colleague Reviews, no Skills tab, no switcher.
 ---
 

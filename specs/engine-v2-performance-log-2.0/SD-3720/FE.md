@@ -11,6 +11,8 @@ Angular / email handoff for **SD-3720**.
 - Vetting References buttons, one size: `View Profile` (white, black outline) · `Request` (black) · `Remove` (unchanged). Exception to this release being Performance-Log-only.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Manager → engineer profile | header, tabs, skills |

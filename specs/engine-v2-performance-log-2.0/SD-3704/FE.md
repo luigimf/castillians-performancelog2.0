@@ -28,6 +28,8 @@ The redesign applies to **both**:
 `Results (n)` (Bricolage 20px bold). All available engineers on load; Search narrows; Reset returns everyone. Cards per SD-3703 FE (desktop + narrow), actions `View Profile` + `Request to Add` (SD-3705).
 
 ## 3. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Manager → Engineer Finder | two-column card, popular chips, round flags |

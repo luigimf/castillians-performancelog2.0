@@ -12,6 +12,8 @@ Templates `perflog/emails/02-*.html`, `06-*.html`.
 - Manager rows show email under the name. Out of 5.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 `emails.html` → #02, #06.
 ---
 

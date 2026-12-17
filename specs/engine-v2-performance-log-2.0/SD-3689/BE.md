@@ -25,6 +25,8 @@ Backend handoff for **SD-3689**.
 - Item: `{ id, name, logoTile, type, attention, rating{score,band}, benches:[…], engineerCount, openActions, closedActions }`.
 
 ## 2. Severity (prototype `clientHealth`)
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 Client rating per month = average of the overall 2.0 score of every review approved for the client's benches that month; "All clients" weights each client by its engineer count.
 
 | Severity | Rule |

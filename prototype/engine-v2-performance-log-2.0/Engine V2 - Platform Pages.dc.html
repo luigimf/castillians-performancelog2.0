@@ -2896,7 +2896,7 @@
 
         <div data-invalid="{{ planReqDateInvalid }}">
           <label style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 400; line-height: 16px; color: var(--ink-900); margin-bottom: 8px">Commences on</label>
-          <input value="{{ planReqDate }}" onChange="{{ onPlanReqDate }}" type="date" min="{{ planReqMinDate }}" style="width: 100%; box-sizing: border-box; height: 50px; padding: 0 15px; border: 2px solid var(--border); border-radius: var(--radius-sm); background: #fff; font-family: var(--font-body); font-size: 15px; font-weight: 500; color: var(--ink-900)" style-focus="border-color: var(--ink-900); outline: none">
+          <dc-import name="DatePicker" value="{{ planReqDate }}" min="{{ planReqMinDate }}" on-change="{{ onPlanReqDate }}" aria-label="Commences on" style="width: 100%" hint-size="100%,40px"></dc-import>
           <div style="font-family: var(--font-body); font-size: 12px; color: var(--gray-700); margin-top: 8px; line-height: 150%">{{ planReqDateNote }}</div>
         </div>
       </div>
@@ -4596,8 +4596,8 @@ class Component extends DCLogic {
       usedLabel: used + "h",
       remainingLabel: Math.max(0, total - used) + "h",
       capTipStyle: this.tipStyle(), subTipStyle: this.tipStyle(),
-      capTip: "Your plan's hours for the current billing period. Your first billing cycle runs from your start date to the end of the following month, so its hours are pro-rated: the part-month plus the full second month. After that, your normal monthly hours apply." + (this.cycleFor(vb.id).isFirst ? " This bench is in its first cycle (" + this.cycleLabel(vb.id) + ")." : ""),
-      subTip: "Your subscription for the current billing period. Your first billing cycle runs from your start date to the end of the following month, so it is pro-rated: the part-month plus the full second month, billed once. After that, your normal monthly subscription applies." + (this.cycleFor(vb.id).isFirst ? " This bench is in its first cycle (" + this.cycleLabel(vb.id) + ")." : ""),
+      capTip: "Your plan's hours for the current monthly billing period.",
+      subTip: "Your subscription for the current monthly billing period.",
       includedPlain: String(cap), usedPlain: String(used), remainingPlain: String(Math.max(0, total - used)),
       periodHoursLabel: "ASSIGNED HOURS",
       // Engineer view is personal: their allocated ceiling, their logged hours, their remainder.

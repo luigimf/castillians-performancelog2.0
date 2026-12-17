@@ -20,6 +20,8 @@ Angular handoff for **SD-3703**.
 Activated · Available · Recommended tabs → one design-system dropdown.
 
 ## 4. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Manager → Virtual Benches → bench → Engineers | three tabs, bench rating only on Activated |

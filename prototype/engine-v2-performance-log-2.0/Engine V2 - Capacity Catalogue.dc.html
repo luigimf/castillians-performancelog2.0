@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/v2-castillians-design-system-2b3fd37e-26e6-48f3-a489-52b6fc46d55b/tokens/fonts.css">
+  <link rel="stylesheet" href="_ds/v2-castillians-design-system-2b3fd37e-26e6-48f3-a489-52b6fc46d55b/tokens/colors.css">
+  <link rel="stylesheet" href="_ds/v2-castillians-design-system-2b3fd37e-26e6-48f3-a489-52b6fc46d55b/tokens/typography.css">
+  <link rel="stylesheet" href="_ds/v2-castillians-design-system-2b3fd37e-26e6-48f3-a489-52b6fc46d55b/tokens/spacing.css">
+  <link rel="stylesheet" href="_ds/v2-castillians-design-system-2b3fd37e-26e6-48f3-a489-52b6fc46d55b/tokens/effects.css">
+  <link rel="stylesheet" href="_ds/v2-castillians-design-system-2b3fd37e-26e6-48f3-a489-52b6fc46d55b/styles.css">
+  <script src="_ds/v2-castillians-design-system-2b3fd37e-26e6-48f3-a489-52b6fc46d55b/_ds_bundle.js"></script>
+  <style>
+    body { margin: 0; background: #F9F9FB; font-family: var(--font-body); color: var(--ink-900); }
+    a { color: var(--red-500); } a:hover { color: var(--red-600); }
+    ::placeholder { color: var(--gray-300); font-family: var(--font-body); }
+    input, textarea, select { font-weight: 500; }
+    /* Tooltips reveal on hover/focus — a state-dependent rule, so it can't be inline. */
+    [data-tip]:hover > [data-tip-body], [data-tip]:focus-visible > [data-tip-body] { opacity: 1 !important; visibility: visible !important; }
+    /* Responsive. Each rule is written twice: once for real device widths, once for the
+       preview switch (html[data-vp]) so tablet/mobile can be inspected on a desktop screen. */
+    [data-vp="tablet"] { --vp-w: 834px; }
+    [data-vp="mobile"] { --vp-w: 430px; }
+    [data-vp="tablet"] [data-app], [data-vp="mobile"] [data-app] {
+      max-width: var(--vp-w) !important; margin: 0 auto !important;
+      border-left: 1px solid var(--gray-150); border-right: 1px solid var(--gray-150);
+    }
+    @media (max-width: 1024px) {
+      [data-vbs-main] { padding: 32px 24px 72px !important; }
+      [data-vbs-tabs] { overflow-x: auto !important; flex-wrap: nowrap !important; }
+      [data-vbs-tabs] button { white-space: nowrap !important; font-size: 19px !important; padding: 10px 14px !important; }
+      [data-eng-row] { flex-wrap: wrap !important; }
+    }
+    [data-vp="tablet"] [data-vbs-main] { padding: 32px 24px 72px !important; }
+    [data-vp="tablet"] [data-vbs-tabs] { overflow-x: auto !important; flex-wrap: nowrap !important; }
+    [data-vp="tablet"] [data-vbs-tabs] button { white-space: nowrap !important; font-size: 19px !important; padding: 10px 14px !important; }
+    [data-vp="tablet"] [data-eng-row] { flex-wrap: wrap !important; }
+    @media (max-width: 720px) {
+      [data-vbs-grid] { grid-template-columns: 1fr !important; }
+      [data-vbs-main] { padding: 24px 18px 64px !important; }
+      [data-vbs-main] h1, [data-vbs-main] h2 { font-size: 30px !important; }
+      [data-vbs-tabs] button { font-size: 16px !important; padding: 9px 12px !important; }
+      [data-vbs-card] { padding: 22px !important; }
+      [data-vbs-card] [data-vbs-name] { font-size: 26px !important; }
+      [data-eng-row] { flex-wrap: wrap !important; row-gap: 12px !important; }
+      [data-eng-row] [data-eng-id] { flex: 1 1 100% !important; }
+      [data-vbs-badges] { display: none !important; }
+      [data-vbs-modal] { padding: 24px 20px 28px !important; }
+      [data-vbs-hours] { width: 100% !important; height: auto !important; }
+    }
+    [data-vp="mobile"] [data-vbs-grid] { grid-template-columns: 1fr !important; }
+    [data-vp="mobile"] [data-vbs-main] { padding: 24px 18px 64px !important; }
+    [data-vp="mobile"] [data-vbs-main] h1, [data-vp="mobile"] [data-vbs-main] h2 { font-size: 30px !important; }
+    [data-vp="mobile"] [data-vbs-tabs] { overflow-x: auto !important; flex-wrap: nowrap !important; }
+    [data-vp="mobile"] [data-vbs-tabs] button { font-size: 16px !important; padding: 9px 12px !important; white-space: nowrap !important; }
+    [data-vp="mobile"] [data-vbs-card] { padding: 22px !important; }
+    [data-vp="mobile"] [data-vbs-card] [data-vbs-name] { font-size: 26px !important; }
+    [data-vp="mobile"] [data-eng-row] { flex-wrap: wrap !important; row-gap: 12px !important; }
+    [data-vp="mobile"] [data-eng-row] [data-eng-id] { flex: 1 1 100% !important; }
+    [data-vp="mobile"] [data-vbs-badges] { display: none !important; }
+    [data-vp="mobile"] [data-vbs-modal] { padding: 24px 20px 28px !important; }
+    [data-vp="mobile"] [data-vbs-hours] { width: 100% !important; height: auto !important; }
+    /* Section headers stack on mobile so the copy gets the full card width. */
+    @media (max-width: 720px) { [data-sec-head] { flex-direction: column !important; gap: 12px !important; } }
+    [data-vp="mobile"] [data-sec-head] { flex-direction: column !important; gap: 12px !important; }
+    /* Profile identity block stacks on mobile so the chips start at the card padding. */
+    @media (max-width: 720px) { [data-prof-head] { flex-direction: column !important; gap: 14px !important; } }
+    [data-vp="mobile"] [data-prof-head] { flex-direction: column !important; gap: 14px !important; }
+    /* Engineer tabs stay on one line on small screens. */
+    @media (max-width: 720px) {
+      [data-eng-tabs] { flex-wrap: nowrap !important; overflow-x: auto !important; }
+      [data-eng-tabs] button { white-space: nowrap !important; font-size: 16px !important; padding: 9px 12px !important; }
+    }
+    [data-vp="mobile"] [data-eng-tabs] { flex-wrap: nowrap !important; overflow-x: auto !important; }
+    [data-vp="mobile"] [data-eng-tabs] button { white-space: nowrap !important; font-size: 16px !important; padding: 9px 12px !important; }
+    /* Once the header row wraps, the control is no longer right-aligned — the panel flips its
+       anchor so it can't run off the left edge. */
+    @media (max-width: 1024px) {
+      [data-type-panel] { left: 0 !important; right: auto !important; }
+    }
+    [data-vp="tablet"] [data-type-panel], [data-vp="mobile"] [data-type-panel] { left: 0 !important; right: auto !important; }
+    /* Nothing in the page may exceed the shell on small screens: fixed pixel widths from
+       fine-tuning are released and long words wrap. */
+    @media (max-width: 1024px) {
+      [data-vbs-main] h1, [data-vbs-main] h2, [data-vbs-main] p, [data-vbs-main] [data-vbs-hours] {
+        width: auto !important; max-width: 100% !important; height: auto !important; }
+      [data-app] { flex-wrap: wrap !important; row-gap: 12px !important; }
+      body { overflow-x: hidden !important; }
+    }
+    [data-vp="tablet"] [data-vbs-main] h1, [data-vp="tablet"] [data-vbs-main] h2, [data-vp="tablet"] [data-vbs-main] p, [data-vp="tablet"] [data-vbs-hours],
+    [data-vp="mobile"] [data-vbs-main] h1, [data-vp="mobile"] [data-vbs-main] h2, [data-vp="mobile"] [data-vbs-main] p, [data-vp="mobile"] [data-vbs-hours] {
+      width: auto !important; max-width: 100% !important; height: auto !important;
+    }
+    [data-vp="tablet"] [data-app], [data-vp="mobile"] [data-app] { flex-wrap: wrap !important; row-gap: 12px !important; }
+    [data-vp="mobile"] [data-app] { padding-left: 18px !important; padding-right: 18px !important; }
+    [data-vp="tablet"] [data-vbs-main] p, [data-vp="mobile"] [data-vbs-main] p { overflow-wrap: anywhere; }
+    [data-vp="mobile"] [data-vbs-main] p { font-size: 15px !important; }
+    [data-vlogo-tile]:not(:has(image-slot[data-filled])) { display: none !important; }
+    [data-tertiary-select] button {
+      height: 45px !important; min-height: 45px !important;
+      background: #F8F8F8 !important; border: 2px solid #E5E5E5 !important;
+      color: #4d4d4d !important; font-family: var(--font-display) !important;
+      font-size: 14px !important; font-weight: 500 !important;
+      transition: background-color 300ms cubic-bezier(0.35,0,0.25,1);
+    }
+    [data-tertiary-select] button:hover { background: #F2F2F2 !important; }
+    [data-tertiary-select] button > span {
+      font-family: var(--font-display) !important; font-size: 14px !important; font-weight: 500 !important;
+      color: #4d4d4d !important;
+    }
+    /* Capacity slider — borderless track with an ink thumb. Pseudo-elements can't be inline. */
+    [data-vbs-slider] { -webkit-appearance: none; appearance: none; background: transparent; border: none; outline: none; height: 28px; }
+    [data-vbs-slider]::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: #ECECEC; }
+    [data-vbs-slider]::-moz-range-track { height: 8px; border-radius: 4px; background: #ECECEC; }
+    [data-vbs-slider]::-webkit-slider-thumb {
+      -webkit-appearance: none; appearance: none; width: 26px; height: 26px; margin-top: -9px;
+      border-radius: 50%; background: #141313; border: 3px solid #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,.22); transition: transform 160ms cubic-bezier(0.35,0,0.25,1);
+    }
+    [data-vbs-slider]::-moz-range-thumb {
+      width: 26px; height: 26px; border-radius: 50%; background: #141313; border: 3px solid #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,.22);
+    }
+    [data-vbs-slider]:hover::-webkit-slider-thumb { transform: scale(1.08); }
+    /* Vendor logo: the illustrative face covers the slot's own empty state, and steps aside
+       as soon as a logo is dropped. Needs a state-dependent selector, so it can't be inline. */
+    [data-vlogo]:has(image-slot[data-filled]) [data-vlogo-face] { display: none; }
+    [data-control="select"] button > span { font-family: var(--font-body) !important; font-size: 15px !important; font-weight: 500 !important; }
+    [data-control="select"], [data-control="select"] > * { max-width: 100%; }
+    [data-control="select"] button { min-width: 0 !important; max-width: 100% !important; box-sizing: border-box !important; }
+    @media (max-width: 900px) {
+      [data-vbs-tabs] { overflow-x: auto !important; flex-wrap: nowrap !important; }
+      [data-vbs-tabs] button { white-space: nowrap !important; }
+    }
+
+    /* V3 design treatment (17 Dec 2026): 12px corners, 1px #E5E5E5 strokes, 40px fields / primary, 35px tertiary. */
+    [data-catroot] { --radius-md: 12px; --radius-lg: 12px; }
+    [data-catroot] [style*="border: 2px solid"] { border-width: 1px !important; }
+    [data-catroot] [style*="border-width: 2px"] { border-width: 1px !important; }
+    [data-catroot] [data-field] input, [data-catroot] [data-field] textarea { border-width: 1px !important; border-radius: 12px !important; }
+    html body [data-catroot] [data-field] input, html body [data-catroot] input[style*="height: 50px"] { height: 40px !important; }
+    [data-catroot] [data-sec-head] img { width: 40px !important; height: 40px !important; }
+    [data-catroot] [data-sec-head] [style*="font-size: 26px"] { font-size: 22px !important; }
+    [data-catroot] ::placeholder { color: #787878 !important; opacity: 1; }
+    [data-catroot] [data-efcard] [data-tip-body] { opacity: 0; visibility: hidden; transition: opacity 150ms ease; }
+    [data-catroot] [data-efcard] [data-tip]:hover > [data-tip-body], [data-catroot] [data-efcard] [data-tip]:focus-visible > [data-tip-body] { opacity: 1; visibility: visible; }
+    [data-cat-search] input::placeholder { color: #787878; }
+    @media (max-width: 1024px) { [data-catpad] { padding: 32px 24px 72px !important; } }
+    @media (max-width: 720px) { [data-catpad] { padding: 24px 16px 64px !important; } [data-cat-h1] { font-size: 32px !important; } [data-cat-bar] { flex-direction: column; align-items: stretch !important; } [data-cat-search] { flex: 1 1 auto !important; width: 100% !important; } [data-cat-seg] { overflow-x: auto; } }
+  </style>
+<template id="__bundler_thumbnail">
+  <svg viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+    <rect width="200" height="200" fill="#141313"></rect>
+    <rect x="60" y="74" width="80" height="14" rx="4" fill="#D01329"></rect>
+    <rect x="60" y="96" width="80" height="10" rx="3" fill="#4d4d4d"></rect>
+    <rect x="60" y="114" width="54" height="10" rx="3" fill="#4d4d4d"></rect>
+    <text x="100" y="152" text-anchor="middle" fill="#fff" font-family="Bricolage Grotesque, sans-serif" font-size="26" font-weight="700">VB</text>
+  </svg>
+</template>
+</helmet>
+
+
+<div data-catroot="" style="flex: 1; display: flex; flex-direction: column; min-width: 0; background: #F9F9FB">
+<main data-screen-label="Technology Capacity Catalogue" style="flex: 1; background: #F9F9FB">
+<div data-pad="" data-catpad="" style="width: 100%; max-width: 1184px; margin: 0 auto; padding: 40px 32px 80px; box-sizing: border-box">
+  <sc-if value="{{ showIntHead }}" hint-placeholder-val="{{ true }}">
+  <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 24px">
+    <div style="flex: 1 1 460px; min-width: 0">
+      <h1 data-cat-h1="" style="font-family: var(--font-display); font-size: 42px; font-weight: 700; line-height: normal; margin: 6px 0 8px; color: #141313">Technology Capacity Catalogue</h1>
+      <p style="font-size: 16px; color: var(--gray-700); margin: 0; line-height: 150%; max-width: 680px; text-wrap: pretty">{{ suiteIntro }}</p>
+    </div>
+    <button onClick="{{ onOpenCreate }}" style="box-sizing: border-box; flex: none; height: 40px; padding: 0 18px; border: none; border-radius: 12px; background: var(--cp-bg, #141313); font-family: var(--font-display); font-size: 15px; font-weight: 600; line-height: 1; color: #FFFFFF; cursor: pointer; white-space: nowrap; transition: background 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--cp-bg: #2C2926">Create a Virtual Bench</button>
+  </div>
+  </sc-if>
+
+
+  <!-- Manager dashboard (client with Technology Capacity Catalogue access, SD-3739): published benches only, read-only;
+       the capacity slider and the enquiry are the interactive parts. -->
+  <sc-if value="{{ showMgrHead }}" hint-placeholder-val="{{ false }}">
+  <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 24px">
+    <div style="flex: 1 1 460px; min-width: 0">
+      <h1 data-cat-h1="" style="font-family: var(--font-display); font-size: 42px; font-weight: 700; line-height: normal; margin: 6px 0 8px; color: #141313">Technology Capacity Catalogue</h1>
+      <p style="font-size: 16px; color: var(--gray-700); margin: 0; line-height: 150%; max-width: 680px; text-wrap: pretty">Ready-to-go Virtual Benches managed by Castillians: on-demand, continuous capability backed by verified engineering capacity on subscription, aligned with leading vendor ecosystems.</p>
+    </div>
+    <div data-type-menu="" style="position: relative; flex: 0 1 240px; min-width: 240px; max-width: 100%">
+          <button onClick="{{ onToggleTypeMenu }}" style="{{ typeTriggerStyle }}" style-hover="--btn-bg: #F2F2F2">
+            <span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ typeTriggerLabel }}</span>
+            <svg width="11" height="7" viewBox="0 0 11 7" fill="none" style="{{ typeChevronStyle }}"><path d="M1 1L5.5 5.5L10 1" stroke="#141313" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+          </button>
+          <sc-if value="{{ typeMenuOpen }}" hint-placeholder-val="{{ false }}">
+            <div data-type-panel="" style="position: absolute; top: calc(100% + 6px); right: 0; width: 300px; max-width: calc(100vw - 40px); z-index: 20; background: #fff; border: 2px solid var(--border); border-radius: 12px; box-shadow: 0 4px 41px rgba(0,0,0,.1); overflow: hidden">
+              <sc-for list="{{ typeMenuRows }}" as="r" hint-placeholder-count="3">
+                <button onClick="{{ r.onClick }}" style="{{ r.rowStyle }}" style-hover="--row-bg: #F8F8F8">
+                  <span style="{{ r.tileStyle }}"><span style="{{ r.iconStyle }}"></span></span>
+                  <span style="display: block; min-width: 0">
+                    <span style="display: block; font-family: var(--font-display); font-size: 15px; font-weight: 600; line-height: 1.2; color: var(--ink-900)">{{ r.title }}</span>
+                    <span style="display: block; font-family: var(--font-body); font-size: 12px; font-weight: 500; color: #787878; line-height: 145%; margin-top: 2px">{{ r.desc }}</span>
+                  </span>
+                </button>
+              </sc-for>
+            </div>
+          </sc-if>
+        </div>
+  </div>
+  </sc-if>
+
+  <sc-if value="{{ showIndex }}" hint-placeholder-val="{{ true }}">
+    <div style="display: flex; flex-direction: column; gap: 16px">
+      <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+      <div data-cat-bar="""" style="box-sizing: border-box; border-radius: 12px; background: #FFFFFF; box-shadow: inset 0 0 0 1px #E5E5E5; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+        <label data-cat-search="" style="box-sizing: border-box; flex: 0 1 360px; min-width: 0; height: 40px; padding: 0 15px; border-radius: 12px; background: #FFFFFF; box-shadow: inset 0 0 0 1px #E5E5E5; display: flex; align-items: center; gap: 10px; cursor: text">
+          <svg width="16" height="16" viewBox="0 0 16 16" style="flex: none" aria-hidden="true"><circle cx="7" cy="7" r="5.25" fill="none" stroke="#828282" stroke-width="1.8"></circle><path d="M11 11l3.2 3.2" stroke="#828282" stroke-width="1.8" stroke-linecap="round"></path></svg>
+          <input value="{{ benchQuery }}" onChange="{{ onBenchQuery }}" placeholder="Search benches, vendors or skills" aria-label="Search benches" style="flex: 1; min-width: 0; border: none; outline: none; background: none; padding: 0; font-family: var(--font-display); font-size: 15px; font-weight: 500; line-height: 1.3; color: #141313">
+        </label>
+        <div data-cat-seg="" role="tablist" aria-label="Status" style="display: flex; box-sizing: border-box; align-items: center; padding: 4px; border-radius: 10px; background: #F4F4F2; gap: 4px">
+          <sc-for list="{{ statusFilters }}" as="f" hint-placeholder-count="4">
+            <button role="tab" aria-selected="{{ f.sel }}" onClick="{{ f.onClick }}" style="{{ f.style }}">{{ f.label }}</button>
+          </sc-for>
+        </div>
+      </div>
+      </sc-if>
+      <div>
+        <div data-vbs-grid="" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+          <sc-for list="{{ benchCards }}" as="v" hint-placeholder-count="2">
+            <div data-vbs-card="" style="display: flex; flex-direction: column; gap: 18px; box-sizing: border-box; padding: 24px; background: #FFFFFF; border-radius: 12px; box-shadow: inset 0 0 0 1px #E5E5E5">
+              <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+                <div style="display: flex; align-items: center; gap: 12px; min-width: 0">
+                  <sc-if value="{{ v.hasLogo }}" hint-placeholder-val="{{ true }}">
+                    <span style="{{ v.logoStyle }}"></span>
+                  </sc-if>
+                  <sc-if value="{{ v.noLogo }}" hint-placeholder-val="{{ false }}">
+                    <div data-vlogo-tile="" style="width: 25px; height: 25px; flex: none; overflow: hidden; border-radius: 4px">
+                      <div style="width: 116px; height: 116px; transform: scale(0.2155); transform-origin: top left">
+                        <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="{{ v.vendorSlotId }}" shape="rounded" radius="10" fit="contain" placeholder="SVG logo" hint-size="116px,116px"></x-import>
+                      </div>
+                    </div>
+                  </sc-if>
+                  <span style="font-family: var(--font-body); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4D4D4D; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ v.vendor }}</span>
+                </div>
+                <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+                  <dc-import name="Dropdown" value="{{ v.status }}" options="{{ statusOptions }}" on-change="{{ v.onStatus }}" variant="chip" aria-label="Status" style="width: 132px; flex: none" hint-size="132px,32px"></dc-import>
+                </sc-if>
+                <sc-if value="{{ isManager }}" hint-placeholder-val="{{ false }}">
+                  <span style="{{ v.typeStyle }}"><span style="{{ v.typeIconStyle }}"></span><span style="{{ typeLabelStyle }}">{{ v.typeLabel }}</span></span>
+                </sc-if>
+              </div>
+              <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px">
+                <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+                  <span style="{{ v.typeStyle }}"><span style="{{ v.typeIconStyle }}"></span><span style="{{ typeLabelStyle }}">{{ v.typeLabel }}</span></span>
+                </sc-if><div style="font-family: var(--font-display); font-size: 28px; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; color: #141313">{{ v.name }}</div>
+                
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <sc-for list="{{ v.core }}" as="s" hint-placeholder-count="3">
+                  <span style="display: inline-flex; align-items: center; border: 1px solid var(--gray-150); border-radius: var(--radius-sm); padding: 10px; background: var(--gray-50); font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%">{{ s }}</span>
+                </sc-for>
+              </div><div style="display: flex; align-items: center; gap: 2px">
+                <div style="display: flex; padding-right: 8px">
+                  <sc-for list="{{ v.engAvatars }}" as="e" hint-placeholder-count="2">
+                    <span style="position: relative; display: inline-flex; flex: none"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Avatar" name="{{ e }}" size="{{ n28 }}" style="{{ avStackFlushStyle }}" hint-size="28px,28px"></x-import><span style="position: absolute; right: -2px; bottom: -2px; width: 12px; height: 12px; background-image: url(assets/icons/vetted.svg); background-size: contain; background-repeat: no-repeat; pointer-events: none"></span></span>
+                  </sc-for>
+                </div>
+                <span style="font-family: var(--font-body); font-size: 13px; font-weight: 500; line-height: 1.4; color: #787878">{{ v.engCountLabel }}</span>
+              </div><div style="height: 1px; background: #EDEDED"></div><div>
+                <div style="font-family: var(--font-body); font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #787878; margin-bottom: 10px">What it delivers</div>
+                <div style="display: flex; flex-direction: column; gap: 2px">
+                  <sc-for list="{{ v.delivers }}" as="d" hint-placeholder-count="4">
+                    <div style="display: flex; align-items: flex-start; gap: 8px; font-family: var(--font-body); font-size: 14px; line-height: 150%; font-weight: 500; color: #141313">
+                      <span style="flex: none; width: 4px; height: 4px; border-radius: 50%; background: var(--ink-900); margin-top: 9px"></span>{{ d }}
+                    </div>
+                  </sc-for>
+                </div>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 4px; box-sizing: border-box; padding: 12px 14px; background: #F6FFFA; border-radius: 12px; box-shadow: inset 0 0 0 1px #C6F2D6">
+                <sc-for list="{{ v.outcomes }}" as="o" hint-placeholder-count="2">
+                  <div style="display: flex; gap: 8px; font-family: var(--font-body); font-size: 14px; line-height: 150%; font-weight: 500; color: #141313; justify-content: flex-start">
+                    <img src="assets/icons/check-circle-green.svg" width="19" height="19" alt="" style="flex: none; display: block; margin-top: 2px">{{ o }}
+                  </div>
+                </sc-for>
+              </div>
+              
+              
+              
+              <div style="display: flex; align-items: center; gap: 10px; margin-top: auto">
+                <button onClick="{{ v.onOpen }}" style="box-sizing: border-box; height: 35px; padding: 0 14px; border: none; border-radius: 12px; background: var(--ct-bg, #FFFFFF); box-shadow: inset 0 0 0 1px #141313; font-family: var(--font-display); font-size: 15px; font-weight: 600; line-height: 1; color: #141313; cursor: pointer; white-space: nowrap; transition: background 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--ct-bg: #F2F2F2">View V Bench</button>
+                <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+                  <button onClick="{{ v.onEdit }}" style="box-sizing: border-box; height: 35px; padding: 0 14px; border: none; border-radius: 12px; background: var(--ct-bg, #FFFFFF); box-shadow: inset 0 0 0 1px #141313; font-family: var(--font-display); font-size: 15px; font-weight: 600; line-height: 1; color: #141313; cursor: pointer; white-space: nowrap; transition: background 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--ct-bg: #F2F2F2">Edit Details</button>
+                </sc-if>
+              </div>
+            </div>
+          </sc-for>
+        </div>
+        <sc-if value="{{ benchesEmpty }}" hint-placeholder-val="{{ false }}">
+          <div style="display: flex; flex-direction: column; align-items: flex-start; gap: 14px; padding: 40px 0 10px">
+            <div style="font-family: var(--font-display); font-size: 20px; font-weight: 700">{{ emptyTitle }}</div>
+            <div style="font-family: var(--font-body); font-size: 14px; color: var(--gray-700); line-height: 160%; max-width: 460px">{{ emptyBody }}</div>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ showDetail }}" hint-placeholder-val="{{ false }}">
+    <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" padding="{{ n0 }}" dc-props="{{ detailShellProps }}" hint-size="100%,600px">
+    <div style="{{ detailInnerStyle }}">
+      <div style="display: flex; flex-direction: column; gap: 14px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-bottom: 18px">
+          <button onClick="{{ onBack }}" style="background: none; border: none; cursor: pointer; padding: 0; display: flex; align-items: center; gap: 8px; font-family: var(--font-body); font-size: 13px; font-weight: 600; color: var(--gray-700)" style-hover="color: var(--ink-900)">
+            <span aria-hidden="true" style="display: block; flex: none; width: 14px; height: 14px; background-color: currentColor; -webkit-mask: url(assets/icons/arrow-left.svg) center / contain no-repeat; mask: url(assets/icons/arrow-left.svg) center / contain no-repeat"></span> {{ backLabel }}
+          </button>
+          <sc-if value="{{ isManager }}" hint-placeholder-val="{{ false }}">
+            <button onClick="{{ onNeedHelp }}" style="cursor: pointer; display: inline-flex; align-items: center; gap: 8px; height: 35px; padding: 0 14px; border-radius: var(--radius-md); background: var(--tertiary-bg, #FFFFFF); border: 1px solid #141313; font-family: var(--font-display); font-size: 15px; font-weight: 600; color: #141313; white-space: nowrap; transition: background-color 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--tertiary-bg: #F2F2F2">
+              <span style="display: inline-block; width: 16px; height: 16px; flex: none; background: #141313; -webkit-mask-image: url(assets/icons/mail.svg); mask-image: url(assets/icons/mail.svg); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center"></span>
+              Enquire about this V Bench
+            </button>
+          </sc-if>
+        </div>
+        <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" dc-props="{{ headCardProps }}" hint-size="100%,160px">
+        <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap">
+          <div style="min-width: 0">
+            <div style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-bottom: 14px">
+              <div style="display: flex; align-items: center; gap: 12px; min-width: 0">
+                <sc-if value="{{ vb.hasLogo }}" hint-placeholder-val="{{ true }}">
+                  <span style="{{ vb.logoStyle }}"></span>
+                </sc-if>
+                <sc-if value="{{ vb.noLogo }}" hint-placeholder-val="{{ false }}">
+                  <div data-vlogo-tile="" style="width: 25px; height: 25px; flex: none; overflow: hidden; border-radius: 4px">
+                    <div style="width: 116px; height: 116px; transform: scale(0.2155); transform-origin: top left">
+                      <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="{{ vb.vendorSlotId }}" shape="rounded" radius="10" fit="contain" placeholder="SVG logo" hint-size="116px,116px"></x-import>
+                    </div>
+                  </div>
+                </sc-if>
+                <span style="font-family: var(--font-body); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #4D4D4D">{{ vb.vendor }}</span>
+              </div>
+              <span style="{{ vb.typeStyle }}"><span style="{{ vb.typeIconStyle }}"></span><span style="{{ typeLabelStyle }}">{{ vb.typeLabel }}</span></span>
+            </div><h1 data-cat-h1="" style="font-family: var(--font-display); font-size: 42px; font-weight: 700; line-height: normal; margin: 0; color: #141313">{{ vb.name }}</h1>
+            
+            
+          </div>
+          <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+          <div style="display: flex; align-items: center; gap: 12px; flex: none; flex-wrap: wrap">
+            <span style="display: block; width: 150px"><dc-import name="Dropdown" value="{{ vb.status }}" options="{{ statusOptions }}" on-change="{{ onStatusChangeNative }}" variant="field" aria-label="Status" style="width: 150px" hint-size="150px,40px"></dc-import></span>
+            <button onClick="{{ onDeleteBench }}" title="Delete this bench" style="cursor: pointer; display: inline-flex; align-items: center; gap: 8px; height: 40px; box-sizing: border-box; padding: 0 16px; border-radius: 12px; background: var(--btn-bg, #FFFFFF); border: 1px solid #141313; font-family: var(--font-display); font-size: 15px; font-weight: 600; color: #141313; white-space: nowrap; transition: background-color 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--btn-bg: #F2F2F2">
+              <span style="display: inline-block; width: 15px; height: 15px; flex: none; background: #141313; -webkit-mask-image: url(assets/icons/delete.svg); mask-image: url(assets/icons/delete.svg); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center"></span>
+              Delete
+            </button>
+          </div>
+          </sc-if>
+        </div>
+        </x-import>
+      </div>
+
+      <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+      <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" hint-size="100%,160px">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; align-items: end; width: 100%">
+          <span data-field="" data-font="" style="display: block; min-width: 0; font-family: var(--font-body)"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Input" label="Vendor" value="{{ vb.vendor }}" onChange="{{ onVbVendor }}" hint-size="100%,76px"></x-import></span>
+          <span data-field="" data-font="" style="display: block; min-width: 0; font-family: var(--font-body)"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Input" label="Bench Name" value="{{ vb.name }}" onChange="{{ onVbName }}" hint-size="100%,76px"></x-import></span>
+          <span data-control="select" style="display: block; min-width: 0"><span style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; line-height: 1; color: #141313; margin-bottom: 8px">Bench Type</span><dc-import name="Dropdown" value="{{ vb.type }}" options="{{ typeOptions }}" on-change="{{ onVbTypeNative }}" variant="field" aria-label="Bench Type" style="width: 100%" hint-size="100%,40px"></dc-import></span>
+        </div>
+      </x-import>
+      </sc-if>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; align-items: stretch">
+        <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" hint-size="100%,240px" style="min-width: 0; box-sizing: border-box">
+          <div style="display: flex; flex-direction: column; gap: 22px; height: 100%; box-sizing: border-box">
+            <div data-sec-head="" style="display: flex; align-items: flex-start; gap: 16px">
+              <img src="assets/icons/sec-skills-mix.svg" width="52" height="52" alt="" style="flex: none">
+              <div style="min-width: 0">
+                <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700">Skills Mix</div>
+                <div style="font-size: 14px; color: var(--gray-700); margin-top: 2px; line-height: 150%">The skill requirements this bench is built around.</div>
+              </div>
+            </div>
+            <div>
+              <div style="font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 10px">Core skills</div>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <sc-for list="{{ vb.core }}" as="s" hint-placeholder-count="3">
+                  <span style="display: inline-flex; align-items: center; border: 1px solid var(--gray-150); border-radius: var(--radius-sm); padding: 10px; background: var(--gray-50); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 100%">{{ s }}</span>
+                </sc-for>
+              </div>
+            </div>
+            <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+            <span data-font="" style="display: inline-flex; align-self: flex-start; margin-top: auto; font-family: var(--font-display)" style-hover="--btn-bg: #F2F2F2"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnTertiarySmHug }}" variant="outline" color="secondary" onClick="{{ onEditBench }}" hint-size="auto,35px">Edit content</x-import></span>
+            </sc-if>
+          </div>
+        </x-import>
+
+        <sc-if value="{{ showMatrix }}" hint-placeholder-val="{{ true }}">
+        <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" hint-size="100%,240px" style="min-width: 0; box-sizing: border-box">
+          <div style="display: flex; flex-direction: column; gap: 22px; height: 100%; box-sizing: border-box">
+            <div data-sec-head="" style="display: flex; align-items: flex-start; gap: 16px">
+              <img src="assets/icons/sec-skills-matrix.svg" width="52" height="52" alt="" style="flex: none">
+              <div style="min-width: 0">
+                <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700">Skills Matrix</div>
+                <div style="font-size: 14px; color: var(--gray-700); margin-top: 2px; line-height: 150%">Aggregated skills across the engineers on this bench.</div>
+              </div>
+            </div>
+            <div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; align-items: flex-start">
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <sc-for list="{{ vb.matrix }}" as="a" hint-placeholder-count="6">
+                  <span style="{{ a.chipStyle }}"><span style="font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900)">{{ a.name }}</span><span style="font-family: var(--font-display); font-size: 11px; font-weight: 700; line-height: 100%; margin-left: 6px; color: var(--freq-fg)">{{ a.freq }}</span></span>
+                </sc-for>
+              </div>
+              <sc-if value="{{ matrixOverflow }}" hint-placeholder-val="{{ false }}">
+                <span data-font="" style="display: inline-flex; align-self: flex-start; font-family: var(--font-display)" style-hover="--btn-bg: #F2F2F2"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnTertiarySmHug }}" variant="outline" color="secondary" onClick="{{ onToggleMatrix }}" hint-size="auto,35px">{{ matrixToggleLabel }}</x-import></span>
+              </sc-if>
+            </div>
+            <sc-if value="{{ vb.matrixEmpty }}" hint-placeholder-val="{{ false }}">
+              <div style="font-family: var(--font-body); font-size: 14px; color: var(--gray-700)">Add engineers below and their skills aggregate here.</div>
+            </sc-if>
+          </div>
+        </x-import>
+        </sc-if>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 24px; align-items: stretch">
+        <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" hint-size="100%,280px" style="min-width: 0; box-sizing: border-box">
+          <div style="display: flex; flex-direction: column; gap: 22px; height: 100%; box-sizing: border-box">
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+              <div data-sec-head="" style="display: flex; align-items: flex-start; gap: 16px; min-width: 0">
+                <img src="assets/icons/sec-delivers.svg" width="52" height="52" alt="" style="flex: none">
+                <div style="min-width: 0">
+                  <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700">What It Delivers</div>
+                  <div style="font-size: 14px; color: var(--gray-700); margin-top: 2px; line-height: 150%">The work deliverables this bench is built for.<br></div>
+                </div>
+              </div>
+              
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 2px">
+              <sc-for list="{{ vb.delivers }}" as="d" hint-placeholder-count="4">
+                <div style="display: flex; align-items: flex-start; gap: 8px; font-family: var(--font-body); font-size: 15px; line-height: 150%; color: var(--ink-900); font-weight: 500">
+                  <span style="flex: none; width: 4px; height: 4px; border-radius: 50%; background: var(--ink-900); margin-top: 9px"></span>{{ d }}
+                </div>
+              </sc-for>
+            </div>
+            <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+            <span data-font="" style="display: inline-flex; align-self: flex-start; margin-top: auto; font-family: var(--font-display)" style-hover="--btn-bg: #F2F2F2"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnTertiarySmHug }}" variant="outline" color="secondary" onClick="{{ onEditBench }}" hint-size="auto,35px">Edit content</x-import></span>
+            </sc-if>
+          </div>
+        </x-import>
+
+        <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" hint-size="100%,280px" style="min-width: 0; box-sizing: border-box">
+          <div style="display: flex; flex-direction: column; gap: 22px; height: 100%; box-sizing: border-box">
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+              <div data-sec-head="" style="display: flex; align-items: flex-start; gap: 16px; min-width: 0">
+                <img src="assets/icons/sec-outcome.svg" width="52" height="52" alt="" style="flex: none">
+                <div style="min-width: 0">
+                  <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700">Outcome</div>
+                  <div style="font-size: 14px; color: var(--gray-700); margin-top: 2px; line-height: 150%">The results that can be expected from this bench.</div>
+                </div>
+              </div>
+              
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 2px; box-sizing: border-box; background: #FCFFFD; border: 2px solid #B9FFD1; border-radius: 8px; padding: 10px">
+              <sc-for list="{{ vb.outcomes }}" as="o" hint-placeholder-count="2">
+                <div style="display: flex; gap: 8px; font-family: var(--font-body); font-size: 14px; line-height: 150%; font-weight: 500; color: #141313; justify-content: flex-start">
+                  <img src="assets/icons/check-circle-green.svg" width="19" height="19" alt="" style="flex: none; display: block; margin-top: 2px">{{ o }}
+                </div>
+              </sc-for>
+            </div>
+            <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+            <span data-font="" style="display: inline-flex; align-self: flex-start; margin-top: auto; font-family: var(--font-display)" style-hover="--btn-bg: #F2F2F2"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnTertiarySmHug }}" variant="outline" color="secondary" onClick="{{ onEditBench }}" hint-size="auto,35px">Edit content</x-import></span>
+            </sc-if>
+          </div>
+        </x-import>
+      </div>
+
+      <!-- BE/FE: Monthly Engineering Hours is an INTERACTIVE EXPLORER on this internal page, not a
+           setting the internal team fixes for clients. The capacity slider is local to whoever is
+           viewing: when a manager user gets the client replica of this page they slide it themselves
+           and the Subscription Rate recalculates on their side. The only value that travels with the
+           master bench is the Configured Rate override below. -->
+      <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" hint-size="100%,220px">
+        <div style="display: flex; flex-direction: column; gap: 26px">
+          <div data-sec-head="" style="display: flex; align-items: flex-start; gap: 16px">
+            <img src="assets/icons/sec-hours.svg" width="52" height="52" alt="" style="flex: none">
+            <div style="min-width: 0">
+              <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700">Monthly Engineering Hours</div>
+              <div style="font-size: 14px; color: var(--gray-700); margin-top: 2px; line-height: 150%">Slide the capacity to explore what this bench costs.</div>
+            </div>
+          </div>
+          <div data-vbs-hours="" style="width: 595px; max-width: 720px; height: 128px">
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 48px; flex-wrap: wrap">
+              <div>
+                <div style="font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap">Capacity Plan</div>
+                <div style="font-family: var(--font-display); font-size: 34px; font-weight: 700; margin-top: 4px">{{ vb.capacityLabel }}</div>
+              </div>
+              <div style="text-align: right">
+                <!-- BE/FE: the currency shown here is NOT fixed. On the internal dashboard the master
+                     bench is priced in EUR; on a manager's dashboard the same figure renders in the
+                     currency held on that manager's CLIENT ACCOUNT, so the label and the formatting
+                     both come from the viewing account's currency, never a hard-coded EUR. -->
+                <div style="display: flex; align-items: center; justify-content: flex-end; gap: 6px">
+                  <span style="font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; white-space: nowrap">{{ subRateHeading }}</span>
+                  <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+                    <span data-tip="" tabindex="0" style="position: relative; display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; flex: none; border-radius: 50%; background: var(--tip-dot, #C9C9C9); transition: background 300ms cubic-bezier(0.35,0,0.25,1); font-family: var(--font-body); font-size: 11px; font-weight: 700; color: #fff; cursor: default; outline: none" style-hover="--tip-dot: #9C9C9C">i<span data-tip-body="" style="{{ currencyTipStyle }}">Shown in EUR on the internal dashboard. On a manager's dashboard the same rate is shown in that client's own currency.</span></span>
+                  </sc-if>
+                </div>
+                <div style="font-family: var(--font-display); font-size: 34px; font-weight: 700; margin-top: 4px">{{ vb.subRateLabel }}</div>
+              </div>
+            </div>
+            <input data-vbs-slider="" type="range" min="40" max="1000" step="10" value="{{ vb.capacity }}" onChange="{{ onVbCapacity }}" style="width: 100%; margin-top: 18px; cursor: pointer">
+            <div style="display: flex; justify-content: space-between; font-family: var(--font-body); color: var(--gray-700); margin-top: 4px">
+              <span style="font-weight: 600; font-size: 12px">40 hrs</span><span style="font-weight: 600; font-size: 12px">1000 hrs</span>
+            </div>
+          </div>
+        </div>
+      </x-import>
+
+      <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Card" padding="{{ n0 }}" hint-size="100%,420px">
+        <div style="padding: 30px 30px 0">
+          <div data-sec-head="" style="display: flex; align-items: flex-start; gap: 16px; padding-bottom: 22px">
+            <img src="assets/icons/sec-engineers.svg" width="52" height="52" alt="" style="flex: none">
+            <div style="min-width: 0">
+              <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700">Engineers</div>
+              <div style="font-size: 14px; color: var(--gray-700); margin-top: 2px; line-height: 150%">Who is available to engage on this bench, and alternatives we recommended.</div>
+            </div>
+          </div>
+          <div style="padding-bottom: 22px"><div data-eng-tabs="" style="display: inline-flex; box-sizing: border-box; align-items: center; padding: 4px; border-radius: 10px; background: #F4F4F2; gap: 4px; max-width: 100%; overflow-x: auto">
+            <sc-for list="{{ engTabs }}" as="t" hint-placeholder-count="2">
+              <button onClick="{{ t.onClick }}" onDragOver="{{ t.onDragOver }}" onDragLeave="{{ t.onDragLeave }}" onDrop="{{ t.onDrop }}" style="{{ t.style }}">{{ t.label }}</button>
+            </sc-for>
+          </div></div>
+        </div>
+
+        <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+        <div style="padding: 22px 30px 0; position: relative">
+          <div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap">
+          <div style="flex: 1 1 320px; min-width: 0; display: flex; align-items: center; gap: 10px; height: 40px; box-sizing: border-box; padding: 0 16px; background: #fff; border: 2px solid var(--border); border-radius: var(--radius-md)">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" style="flex: none"><circle cx="6.8" cy="6.8" r="5" stroke="#787878" stroke-width="2"></circle><path d="M10.6 10.6L14.5 14.5" stroke="#787878" stroke-width="2" stroke-linecap="round"></path></svg>
+            <input value="{{ engQuery }}" onChange="{{ onEngQuery }}" placeholder="{{ engSearchPlaceholder }}" style="flex: 1; min-width: 0; border: none; outline: none; font-family: var(--font-body); font-size: 14px; color: var(--ink-900)">
+            <sc-if value="{{ engQueryActive }}" hint-placeholder-val="{{ false }}">
+              <button onClick="{{ onClearEngQuery }}" style="background: none; border: none; padding: 4px; cursor: pointer; display: inline-flex; flex: none"><svg width="10" height="10" viewBox="0 0 14 14" fill="none"><path d="M1 1L13 13M13 1L1 13" stroke="#787878" stroke-width="2.4" stroke-linecap="round"></path></svg></button>
+            </sc-if>
+          </div>
+          <div style="flex: none; display: flex; align-items: center; gap: 10px; height: 40px; box-sizing: border-box; padding: 0 16px; background: #fff; border: 2px solid var(--border); border-radius: var(--radius-md)">
+            <span style="font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gray-700); white-space: nowrap">Configured Rate</span>
+            <input value="{{ vb.configuredRate }}" onChange="{{ onConfiguredRate }}" placeholder="{{ vb.topRatePlain }}" style="width: 72px; border: none; outline: none; font-family: var(--font-body); font-size: 15px; font-weight: 500; color: var(--ink-900)">
+            <sc-if value="{{ vb.hasConfiguredRate }}" hint-placeholder-val="{{ false }}">
+              <button onClick="{{ onClearConfiguredRate }}" title="Use the highest engineer rate" style="background: none; border: none; padding: 4px; cursor: pointer; display: inline-flex; flex: none"><svg width="10" height="10" viewBox="0 0 14 14" fill="none"><path d="M1 1L13 13M13 1L1 13" stroke="#787878" stroke-width="2.4" stroke-linecap="round"></path></svg></button>
+            </sc-if>
+          </div>
+          </div>
+          <sc-if value="{{ engQueryActive }}" hint-placeholder-val="{{ false }}">
+            <div style="margin-top: 12px; border: 2px solid var(--border); border-radius: 8px; background: #fff; overflow: hidden">
+              <sc-for list="{{ engResults }}" as="r" hint-placeholder-count="3">
+                <div style="display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-bottom: 1px solid var(--gray-75)">
+                  <x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Avatar" name="{{ r.name }}" size="{{ n36 }}" hint-size="36px,36px"></x-import>
+                  <div style="flex: 1; min-width: 0">
+                    <div style="font-family: var(--font-display); font-size: 15px; font-weight: 600; line-height: 120%">{{ r.name }}</div>
+                    <div style="font-family: var(--font-body); font-size: 12px; color: var(--gray-700); line-height: 140%">{{ r.email }}</div>
+                  </div>
+                  <div style="flex: none; text-align: right">
+                    <div style="font-family: var(--font-display); font-size: 15px; font-weight: 700">{{ r.rateLabel }}</div>
+                    <div style="font-family: var(--font-body); font-size: 11px; color: var(--gray-700)">{{ r.scoreLabel }}</div>
+                  </div>
+                  <sc-if value="{{ r.canAdd }}" hint-placeholder-val="{{ true }}">
+                    <span data-font="" style="display: inline-flex; flex: none; font-family: var(--font-display)" style-hover="--btn-bg: #F2F2F2"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnTertiarySmHug }}" variant="outline" color="secondary" onClick="{{ r.onAdd }}" hint-size="auto,35px">{{ r.addLabel }}</x-import></span>
+                  </sc-if>
+                  <sc-if value="{{ r.onBench }}" hint-placeholder-val="{{ false }}">
+                    <span style="flex: none; font-family: var(--font-body); font-size: 12px; font-weight: 500; color: var(--gray-700); white-space: nowrap">{{ r.onBenchLabel }}</span>
+                  </sc-if>
+                </div>
+              </sc-for>
+              <sc-if value="{{ engResultsEmpty }}" hint-placeholder-val="{{ false }}">
+                <div style="padding: 16px 18px; font-family: var(--font-body); font-size: 14px; color: var(--gray-700)">No engineer matches that name or email.</div>
+              </sc-if>
+            </div>
+          </sc-if>
+        </div>
+        </sc-if>
+
+        <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+        <div style="padding: 22px 30px 30px; display: flex; flex-direction: column; gap: 12px">
+          <sc-for list="{{ engRows }}" as="e" hint-placeholder-count="2">
+            <div data-eng-row="" draggable="{{ e.canDrag }}" onDragStart="{{ e.onDragStart }}" onDragOver="{{ e.onDragOver }}" onDrop="{{ e.onDrop }}" onDragEnd="{{ e.onDragEnd }}" style="{{ e.rowStyle }}">
+              <sc-if value="{{ e.showOrder }}" hint-placeholder-val="{{ false }}">
+                <div title="Drag to reorder" style="display: flex; align-items: center; gap: 10px; flex: none; cursor: grab">
+                  <span style="display: inline-flex; flex-direction: column; gap: 3px">
+                    <span style="display: flex; gap: 3px"><span style="{{ e.dotStyle }}"></span><span style="{{ e.dotStyle }}"></span></span>
+                    <span style="display: flex; gap: 3px"><span style="{{ e.dotStyle }}"></span><span style="{{ e.dotStyle }}"></span></span>
+                    <span style="display: flex; gap: 3px"><span style="{{ e.dotStyle }}"></span><span style="{{ e.dotStyle }}"></span></span>
+                  </span>
+                  <span style="font-family: var(--font-display); font-size: 13px; font-weight: 700; color: var(--gray-700); min-width: 12px">{{ e.rank }}</span>
+                </div>
+              </sc-if>
+              <span style="position: relative; display: inline-flex; flex: none"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Avatar" name="{{ e.name }}" size="{{ n44 }}" hint-size="44px,44px"></x-import><span style="position: absolute; right: -2px; bottom: -2px; width: 15px; height: 15px; background-image: url(assets/icons/vetted.svg); background-size: contain; background-repeat: no-repeat; pointer-events: none"></span></span>
+              <div data-eng-id="" style="flex: 1 1 140px; min-width: 0">
+                <div style="font-family: var(--font-display); font-size: 17px; font-weight: 600; line-height: 120%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ e.name }}</div>
+                <div style="font-family: var(--font-body); font-size: 12px; color: var(--gray-700); line-height: 150%; margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap">{{ e.email }}</div>
+              </div>
+              <div style="flex: none; width: 140px; display: flex; align-items: center; justify-content: flex-start; gap: 10px">
+                <span style="display: inline-flex; gap: 3px; align-items: center">
+                  <sc-for list="{{ e.bars }}" as="b" hint-placeholder-count="5"><span style="{{ b.style }}"></span></sc-for>
+                </span>
+                <span style="font-family: var(--font-display); font-size: 16px; font-weight: 700">{{ e.score }}</span>
+              </div>
+              <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+                <div style="flex: none; width: 100px; text-align: right">
+                  <div style="font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--gray-700)">Rate</div>
+                  <div style="font-family: var(--font-display); font-size: 18px; font-weight: 700; margin-top: 2px">{{ e.rateLabel }}</div>
+                </div>
+              </sc-if>
+              <div style="flex: none; width: 88px; display: flex; justify-content: flex-end">
+                <sc-if value="{{ e.isTopRate }}" hint-placeholder-val="{{ false }}">
+                  <span style="flex: none; display: inline-flex; align-items: center; border: 1px solid #9BE3C2; border-radius: var(--radius-md); padding: 7px 10px; background: #F3FCF7; font-family: var(--font-body); font-size: 10px; font-weight: 600; letter-spacing: 0.4px; text-transform: uppercase; line-height: 100%; color: #0A7D56; white-space: nowrap">Sets rate</span>
+                </sc-if>
+              </div>
+              <sc-if value="{{ canManage }}" hint-placeholder-val="{{ true }}">
+                <button onClick="{{ e.onRemove }}" title="Remove from bench" style="cursor: pointer; flex: none; display: inline-flex; align-items: center; justify-content: center; width: 35px; height: 35px; border-radius: var(--radius-md); background: var(--btn-bg, #FFFFFF); border: 1px solid #141313; transition: background-color 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--btn-bg: #F2F2F2">
+                  <svg width="12" height="12" viewBox="0 0 14 14" fill="none"><path d="M1 1L13 13M13 1L1 13" stroke="#141313" stroke-width="2" stroke-linecap="round"></path></svg>
+                </button>
+              </sc-if>
+            </div>
+          </sc-for>
+          <sc-if value="{{ engRowsEmpty }}" hint-placeholder-val="{{ false }}">
+            <div style="font-family: var(--font-body); font-size: 14px; color: var(--gray-700); line-height: 160%">{{ engEmptyLabel }}</div>
+          </sc-if>
+        </div>
+        </sc-if>
+
+        <sc-if value="{{ isManager }}" hint-placeholder-val="{{ false }}">
+        <sc-for list="{{ engProfiles }}" as="p" hint-placeholder-count="2">
+          <div style="padding: 0 30px 16px">
+                <!-- Latest engineer card (same as Engineer Finder): trust rating, chips, top technical skills. -->
+                <div data-efcard="" style="position: relative; container-type: inline-size; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 28px 24px">
+                  
+                  <div style="display: flex; align-items: flex-start; gap: 16px; flex-wrap: wrap">
+                    <span style="position: relative; display: block; width: 56px; height: 56px; flex: none"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Avatar" name="{{ p.name }}" size="{{ n56 }}" hint-size="56px,56px"></x-import><span style="position: absolute; right: -2px; bottom: -2px; width: 18px; height: 18px; background-image: url(assets/icons/vetted.svg); background-size: contain; background-repeat: no-repeat; pointer-events: none"></span></span>
+                    <div data-efcol="" style="flex: 1; min-width: 0">
+                      <div data-efname="" style="display: flex; align-items: center; gap: 9px; flex-wrap: wrap; padding-right: 0">
+                        <span style="font-family: var(--font-display); font-size: 26px; font-weight: 700; line-height: 100%; color: #141313; white-space: nowrap">{{ p.name }}</span>
+                        <span data-tip="" tabindex="0" style="position: relative; display: inline-flex; align-items: center; gap: 6px; flex: none; cursor: default; outline: none"><svg width="20" height="20" viewBox="0 0 24 24" style="flex: none; display: block"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#F5B301"></path></svg><span style="font-family: var(--font-display); font-size: 20px; font-weight: 700; line-height: 100%; color: #141313">{{ p.score }}</span><span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">Trust Rating: the engineer's overall rating across performance reviews for all Virtual Benches they've serviced, and their qualifying references.</span></span>
+                      </div>
+                      <div data-efchips="" style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 12px">
+                        <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: 6px; background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><span style="width: 9px; height: 9px; border-radius: 50%; background: #10b77f; flex: none"></span>{{ p.availability }}</span>
+                        <span data-tip="" data-castchip="" tabindex="0" aria-label="Castillian: This engineer is not only vetted on their skills and experiences, but has passed all KYC checks and preliminary interviews, and is ready-to-engage." style="position: relative; cursor: default; outline: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid #F1DFA8; border-radius: 6px; background: #FCF5E2; padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><svg width="9" height="14" viewBox="13 18 16 24.5" aria-hidden="true" style="flex: none; display: block"><path d="M13.0955 19.1033C13.0955 18.494 13.6011 18 14.2247 18H27.7754C28.399 18 28.9046 18.494 28.9046 19.1033V24.6199C28.9046 25.0653 28.6305 25.4671 28.2097 25.6384L22.5452 27.9444L24.073 30.969L27.5479 31.4624C28.937 31.6596 29.4921 33.3277 28.4866 34.2854L25.9722 36.6801L26.5658 40.0616C26.8031 41.4138 25.3505 42.4443 24.1081 41.8063L21 40.2097L17.8919 41.8063C16.6495 42.4444 15.1969 41.4138 15.4343 40.0616L16.0279 36.6801L13.5134 34.2853C12.5079 33.3276 13.0631 31.6596 14.4521 31.4624L17.9271 30.969L19.4549 27.9444L13.7904 25.6384C13.3696 25.4671 13.0955 25.0653 13.0955 24.6199V19.1033Z" fill="#E0A40F"></path></svg>Castillian<span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">This engineer is not only vetted on their skills and experiences, but has passed all KYC checks and preliminary interviews, and is ready-to-engage.</span></span>
+                        <span data-tip="" tabindex="0" style="position: relative; cursor: default; outline: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: 6px; background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><svg width="12" height="11" viewBox="0 0 12 11" style="flex: none; display: block"><sc-for list="{{ p.senBars }}" as="b" hint-placeholder-count="3"><rect x="{{ b.x }}" y="{{ b.y }}" width="3" height="{{ b.h }}" rx="0.8" fill="{{ b.fill }}"></rect></sc-for></svg>{{ p.seniority }}<span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">{{ p.senTip }}</span></span>
+                        <sc-if value="{{ p.isAiReady }}" hint-placeholder-val="{{ true }}"><span data-tip="" tabindex="0" style="position: relative; cursor: default; outline: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: 6px; background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#141313" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; display: block"><path d="M10 3c.6 4.2 2.8 6.4 7 7-4.2.6-6.4 2.8-7 7-.6-4.2-2.8-6.4-7-7 4.2-.6 6.4-2.8 7-7z"></path><path d="M19 15v6"></path><path d="M16 18h6"></path></svg>AI Ready<span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">This engineer has been rated on their AI skills and is ready for AI-related projects.</span></span></sc-if>
+                        <span style="display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: 6px; background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><span style="{{ p.flagStyle }}"></span><span>{{ p.country }} · <strong style="font-weight: 600">{{ p.tzCode }}</strong></span></span>
+                        <sc-if value="{{ p.isWfa }}" hint-placeholder-val="{{ true }}"><span data-tip="" tabindex="0" style="position: relative; cursor: default; outline: none; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--gray-150); border-radius: 6px; background: var(--gray-50); padding: 7px 10px; font-family: var(--font-body); font-size: 11px; font-weight: 500; line-height: 100%; color: var(--ink-900); white-space: nowrap"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#141313" stroke-width="2.2" stroke-linecap="round" style="flex: none; display: block"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2c2.6 2.8 4 6.2 4 10s-1.4 7.2-4 10c-2.6-2.8-4-6.2-4-10s1.4-7.2 4-10z"></path></svg>Working from Anywhere<span data-tip-body="" style="position: absolute; z-index: 60; top: calc(100% + 8px); left: 0; width: max-content; max-width: 280px; box-sizing: border-box; background: #FFFFFF; border: 1px solid var(--gray-150); border-radius: 12px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.10); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 1.5; color: #141313; white-space: normal; text-align: left">This engineer has made themselves available to work on projects across time zones.</span></span></sc-if>
+                      </div>
+                    </div>
+                  </div>
+                  <div style="margin-top: 22px; margin-bottom: 22px">
+                    <div>
+                      <div style="font-family: var(--font-display); font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; font-weight: 700; margin-bottom: 10px; color: #141313">Top technical skills</div>
+                      <div data-efskills="" style="display: flex; align-items: center; gap: 10px 16px; flex-wrap: wrap">
+                        <sc-for list="{{ p.techStars }}" as="t" hint-placeholder-count="6"><div><span style="display: inline-flex; align-items: center; font-family: var(--font-body); font-size: 12px; font-weight: 500; white-space: nowrap; color: #141313">{{ t.label }}<span style="display: inline-flex; align-items: center; gap: 3px; margin-left: 4px"><svg width="12" height="12" viewBox="0 0 24 24" style="flex: none; display: block"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" fill="#F5B301"></path></svg><span style="font-family: var(--font-display); font-size: 12px; font-weight: 700; line-height: 1; color: #141313">{{ t.val }}</span></span></span></div></sc-for>
+                        <span style="font-family: var(--font-display); font-size: 12px; font-weight: 700; color: var(--ink-900)">{{ p.techMore }}</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div data-efacts="" style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap">
+                    <a href="{{ p.profileHref }}" target="_blank" rel="noopener" style="box-sizing: border-box; display: inline-flex; align-items: center; height: 40px; padding: 0 18px; border-radius: 12px; background: var(--ev-bg, #141313); font-family: var(--font-display); font-size: 15px; font-weight: 600; color: #FFFFFF; text-decoration: none; transition: background 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--ev-bg: #2C2926">View Profile</a>
+                  </div>
+                </div>
+          </div>
+              </sc-for>
+        <sc-if value="{{ engRowsEmpty }}" hint-placeholder-val="{{ false }}">
+          <div style="padding: 0 30px 26px; font-family: var(--font-body); font-size: 14px; color: var(--gray-700)">No engineers in this list yet.</div>
+        </sc-if>
+        <div style="height: 14px"></div>
+        </sc-if>
+      </x-import>
+    </div>
+    </x-import>
+  </sc-if>
+</div>
+</main>
+
+<sc-if value="{{ helpOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position: fixed; inset: 0; z-index: 70; background: rgba(20,19,19,0.55); display: flex; align-items: flex-start; justify-content: center; padding: 48px 24px; overflow-y: auto">
+    <div data-vbs-modal="" style="width: 100%; max-width: 620px; box-sizing: border-box; background: #fff; border-radius: 12px; padding: 34px 36px 36px">
+      <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin-bottom: 10px">
+        <div style="font-family: var(--font-display); font-size: 30px; font-weight: 700; line-height: 122%">Enquire about this V Bench</div>
+        <button onClick="{{ onCloseHelp }}" style="background: none; border: none; cursor: pointer; padding: 4px; display: flex; flex: none">
+          <span style="display: inline-block; width: 16px; height: 16px; background: #141313; -webkit-mask-image: url(assets/icons/close.svg); mask-image: url(assets/icons/close.svg); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat"></span>
+        </button>
+      </div>
+      <sc-if value="{{ enquirySent }}" hint-placeholder-val="{{ false }}">
+        <div style="font-family: var(--font-body); font-size: 14px; color: var(--gray-700); line-height: 165%">Thanks — your enquiry about <strong style="color: var(--ink-900); font-weight: 700">{{ vb.name }}</strong> is with our Human Capital team. We have emailed you a copy for your records, and nothing is committed or charged at this stage.</div>
+        <div style="display: flex; align-items: center; gap: 12px; margin-top: 26px">
+          <span data-font="" style="display: inline-flex; font-family: var(--font-display)" style-hover="--btn-bg: #020202"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnPrimaryMd }}" variant="solid" color="secondary" onClick="{{ onCloseHelp }}" hint-size="120px,40px">Done</x-import></span>
+        </div>
+      </sc-if>
+      <sc-if value="{{ enquiryForm }}" hint-placeholder-val="{{ true }}">
+      <div style="font-family: var(--font-body); font-size: 14px; color: var(--gray-700); line-height: 165%">Tell us the capacity you have in mind and when you would want to start. Nothing is committed — our team comes back with a plan, a rate and the engineers being put forward.</div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; align-items: end; margin-top: 26px">
+        <div style="min-width: 0">
+          <label style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900); margin-bottom: 8px">Capacity (hours per month)</label>
+          <dc-import name="Dropdown" value="{{ enqHours }}" options="{{ enqHourOptions }}" placeholder="Select capacity" on-change="{{ onEnqHours }}" variant="field" aria-label="Monthly capacity" style="width: 100%" hint-size="100%,40px"></dc-import>
+        </div>
+        <div style="min-width: 0">
+          <label style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900); margin-bottom: 8px">Preferred start</label>
+          <dc-import name="DatePicker" value="{{ enqStart }}" on-change="{{ onEnqStart }}" aria-label="Preferred start" style="width: 100%" hint-size="100%,40px"></dc-import>
+        </div>
+      </div>
+      <div style="margin-top: 22px">
+        <label style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900); margin-bottom: 8px">Anything else? (optional)</label>
+        <textarea value="{{ enqNote }}" onChange="{{ onEnqNote }}" placeholder="Scope, skills you care about, how you would want to scale" style="width: 100%; box-sizing: border-box; min-height: 108px; padding: 14px 16px; border: 2px solid var(--border); border-radius: var(--radius-md); outline: none; font-family: var(--font-body); font-size: 14px; line-height: 155%; resize: vertical"></textarea>
+      </div>
+      <div style="display: flex; align-items: center; gap: 10px; border: 1px solid #BFE2FF; border-radius: var(--radius-md); background: #F2F9FF; padding: 14px 16px; margin-top: 22px">
+        <span style="display: inline-block; width: 18px; height: 18px; flex: none; background-color: #62A1D5; -webkit-mask-image: url(assets/icons/clock.svg); mask-image: url(assets/icons/clock.svg); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center"></span>
+        <span style="font-family: var(--font-body); font-size: 14px; color: var(--ink-900)">We typically respond within 24 hours during business days</span>
+      </div>
+      <sc-if value="{{ enquiryError }}" hint-placeholder-val="{{ false }}">
+        <div style="margin-top: 20px; display: flex; align-items: flex-start; gap: 10px; box-sizing: border-box; padding: 14px 16px; background: var(--danger-50); border: 1px solid #F3B7BF; border-radius: 8px; font-family: var(--font-body); font-size: 13px; line-height: 155%; color: #9E0F20">
+          <img src="assets/icons/info-red.svg" width="15" height="15" alt="" style="flex: none; margin-top: 1px">{{ enquiryError }}
+        </div>
+      </sc-if>
+      <div style="display: flex; align-items: center; gap: 12px; margin-top: 28px; flex-wrap: wrap">
+        <span data-font="" style="display: inline-flex; font-family: var(--font-display)" style-hover="--btn-bg: #020202"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnPrimaryMd }}" variant="solid" color="secondary" onClick="{{ onSendEnquiry }}" hint-size="160px,40px">Send enquiry</x-import></span>
+        <span data-font="" style="display: inline-flex; font-family: var(--font-display)" style-hover="--btn-bg: #F2F2F2"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnTertiaryMdHug }}" variant="outline" color="secondary" onClick="{{ onCloseHelp }}" hint-size="auto,40px">Cancel</x-import></span>
+      </div>
+      </sc-if>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ confirmOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position: fixed; inset: 0; z-index: 70; background: rgba(20,19,19,0.55); display: flex; align-items: center; justify-content: center; padding: 32px 24px">
+    <div style="width: 100%; max-width: 520px; box-sizing: border-box; background: #fff; border-radius: 12px; padding: 32px 34px 34px">
+      <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin-bottom: 12px">
+        <div style="font-family: var(--font-display); font-size: 26px; font-weight: 700; line-height: 125%">{{ confirmTitle }}</div>
+        <button onClick="{{ onCancelDelete }}" style="background: none; border: none; cursor: pointer; padding: 4px; display: flex; flex: none">
+          <span style="display: inline-block; width: 16px; height: 16px; background: #141313; -webkit-mask-image: url(assets/icons/close.svg); mask-image: url(assets/icons/close.svg); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat"></span>
+        </button>
+      </div>
+      <sc-if value="{{ confirmIsBench }}" hint-placeholder-val="{{ true }}">
+        <div style="font-family: var(--font-body); font-size: 14px; color: var(--gray-700); line-height: 160%">This permanently removes <strong style="color: var(--ink-900); font-weight: 700">{{ confirmName }}</strong> from the Technology Capacity Catalogue, with its skills mix, value proposition and engineer lists. Clients it has been shared with lose access to it.</div>
+      </sc-if>
+      <sc-if value="{{ confirmIsEngineer }}" hint-placeholder-val="{{ false }}">
+        <div style="font-family: var(--font-body); font-size: 14px; color: var(--gray-700); line-height: 160%">Takes <strong style="color: var(--ink-900); font-weight: 700">{{ confirmEngName }}</strong> off the {{ confirmEngList }} list for <strong style="color: var(--ink-900); font-weight: 700">{{ confirmName }}</strong>. They stay in the network and can be added back at any time.</div>
+      </sc-if>
+      <div style="display: flex; align-items: center; gap: 12px; margin-top: 28px; flex-wrap: wrap">
+        <span data-font="" style="display: inline-flex; font-family: var(--font-display)" style-hover="--btn-bg: #BD0F24"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnDangerMd }}" variant="solid" color="primary" onClick="{{ onConfirmDelete }}" hint-size="150px,40px">{{ confirmCta }}</x-import></span>
+        <span data-font="" style="display: inline-flex; font-family: var(--font-display)" style-hover="--btn-bg: #F2F2F2"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnTertiaryMd }}" variant="outline" color="secondary" onClick="{{ onCancelDelete }}" hint-size="110px,40px">Cancel</x-import></span>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ modalOpen }}" hint-placeholder-val="{{ false }}">
+  <div style="position: fixed; inset: 0; z-index: 60; background: rgba(20,19,19,0.55); display: flex; align-items: flex-start; justify-content: center; padding: 48px 24px; overflow-y: auto">
+    <div data-vbs-modal="" style="width: 100%; max-width: 880px; box-sizing: border-box; background: #fff; border-radius: 12px; padding: 36px 40px 40px">
+      <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin-bottom: 8px">
+        <div style="font-family: var(--font-display); font-size: 34px; font-weight: 700; line-height: 120%">{{ modalTitle }}</div>
+        <button onClick="{{ onCloseModal }}" style="background: none; border: none; cursor: pointer; padding: 4px; display: flex; flex: none">
+          <span style="display: inline-block; width: 16px; height: 16px; background: #141313; -webkit-mask-image: url(assets/icons/close.svg); mask-image: url(assets/icons/close.svg); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat"></span>
+        </button>
+      </div>
+      
+
+      <div style="display: flex; flex-direction: column; gap: 22px; margin-top: 28px">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; align-items: end">
+          <span data-field="" data-font="" data-invalid="{{ nameInvalid }}" style="display: block; min-width: 0; font-family: var(--font-body)"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Input" label="Bench Name" placeholder="e.g. Microsoft 365 Productivity" value="{{ fName }}" invalid="{{ nameInvalid }}" onChange="{{ onFName }}" hint-size="100%,76px"></x-import></span>
+          <span data-field="" data-font="" data-control="select" style="display: block; min-width: 0; font-family: var(--font-body)"><span style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; line-height: 1; color: #141313; margin-bottom: 8px">Bench Type</span><dc-import name="Dropdown" value="{{ fType }}" placeholder="Select a type" options="{{ typeOptions }}" on-change="{{ onFTypeNative }}" variant="field" aria-label="Bench Type" style="width: 100%" hint-size="100%,40px"></dc-import></span>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; align-items: flex-start">
+          <span data-field="" data-font="" style="display: block; min-width: 0; font-family: var(--font-body)"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Input" label="Vendor" placeholder="e.g. Microsoft" value="{{ fVendor }}" onChange="{{ onFVendor }}" hint-size="100%,76px"></x-import></span>
+          <div style="min-width: 0">
+            <label style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900); margin-bottom: 8px">Vendor Logo</label>
+            <div data-vlogo="" style="position: relative; box-sizing: border-box; min-height: 85px; border-radius: 7px; overflow: hidden; cursor: pointer" style-hover="--vlogo-bg: #F2F2F2; --vlogo-bd: #D9D9D9">
+              <x-import component-from-global-scope="image-slot" from="./image-slot.js" id="{{ modalSlotId }}" shape="rounded" radius="7" fit="contain" placeholder="Click to upload" style="position: absolute; inset: 0" hint-size="100%,85px"></x-import>
+              <div data-vlogo-face="" style="position: absolute; inset: 0; pointer-events: none; display: flex; align-items: center; gap: 22px; padding: 12px 22px; box-sizing: border-box; background: var(--vlogo-bg, #F8F8F8); border: 2px solid var(--vlogo-bd, #E5E5E5); border-radius: 7px; transition: background-color 300ms cubic-bezier(0.35,0,0.25,1), border-color 300ms cubic-bezier(0.35,0,0.25,1)">
+                <img src="assets/icons/upload-avatar.svg" width="45" height="45" alt="" style="flex: none; display: block">
+                <span style="min-width: 0">
+                  <div style="box-sizing: border-box; display: flex; flex-direction: column; gap: 0px"><span style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 400; line-height: 135%; color: var(--ink-900)"><strong style="font-weight: 600">Click to upload</strong> or drag and drop</span><span style="display: block; font-family: var(--font-body); font-size: 14px; color: var(--gray-700); line-height: 150%; margin-top: 2px">Use a square SVG file</span></div>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="height: 1px; background: var(--gray-75); margin: 30px 0 26px"></div>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+        <div>
+          <label style="display: block; font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900); margin-bottom: 8px">Core skills</label>
+          <div style="position: relative">
+            <div style="{{ fCoreFieldStyle }}">
+              <sc-for list="{{ fCoreChips }}" as="c" hint-placeholder-count="0">
+                <span style="display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--gray-150); border-radius: var(--radius-md); padding: 9px 10px; background: var(--gray-50); font-family: var(--font-body); font-size: 12px; font-weight: 500; line-height: 100%">{{ c.label }}<button onClick="{{ c.onRemove }}" style="background: none; border: none; padding: 0; cursor: pointer; display: inline-flex"><svg width="8" height="8" viewBox="0 0 14 14" fill="none"><path d="M1 1L13 13M13 1L1 13" stroke="#787878" stroke-width="2.4" stroke-linecap="round"></path></svg></button></span>
+              </sc-for>
+              <input value="{{ fCoreDraft }}" onChange="{{ onFCoreDraft }}" onKeyDown="{{ onFCoreKey }}" placeholder="{{ fCorePlaceholder }}" style="flex: 1 1 160px; min-width: 120px; height: 32px; border: none; outline: none; background: transparent; font-family: var(--font-body); font-size: 14px; color: var(--ink-900)">
+            </div>
+            <sc-for list="{{ fCoreSuggest }}" as="sg" hint-placeholder-count="0">
+              <button onClick="{{ sg.onAdd }}" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; box-sizing: border-box; cursor: pointer; text-align: left; padding: 12px 16px; background: var(--sg-bg, #fff); border: 1px solid var(--border); border-top: none; font-family: var(--font-body); font-size: 14px; font-weight: 500; color: var(--ink-900); transition: background 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--sg-bg: #F2F2F2">
+                {{ sg.label }}
+                <sc-if value="{{ sg.isNew }}" hint-placeholder-val="{{ false }}">
+                  <span style="flex: none; font-family: var(--font-body); font-size: 10px; font-weight: 600; letter-spacing: 0.4px; text-transform: uppercase; color: var(--gray-700)">Add as new</span>
+                </sc-if>
+              </button>
+            </sc-for>
+          </div>
+        </div>
+      </div>
+
+      <div style="height: 1px; background: var(--gray-75); margin: 30px 0 26px"></div>
+
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <label style="font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900)">What it delivers</label>
+        <div style="font-family: var(--font-body); font-size: 13px; color: var(--gray-700); line-height: 150%; margin-bottom: 6px">One line per bullet. These appear as the bench’s ‘What it delivers’ list on the manager dashboard.</div>
+        <sc-for list="{{ fDelivers }}" as="d" hint-placeholder-count="2">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <input value="{{ d.value }}" onChange="{{ d.onChange }}" placeholder="{{ d.placeholder }}" style="{{ d.style }}">
+            <button onClick="{{ d.onRemove }}" disabled="{{ d.removeDisabled }}" title="Remove bullet" style="{{ d.removeStyle }}" style-hover="--btn-bg: #F2F2F2">
+              <span style="display: inline-block; width: 14px; height: 14px; background: #4C4C4C; -webkit-mask-image: url(assets/icons/delete.svg); mask-image: url(assets/icons/delete.svg); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center"></span>
+            </button>
+          </div>
+        </sc-for>
+        <button onClick="{{ onAddDeliver }}" style="cursor: pointer; align-self: flex-start; margin-top: 4px; display: inline-flex; align-items: center; gap: 8px; height: 40px; box-sizing: border-box; padding: 0 14px; border-radius: var(--radius-md); background: var(--btn-bg, #FFFFFF); border: 1px solid #141313; font-family: var(--font-display); font-size: 15px; font-weight: 600; color: #141313; transition: background-color 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--btn-bg: #F2F2F2">
+          <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="#141313" stroke-width="2.4" stroke-linecap="round"></path></svg>
+          Add a bullet
+        </button>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 28px">
+        <label style="font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900)">Outcome</label>
+        <div style="font-family: var(--font-body); font-size: 13px; color: var(--gray-700); line-height: 150%; margin-bottom: 6px">The results the client can expect. Shown as the green ticked ‘Outcome’ panel.</div>
+        <sc-for list="{{ fOutcomes }}" as="o" hint-placeholder-count="2">
+          <div style="display: flex; align-items: center; gap: 10px">
+            <input value="{{ o.value }}" onChange="{{ o.onChange }}" placeholder="{{ o.placeholder }}" style="{{ o.style }}">
+            <button onClick="{{ o.onRemove }}" disabled="{{ o.removeDisabled }}" title="Remove outcome" style="{{ o.removeStyle }}" style-hover="--btn-bg: #F2F2F2">
+              <span style="display: inline-block; width: 14px; height: 14px; background: #4C4C4C; -webkit-mask-image: url(assets/icons/delete.svg); mask-image: url(assets/icons/delete.svg); -webkit-mask-size: contain; mask-size: contain; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; -webkit-mask-position: center; mask-position: center"></span>
+            </button>
+          </div>
+        </sc-for>
+        <button onClick="{{ onAddOutcome }}" style="cursor: pointer; align-self: flex-start; margin-top: 4px; display: inline-flex; align-items: center; gap: 8px; height: 40px; box-sizing: border-box; padding: 0 14px; border-radius: var(--radius-md); background: var(--btn-bg, #FFFFFF); border: 1px solid #141313; font-family: var(--font-display); font-size: 15px; font-weight: 600; color: #141313; transition: background-color 300ms cubic-bezier(0.35,0,0.25,1)" style-hover="--btn-bg: #F2F2F2">
+          <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><path d="M7 1V13M1 7H13" stroke="#141313" stroke-width="2.4" stroke-linecap="round"></path></svg>
+          Add an outcome
+        </button>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 28px">
+        <label style="font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--ink-900)">Engineers</label>
+        <div style="font-family: var(--font-body); font-size: 13px; color: var(--gray-700); line-height: 150%">Available and recommended engineers are added on the bench page once it is created.</div>
+      </div>
+
+      <sc-if value="{{ formError }}" hint-placeholder-val="{{ false }}">
+        <div style="margin-top: 26px; display: flex; align-items: flex-start; gap: 10px; box-sizing: border-box; padding: 14px 16px; background: var(--danger-50); border: 1px solid #F3B7BF; border-radius: 8px; font-family: var(--font-body); font-size: 13px; line-height: 155%; color: #9E0F20">
+          <img src="assets/icons/info-red.svg" width="15" height="15" alt="" style="flex: none; margin-top: 1px">{{ formError }}
+        </div>
+      </sc-if>
+
+      <div style="display: flex; align-items: center; gap: 12px; margin-top: 30px; flex-wrap: wrap">
+        <span data-font="" style="display: inline-flex; font-family: var(--font-display)" style-hover="--btn-bg: #020202"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnPrimaryMd }}" variant="solid" color="secondary" onClick="{{ onSubmitModal }}" hint-size="200px,40px">{{ modalCta }}</x-import></span>
+        <span data-font="" style="display: inline-flex; font-family: var(--font-display)" style-hover="--btn-bg: #F2F2F2"><x-import component-from-global-scope="CastilliansDesignSystem_2b3fd3.Button" dc-props="{{ btnTertiaryMd }}" variant="outline" color="secondary" onClick="{{ onCloseModal }}" hint-size="110px,40px">Cancel</x-import></span>
+      </div>
+    </div>
+  </div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;viewport&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Desktop&quot;,&quot;Tablet&quot;,&quot;Mobile&quot;],&quot;default&quot;:&quot;Desktop&quot;,&quot;tsType&quot;:&quot;\&quot;Desktop\&quot; | \&quot;Tablet\&quot; | \&quot;Mobile\&quot;&quot;,&quot;section&quot;:&quot;Preview&quot;},&quot;clientCurrency&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;EUR&quot;,&quot;GBP&quot;,&quot;USD&quot;],&quot;default&quot;:&quot;EUR&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Manager dashboard&quot;},&quot;showSkillsMatrix&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Bench page&quot;}}">
+class Component extends DCLogic {
+  ENGS = [
+    { name: "Maria Borg", email: "maria.borg@castillians.com", rate: 88, score: 4.8, skills: ["M365", "SharePoint", "Power Platform"] },
+    { name: "Jonas Weber", email: "jonas.weber@castillians.com", rate: 76, score: 4.6, skills: ["M365", "Teams Governance", "PowerShell"] },
+    { name: "Amira Hassan", email: "amira.hassan@castillians.com", rate: 71, score: 4.7, skills: ["SharePoint", "Power Automate", "Change Management"] },
+    { name: "Timo Aalto", email: "timo.aalto@castillians.com", rate: 94, score: 4.9, skills: ["Fortinet", "SIEM", "Incident Response"] },
+    { name: "Daniel Vella", email: "daniel.vella@castillians.com", rate: 68, score: 4.4, skills: ["Java", "Kafka", "Kubernetes"] },
+    { name: "Sarah Grech", email: "sarah.grech@castillians.com", rate: 82, score: 4.5, skills: ["Azure", "Terraform", "Cloud Security"] },
+    { name: "Elena Micallef", email: "elena.micallef@castillians.com", rate: 64, score: 4.3, skills: ["Power BI", "Data Engineering", "SQL"] },
+    { name: "Pavel Novak", email: "pavel.novak@castillians.com", rate: 79, score: 4.6, skills: ["Azure", "Data Engineering", "Databricks"] },
+    { name: "Ines Costa", email: "ines.costa@castillians.com", rate: 73, score: 4.5, skills: ["Python", "dbt", "Snowflake"] },
+    { name: "Luca Farrugia", email: "luca.farrugia@castillians.com", rate: 58, score: 4.1, skills: ["Endpoint Management", "Intune", "SQL"] },
+    { name: "Tomas Silva", email: "tomas.silva@castillians.com", rate: 86, score: 4.7, skills: ["Cloud Security", "Zero Trust", "IAM"] },
+    { name: "Nadia Rahman", email: "nadia.rahman@castillians.com", rate: 91, score: 4.8, skills: ["SIEM", "Threat Hunting", "Python"] },
+    { name: "Karl Zammit", email: "karl.zammit@castillians.com", rate: 84, score: 4.6, skills: ["Copilot", "Power Platform", "LLM Integration"] },
+    { name: "Freya Lindqvist", email: "freya.lindqvist@castillians.com", rate: 77, score: 4.5, skills: ["Copilot", "Automation", "Change Management"] },
+    { name: "Marek Kowalski", email: "marek.kowalski@castillians.com", rate: 81, score: 4.4, skills: ["Cisco", "SASE", "Networking"] },
+    { name: "Aoife Byrne", email: "aoife.byrne@castillians.com", rate: 74, score: 4.6, skills: ["Networking", "Zero Trust", "Observability"] },
+    { name: "Rui Santos", email: "rui.santos@castillians.com", rate: 69, score: 4.2, skills: ["Dell Infrastructure", "Virtualisation", "Capacity Planning"] },
+    { name: "Hana Novotna", email: "hana.novotna@castillians.com", rate: 87, score: 4.7, skills: ["Compliance", "Audit & Evidence", "NIS2"] },
+    { name: "Ahmed Fahmy", email: "ahmed.fahmy@castillians.com", rate: 72, score: 4.3, skills: ["Compliance", "DORA", "Logging & Audit"] },
+    { name: "Lena Fischer", email: "lena.fischer@castillians.com", rate: 66, score: 4.2, skills: ["Endpoint Management", "IAM", "Device Lifecycle"] },
+  ];
+  // The platform's skills catalogue — the core-skills fields search this list.
+  SKILLS = ["M365", "SharePoint", "OneDrive", "Teams Governance", "Power Platform", "Power Automate",
+    "Power BI", "Azure", "Azure Sentinel", "Azure DevOps", "Entra ID", "Intune", "SIEM", "Threat Hunting",
+    "Incident Response", "Cloud Security", "IAM", "Zero Trust", "Java", "Spring", "Kotlin", "Go", "Rust",
+    "Python", "Django", "Node.js", "TypeScript", "React", "Next.js", "Angular", "Vue", "Flutter",
+    "Swift", "Kubernetes", "Docker", "Terraform", "AWS", "GCP", "Kafka", "PostgreSQL", "MongoDB", "Redis",
+    "Snowflake", "dbt", "Databricks", "Machine Learning", "LLM Integration", "Data Engineering",
+    "Copilot", "LLM Integration", "Automation", "Fortinet", "Cisco", "SASE", "Networking",
+    "Observability", "Dell Infrastructure", "Virtualisation", "Capacity Planning", "Endpoint Management",
+    "Device Lifecycle", "Compliance", "Audit & Evidence", "Logging & Audit", "NIS2", "DORA", "SQL", "PowerShell",
+    "QA Automation", "Cypress", "Playwright", "Design Systems", "Accessibility", "Salesforce",
+    "Dynamics 365", "SAP", "ServiceNow", "Change Management"];
+  FREQ = {
+    Popular: { fg: "#CB4641", bg: "#FFF1F1", bd: "#FFD0CF" },
+    Common: { fg: "#DD6B1D", bg: "#FFF7EC", bd: "#FFD6A3" },
+    Unique: { fg: "#C5A007", bg: "#FFFCEE", bd: "#FFE57B" },
+  };
+  VENDOR_LOGOS = {
+    microsoft: "assets/logos/microsoft.svg",
+    fortinet: "assets/logos/fortinet.svg",
+    cisco: "assets/logos/cisco.svg",
+    dell: "assets/logos/dell.svg",
+  };
+  vendorLogo(vendor) { return this.VENDOR_LOGOS[String(vendor || "").trim().toLowerCase()] || ""; }
+  // Rendered as a background image, never an img src: a src hole is fetched literally during
+  // the placeholder pass.
+  logoStyle(vendor) {
+    return { width: 25, height: 25, flex: "none", display: "inline-block",
+      backgroundImage: "url(" + this.vendorLogo(vendor) + ")", backgroundSize: "contain",
+      backgroundRepeat: "no-repeat", backgroundPosition: "center" };
+  }
+  TYPES = ["Global", "Data Regulated"];
+  // Same tag vocabulary as the manager dashboard's bench cards — dark green for WFA,
+  // blue for Data Regulated, masked glyph tinted to the label colour.
+  TYPE_TONE = {
+    "Global": { bg: "#12401E", fg: "#88EEA7", label: "Global", icon: "vb-wfa.svg", iw: 12, ih: 14 },
+    "Data Regulated": { bg: "#2F6BF5", fg: "#9CE8FF", label: "Data Regulated", icon: "vb-eu.svg", iw: 11, ih: 13 },
+  };
+  STATUSES = ["Draft", "Published", "Archived"];
+
+  state = {
+    dash: "internal",
+    tab: "suite",
+    vbId: null,
+    engTab: "available",
+    engQuery: "",
+    benchQuery: "",
+    statusFilter: "All",
+    coreDraft: "",
+    modal: null,
+    benches: [
+      { id: "vbs-m365", name: "Microsoft 365 Productivity", vendor: "Microsoft", type: "Global", status: "Published", capacity: "160",
+        core: ["M365", "SharePoint", "Teams Governance"],
+        delivers: [
+          "Ongoing optimisation of Teams, SharePoint, and OneDrive",
+          "Structured rollout of features and use cases",
+          "Improved collaboration and document management",
+          "Governance and access control alignment",
+        ],
+        outcomes: ["Higher adoption of M365 capabilities", "Improved user productivity", "Stronger foundation for security and AI"],
+        // Staffing rule of thumb: roughly three recommended engineers per one available.
+        available: ["Maria Borg", "Jonas Weber"],
+        recommended: ["Amira Hassan", "Elena Micallef", "Luca Farrugia", "Freya Lindqvist", "Karl Zammit", "Lena Fischer"] },
+      { id: "vbs-copilot", name: "AI & Copilot", vendor: "Microsoft", type: "Global", status: "Published", capacity: "200",
+        core: ["Copilot", "Automation", "LLM Integration"],
+        delivers: [
+          "Deployment of Copilot use cases across teams",
+          "Automation of business processes",
+          "Continuous optimisation of AI workflows",
+          "Integration with enterprise systems",
+        ],
+        outcomes: ["Increased efficiency across departments", "Measurable productivity gains", "Scalable adoption of AI capabilities"],
+        available: ["Karl Zammit", "Freya Lindqvist"],
+        recommended: ["Maria Borg", "Ines Costa", "Pavel Novak", "Amira Hassan", "Elena Micallef", "Nadia Rahman"] },
+      { id: "vbs-azure", name: "Azure Data Platform", vendor: "Microsoft", type: "Global", status: "Published", capacity: "240",
+        core: ["Azure", "Data Engineering", "Power BI"],
+        delivers: [
+          "Data pipeline creation and optimisation",
+          "Ongoing onboarding of new data sources",
+          "Data transformation and reliability improvements",
+          "Performance and cost optimisation",
+        ],
+        outcomes: ["More accessible and reliable data", "Improved reporting and analytics", "Strong foundation for AI initiatives"],
+        available: ["Pavel Novak", "Ines Costa"],
+        recommended: ["Elena Micallef", "Sarah Grech", "Daniel Vella", "Karl Zammit", "Maria Borg", "Luca Farrugia"] },
+      { id: "vbs-secops", name: "Security Operations", vendor: "Fortinet", type: "Data Regulated", status: "Published", capacity: "200",
+        core: ["Fortinet", "SIEM", "Threat Hunting"],
+        delivers: [
+          "Firewall and policy optimisation",
+          "Ongoing threat posture improvement",
+          "Network segmentation refinement",
+          "Security configuration tuning",
+        ],
+        outcomes: ["Reduced attack surface", "Improved incident response capability", "Continuously strengthened security posture"],
+        available: ["Timo Aalto", "Nadia Rahman"],
+        recommended: ["Tomas Silva", "Sarah Grech", "Aoife Byrne", "Marek Kowalski", "Hana Novotna", "Ahmed Fahmy"] },
+      { id: "vbs-compliance", name: "Compliance & Regulatory", vendor: "Fortinet", type: "Data Regulated", status: "Draft", capacity: "120",
+        core: ["Compliance", "Audit & Evidence", "NIS2", "DORA"],
+        delivers: [
+          "Continuous control validation",
+          "Logging and audit configuration",
+          "Evidence generation for compliance",
+          "Gap identification and remediation",
+        ],
+        outcomes: ["Continuous audit readiness", "Reduced compliance risk", "Alignment with frameworks such as NIS2 and DORA"],
+        available: ["Hana Novotna"],
+        recommended: ["Ahmed Fahmy", "Tomas Silva", "Timo Aalto"] },
+      { id: "vbs-sase", name: "Network & SASE", vendor: "Cisco", type: "Data Regulated", status: "Draft", capacity: "160",
+        core: ["Cisco", "SASE", "Zero Trust"],
+        delivers: [
+          "Network performance tuning",
+          "Secure access and Zero Trust evolution",
+          "Traffic flow optimisation",
+          "Resilience and uptime improvements",
+        ],
+        outcomes: ["Improved network reliability", "Secure and scalable access", "Enhanced user experience"],
+        available: ["Marek Kowalski", "Aoife Byrne"],
+        recommended: ["Tomas Silva", "Timo Aalto", "Rui Santos", "Sarah Grech", "Nadia Rahman", "Lena Fischer"] },
+      { id: "vbs-hybrid", name: "Hybrid Infrastructure", vendor: "Dell", type: "Global", status: "Draft", capacity: "280",
+        core: ["Dell Infrastructure", "Virtualisation", "Capacity Planning"],
+        delivers: [
+          "Infrastructure performance optimisation",
+          "Capacity planning and scaling",
+          "Ongoing migration and modernisation support",
+          "Lifecycle and resilience management",
+        ],
+        outcomes: ["Improved system performance", "Reduced downtime", "Continuous infrastructure evolution"],
+        available: ["Rui Santos"],
+        recommended: ["Sarah Grech", "Daniel Vella", "Marek Kowalski"] },
+      { id: "vbs-endpoint", name: "Endpoint & Workplace Capacity", vendor: "Cross-Vendor", type: "Global", status: "Draft", capacity: "160",
+        core: ["Endpoint Management", "Device Lifecycle", "IAM", "Intune"],
+        delivers: [
+          "Device lifecycle management",
+          "Endpoint security and compliance",
+          "Identity and access integration",
+          "User environment optimisation",
+        ],
+        outcomes: ["Secure and compliant device estate", "Improved user experience", "Reduced operational overhead"],
+        available: ["Lena Fischer", "Luca Farrugia"],
+        recommended: ["Tomas Silva", "Amira Hassan", "Jonas Weber", "Rui Santos", "Aoife Byrne", "Hana Novotna"] },
+    ],
+  };
+
+  BTN = {
+    sm: { height: 35, padding: "0 14px", fontSize: 15, fontFamily: "var(--font-display)", fontWeight: 600, borderRadius: 12, borderWidth: 1 },
+    md: { height: 40, padding: "0 18px", fontSize: 15, fontFamily: "var(--font-display)", fontWeight: 600, borderRadius: 12, borderWidth: 1 },
+    primary: { backgroundColor: "var(--btn-bg, #141313)", borderColor: "var(--btn-bg, #141313)", borderStyle: "solid", color: "#fff" },
+    tertiary: { backgroundColor: "var(--btn-bg, #FFFFFF)", borderColor: "#141313", borderStyle: "solid", color: "#141313" },
+    add: { backgroundColor: "var(--btn-bg, #EDFBF4)", borderColor: "#9BE3C2", borderStyle: "solid", color: "#0A7D56" },
+  };
+
+  eng(name) { return this.ENGS.find((e) => e.name === name) || null; }
+  tipStyle() {
+    return { position: "absolute", bottom: "calc(100% + 10px)", left: "50%", transform: "translateX(-50%)",
+      width: "max-content", maxWidth: 300, background: "#FFFFFF", color: "var(--ink-900)",
+      border: "1px solid var(--border)", borderRadius: 8, boxShadow: "0 4px 41px rgba(0,0,0,.1)",
+      padding: "10px 12px", fontFamily: "var(--font-body)", fontSize: 12, fontWeight: 500, lineHeight: "160%",
+      textAlign: "left", textWrap: "pretty",
+      opacity: 0, visibility: "hidden", pointerEvents: "none", zIndex: 30,
+      transition: "opacity 160ms ease, visibility 160ms ease" };
+  }
+  tipStyleRight() { return { ...this.tipStyle(), left: "auto", right: 0, transform: "none" }; }
+  hash(s) { let h = 0; for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 9973; return h; }
+  AVAIL = ["Available now", "Available in 2 weeks", "Available in 4 weeks"];
+  SENIORITY = ["Senior", "Lead", "Principal"];
+  COUNTRIES = [["Malta", "mt"], ["Portugal", "pt"], ["Ireland", "ie"], ["Poland", "pl"], ["Finland", "fi"], ["Egypt", "eg"]];
+  TZS = [["UTC+1", " Valletta, Lisbon, Warsaw"], ["UTC+0", " Dublin, London"], ["UTC+2", " Helsinki, Cairo"]];
+  SOFT_SKILLS = ["Communication", "Ownership", "Collaboration", "Problem solving", "Mentoring"];
+  // The manager dashboard shows the platform's full engineer profile card, minus anything
+  // rate-related: commercials stay on the internal side.
+  senLevel(s) { return ({ Junior: 1, Mid: 2, Intermediate: 2, Senior: 3, Lead: 3, Principal: 3 })[s] || 2; }
+  senBars(s) { const n = this.senLevel(s); return [0, 1, 2].map((k) => ({ x: k * 4.5, y: 11 - (k + 1) * 3.6, h: (k + 1) * 3.6, fill: k < n ? "#141313" : "#D9D9D9" })); }
+  senTip(s) { return ({ 1: "Junior: up to 2 years of professional experience.", 2: s + ": 2–5 years of professional experience.", 3: s + ": 5+ years of professional experience." })[this.senLevel(s)]; }
+  engProfile(name) {
+    const e = this.eng(name) || { email: "", score: 4.5, skills: [] };
+    const h = this.hash(name);
+    const country = this.COUNTRIES[h % this.COUNTRIES.length];
+    const tz = this.TZS[(h >> 2) % this.TZS.length];
+    const mk = (list) => list.slice(0, 3).map((label, i) => ({
+      label, bars: this.ratingBars((3.6 + ((this.hash(label + name) + i) % 15) / 10).toFixed(1)) }));
+    return { name, email: e.email, score: Number(e.score).toFixed(1), bars: this.ratingBars(e.score),
+      reviews: "Based on " + (2 + (h % 6)) + " reviews",
+      availability: this.AVAIL[h % this.AVAIL.length],
+      seniority: this.SENIORITY[(h >> 1) % this.SENIORITY.length],
+      country: "Based in " + country[0],
+      flagStyle: { width: 14, height: 14, borderRadius: "50%", flex: "none", display: "inline-block",
+        backgroundImage: "url(https://flagcdn.com/w40/" + country[1] + ".png)",
+        backgroundSize: "cover", backgroundPosition: "center" },
+      tzCode: tz[0], tzCities: tz[1],
+      isWfa: h % 2 === 0, isAiReady: h % 3 === 0,
+      techSkills: mk(e.skills.length ? e.skills : ["Engineering"]),
+      softSkills: mk(this.SOFT_SKILLS.slice(h % 2, (h % 2) + 3)),
+      techMore: "+" + (4 + (h % 8)) + " more", softMore: "+" + (2 + (h % 4)) + " more",
+      // Latest engineer card (Engineer Finder): seniority bars + tip, skills with star ratings.
+      senBars: this.senBars(this.SENIORITY[(h >> 1) % this.SENIORITY.length]), senTip: this.senTip(this.SENIORITY[(h >> 1) % this.SENIORITY.length]),
+      techStars: (e.skills.length ? e.skills : ["Engineering"]).slice(0, 6).map((label, i) => ({ label, val: (3.8 + ((this.hash(label + name) + i) % 12) / 10).toFixed(1) })),
+      profileHref: "https://castillians.com/engineers/" + name.toLowerCase().replace(/[^a-z]+/g, "-") };
+  }
+  money(n) { return "€" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  bench() { return this.state.benches.find((b) => b.id === this.state.vbId) || null; }
+  writeBench(patch) {
+    const id = this.state.vbId;
+    this.setState((s) => ({ benches: s.benches.map((b) => (b.id === id ? { ...b, ...patch } : b)) }));
+  }
+  // The platform's rating component: five 18×11 green bars, part-filled by score.
+  ratingBars(score, scale) {
+    const v = parseFloat(score);
+    const k = scale || 1;
+    return [0, 1, 2, 3, 4].map((i) => {
+      const fill = Math.max(0, Math.min(1, v - i)) * 100;
+      return { style: { width: 18 * k, height: 11 * k, borderRadius: 2 * k, flex: "none",
+        background: fill >= 100 ? "var(--green-500)" : fill <= 0 ? "var(--gray-100)"
+          : "linear-gradient(to right, var(--green-500) " + fill + "%, var(--gray-100) " + fill + "%)" } };
+    });
+  }
+  typeMeta(type) {
+    const t = this.TYPE_TONE[type] || this.TYPE_TONE["Global"];
+    const src = "assets/icons/" + t.icon;
+    return {
+      typeLabel: t.label,
+      typeStyle: { display: "inline-flex", alignItems: "center", gap: 8, background: t.bg, color: t.fg,
+        borderRadius: 6, padding: "9px 13px", fontFamily: "var(--font-display)", fontSize: 12, fontWeight: 500,
+        lineHeight: 1, whiteSpace: "nowrap" },
+      typeIconStyle: { display: "block", width: t.iw, height: t.ih, flex: "none", background: t.fg,
+        WebkitMaskImage: "url(" + src + ")", maskImage: "url(" + src + ")",
+        WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat",
+        WebkitMaskPosition: "center", maskPosition: "center" },
+    };
+  }
+  // Small tertiary status control, toned by status.
+  statusSelectStyle(status) {
+    const map = {
+      Draft: { bg: "#FEF6E7", bd: "#F0D9A8", fg: "#7A5A12", hover: "#FBEDD2" },
+      Published: { bg: "#EDFBF4", bd: "#9BE3C2", fg: "#0A7D56", hover: "#DFF6EA" },
+      Archived: { bg: "#F8F8F8", bd: "#E5E5E5", fg: "#787878", hover: "#F2F2F2" },
+    };
+    const c = map[status] || map.Draft;
+    return { style: { flex: "none", height: 32, boxSizing: "border-box", padding: "0 30px 0 11px",
+      border: "2px solid " + c.bd, borderRadius: "var(--radius-md)", backgroundColor: "var(--btn-bg, " + c.bg + ")",
+      fontFamily: "var(--font-body)", fontSize: 10, fontWeight: 700, letterSpacing: "0.4px",
+      textTransform: "uppercase", color: c.fg, cursor: "pointer", appearance: "none", WebkitAppearance: "none",
+      backgroundImage: "url(assets/icons/chevron-down.svg)", backgroundRepeat: "no-repeat",
+      backgroundPosition: "right 10px center", backgroundSize: "9px 6px",
+      transition: "background-color 300ms cubic-bezier(0.35,0,0.25,1)" }, hover: c.hover };
+  }
+  statusStyle(status) {
+    const map = {
+      Draft: { bg: "#FEF6E7", bd: "#F0D9A8", fg: "#7A5A12" },
+      Published: { bg: "#F3FCF7", bd: "#9BE3C2", fg: "#0A7D56" },
+      Archived: { bg: "var(--gray-50)", bd: "var(--gray-150)", fg: "#787878" },
+    };
+    const c = map[status] || map.Draft;
+    return { display: "inline-flex", alignItems: "center", whiteSpace: "nowrap", border: "none",
+      borderRadius: "var(--radius-md)", padding: "8px 11px", background: c.bg, fontFamily: "var(--font-body)",
+      fontSize: 9, fontWeight: 700, letterSpacing: "0.4px", textTransform: "uppercase", lineHeight: "100%", color: c.fg };
+  }
+  tabStyle(active) {
+    return { cursor: "pointer", fontFamily: "var(--font-display)", fontSize: 23, fontWeight: active ? 700 : 500,
+      color: active ? "var(--ink-900)" : "#9A9A9A", background: active ? "#fff" : "transparent",
+      border: active ? "2px solid var(--border)" : "2px solid transparent", borderRadius: 8, padding: "12px 20px",
+      transition: "color 300ms cubic-bezier(0.35,0,0.25,1)" };
+  }
+  // Which dashboard this page renders for: a "dash" prop (dc-import) or ?dash= (iframe), else internal.
+  dashMode() {
+    if (this.props && this.props.dash) return this.props.dash;
+    try { const p = new URLSearchParams(window.location.search).get("dash"); if (p) return p; } catch (e) {}
+    return this.state.dash;
+  }
+  // Design-system segmented control (grey track, selected segment lifts to white) — same as Engine V3.
+  segStyle(on) {
+    return { boxSizing: "border-box", display: "inline-flex", alignItems: "center", gap: 8, height: 36, padding: "0 14px", border: "none", borderRadius: 7, cursor: "pointer", whiteSpace: "nowrap",
+      fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 500, lineHeight: 1, color: on ? "#141313" : "#5A5A5A",
+      background: on ? "rgba(255,255,255,1)" : "rgba(255,255,255,0)", boxShadow: on ? "inset 0 0 0 1px rgba(220,220,220,1), 0 1px 3px rgba(20,19,19,.08)" : "inset 0 0 0 1px rgba(220,220,220,0), 0 1px 3px rgba(20,19,19,0)",
+      transition: "background 300ms cubic-bezier(0.35,0,0.25,1), color 300ms cubic-bezier(0.35,0,0.25,1), box-shadow 300ms cubic-bezier(0.35,0,0.25,1)" };
+  }
+  // Search: bench name, vendor or any core skill.
+  matchQuery(b, q) { return !q || [b.name, b.vendor].concat(b.core || []).some((x) => String(x || "").toLowerCase().indexOf(q) >= 0); }
+  pillStyle(active) {
+    return { cursor: "pointer", fontFamily: "var(--font-body)", fontSize: 12, fontWeight: 600, letterSpacing: "0.3px",
+      color: active ? "#fff" : "var(--gray-700)", background: active ? "var(--ink-900)" : "#fff",
+      border: "2px solid " + (active ? "var(--ink-900)" : "var(--border)"), borderRadius: 100, padding: "9px 16px",
+      transition: "background 300ms cubic-bezier(0.35,0,0.25,1)" };
+  }
+  // Same engineer tabs as the manager dashboard: 20px display type, white card when active.
+  engTabStyle(active, dropTarget) {
+    return { cursor: "pointer", fontFamily: "var(--font-display)", fontSize: 20, fontWeight: active ? 700 : 400,
+      padding: "10px 18px", borderRadius: "var(--radius-md)", whiteSpace: "nowrap",
+      background: dropTarget ? "#EDFBF4" : active ? "#fff" : "transparent",
+      border: "2px solid " + (dropTarget ? "#9BE3C2" : active ? "var(--border)" : "transparent"),
+      color: dropTarget ? "#0A7D56" : active ? "var(--ink-900)" : "#828282",
+      transition: "background-color 200ms ease, border-color 200ms ease, color 200ms ease" };
+  }
+  iconBtnStyle(disabled) {
+    return { cursor: disabled ? "default" : "pointer", display: "inline-flex", alignItems: "center", justifyContent: "center",
+      width: 26, height: 22, borderRadius: 4, background: "var(--btn-bg, #F8F8F8)", border: "1px solid #E5E5E5",
+      opacity: disabled ? 0.4 : 1 };
+  }
+  rowInputStyle(invalid) {
+    return { flex: 1, minWidth: 0, boxSizing: "border-box", height: 50, padding: "0 16px",
+      border: "2px solid " + (invalid ? "var(--danger-500)" : "var(--border)"), borderRadius: "var(--radius-md)",
+      outline: "none", fontFamily: "var(--font-body)", fontSize: 14 };
+  }
+  deleteBtnStyle(disabled) {
+    return { cursor: disabled ? "default" : "pointer", flex: "none", display: "inline-flex", alignItems: "center",
+      justifyContent: "center", width: 50, height: 50, boxSizing: "border-box", borderRadius: "var(--radius-md)",
+      background: "var(--btn-bg, #F8F8F8)", border: "2px solid #E5E5E5", opacity: disabled ? 0.4 : 1,
+      transition: "background-color 300ms cubic-bezier(0.35,0,0.25,1)" };
+  }
+
+  // Skills typeahead: match on the draft, drop anything already chosen, cap the list.
+  skillSuggestions(draft, chosen, add) {
+    const q = (draft || "").trim().toLowerCase();
+    if (!q) return [];
+    const taken = new Set(chosen.map((c) => c.toLowerCase()));
+    const hits = this.SKILLS.filter((sk) => sk.toLowerCase().includes(q) && !taken.has(sk.toLowerCase()));
+    const rows = hits.slice(0, 6).map((sk) => ({ label: sk, isNew: false, onAdd: () => add(sk) }));
+    // Free entry stays possible — an unlisted skill is offered as its own row.
+    if (!hits.some((sk) => sk.toLowerCase() === q) && !taken.has(q))
+      rows.push({ label: draft.trim(), isNew: true, onAdd: () => add(draft.trim()) });
+    return rows;
+  }
+  openModal(bench) {
+    this.setState({ modal: {
+      id: bench ? bench.id : null,
+      name: bench ? bench.name : "",
+      vendor: bench ? (bench.vendor || "") : "",
+      type: bench ? bench.type : "",
+      capacity: bench ? bench.capacity : "",
+      core: bench ? [...bench.core] : [],
+      delivers: bench ? [...bench.delivers] : [""],
+      outcomes: bench ? [...bench.outcomes] : [""],
+      coreDraft: "", error: "", missing: [],
+    } });
+  }
+  writeModal(patch) { this.setState((s) => ({ modal: { ...s.modal, ...patch } })); }
+  chipList(list, write) {
+    return list.map((label, i) => ({ label, onRemove: () => write(list.filter((_, j) => j !== i)) }));
+  }
+  lineList(list, write, placeholders, invalid) {
+    return list.map((value, i) => ({
+      value,
+      placeholder: placeholders[i] || placeholders[placeholders.length - 1],
+      style: this.rowInputStyle(invalid && i === 0 && !value.trim()),
+      onChange: (e) => write(list.map((v, j) => (j === i ? e.target.value : v))),
+      removeDisabled: list.length === 1,
+      removeStyle: this.deleteBtnStyle(list.length === 1),
+      onRemove: () => { if (list.length > 1) write(list.filter((_, j) => j !== i)); },
+    }));
+  }
+  submitModal() {
+    const m = this.state.modal;
+    const clean = (l) => l.map((v) => v.trim()).filter(Boolean);
+    const delivers = clean(m.delivers), outcomes = clean(m.outcomes);
+    const missing = [];
+    if (!m.name.trim()) missing.push("name");
+    if (!m.type) missing.push("type");
+    if (!m.core.length) missing.push("core");
+    if (!delivers.length) missing.push("delivers");
+    if (missing.length) {
+      const labels = { name: "a bench name", type: "a bench type",
+        core: "at least one core skill", delivers: "at least one ‘what it delivers’ bullet" };
+      return this.writeModal({ missing,
+        error: "Add " + missing.map((k) => labels[k]).join(", ").replace(/, ([^,]*)$/, " and $1") + " to save this bench." });
+    }
+    // Capacity is not asked for at creation — it is set with the slider on the bench page,
+    // which is also what recomputes the subscription rate. New benches start at 160 hrs.
+    const patch = { name: m.name.trim(), vendor: m.vendor.trim(), type: m.type,
+      core: m.core, delivers, outcomes };
+    if (!m.id) patch.capacity = "160";
+    if (m.id) {
+      const id = m.id;
+      this.setState((s) => ({ modal: null, benches: s.benches.map((b) => (b.id === id ? { ...b, ...patch } : b)) }));
+    } else {
+      const id = "vbs-" + Date.now().toString(36);
+      this.setState((s) => ({ modal: null, vbId: id, engTab: "available", engQuery: "",
+        benches: [...s.benches, { id, status: "Draft", available: [], recommended: [], ...patch }] }));
+    }
+  }
+
+  applyViewport() {
+    const vp = this.props.viewport || "Desktop";
+    const el = document.documentElement;
+    if (vp === "Tablet") el.setAttribute("data-vp", "tablet");
+    else if (vp === "Mobile") el.setAttribute("data-vp", "mobile");
+    else el.removeAttribute("data-vp");
+  }
+  componentDidMount() {
+    this.applyViewport();
+    // Any click that isn't on the trigger or the panel closes the type menu.
+    this.onDocClick = (ev) => {
+      if (!this.state.typeMenuOpen) return;
+      const host = ev.target.closest && ev.target.closest("[data-type-menu]");
+      if (!host) this.setState({ typeMenuOpen: false });
+    };
+    document.addEventListener("click", this.onDocClick, true);
+  }
+  componentDidUpdate() { this.applyViewport(); }
+  componentWillUnmount() {
+    document.documentElement.removeAttribute("data-vp");
+    document.removeEventListener("click", this.onDocClick, true);
+  }
+  renderVals() {
+    const s = this.state, B = this.BTN;
+    const set = (patch) => () => this.setState(patch);
+    const TABS = [
+      { key: "manage", label: "Manage V Benches" },
+      { key: "subs", label: "Subscriptions" },
+      { key: "markups", label: "Mark-Ups & Discounts" },
+      { key: "suite", label: "Technology Capacity Catalogue" },
+    ];
+    const PLACEHOLDERS = {
+      manage: ["Manage V Benches", "Managers’ own Virtual Benches and their engineer allocations live here. Unchanged by the Technology Capacity Catalogue — shown as a placeholder in this prototype."],
+      subs: ["Subscriptions", "Client subscriptions, capacity plans and billing periods. Shown as a placeholder in this prototype."],
+      markups: ["Mark-Ups & Discounts", "Anchor pricing, per-client-type mark-ups and discounts. Shown as a placeholder in this prototype."],
+    };
+
+    const vb = this.bench();
+    // The manager dashboard is a read-only mirror: only Published benches sync across, and every
+    // editing control is withheld — the capacity slider is the one interactive thing.
+    const canManage = this.dashMode() === "internal";
+    const filter = s.statusFilter, q = s.benchQuery.trim().toLowerCase();
+    const filtered = s.benches.filter((b) =>
+      (canManage ? (filter === "All" || b.status === filter)
+        : (b.status === "Published" && (!s.typeFilter || s.typeFilter === "All" || b.type === s.typeFilter))) &&
+      this.matchQuery(b, q));
+
+    const maxRate = (b) => b.available.reduce((t, n) => {
+      const e = this.eng(n); return e && e.rate > t ? e.rate : t; }, 0);
+
+    const engList = vb ? (s.engTab === "available" ? vb.available : vb.recommended) : [];
+    const eq = s.engQuery.trim().toLowerCase();
+    const onBench = new Set(vb ? [...vb.available, ...vb.recommended] : []);
+    const results = eq
+      ? this.ENGS.filter((e) => e.name.toLowerCase().includes(eq) || e.email.toLowerCase().includes(eq)).slice(0, 6)
+      : [];
+    // Subscription rate uses the Configured Rate when the team sets one; otherwise the
+    // highest hourly rate among the engineers available on the bench.
+    const topEng = vb ? maxRate(vb) : 0;
+    const configured = vb && String(vb.configuredRate || "").trim() ? parseFloat(vb.configuredRate) : 0;
+    const top = configured > 0 ? configured : topEng;
+
+    const matrixCounts = {};
+    if (vb) [...vb.available, ...vb.recommended].forEach((n) => {
+      const e = this.eng(n); if (e) e.skills.forEach((sk) => { matrixCounts[sk] = (matrixCounts[sk] || 0) + 1; });
+    });
+    const matrixAll = Object.keys(matrixCounts).sort((a, b) => matrixCounts[b] - matrixCounts[a]).map((name) => {
+      const n = matrixCounts[name];
+      const freq = n >= 3 ? "Popular" : n === 2 ? "Common" : "Unique";
+      const c = this.FREQ[freq];
+      return { name, freq,
+        chipStyle: { display: "inline-flex", alignItems: "center", border: "1px solid " + c.bd,
+          borderRadius: "var(--radius-md)", padding: "10px", background: c.bg, "--freq-fg": c.fg } };
+    });
+    const matrix = s.matrixExpanded ? matrixAll : matrixAll.slice(0, 12);
+
+    const m = s.modal;
+    const cap = vb ? parseInt(vb.capacity, 10) || 0 : 0;
+
+    return {
+      n0: 0, n28: 28, n36: 36, n44: 44, n56: 56,
+      avStackFlushStyle: { marginRight: -8, borderRadius: "50%", border: "2px solid #fff" },
+      btnPrimaryMd: { style: { ...B.md, ...B.primary } },
+      btnTertiaryMd: { style: { ...B.md, ...B.tertiary } },
+      btnTertiaryMdHug: { style: { ...B.md, ...B.tertiary, minWidth: 0 } },
+      btnTertiarySm: { style: { ...B.sm, ...B.tertiary } },
+      // Hug variant: the DS Button carries a 140px min-width, too wide for "See more".
+      btnTertiarySmHug: { style: { ...B.sm, ...B.tertiary, minWidth: 0 } },
+      btnAddSm: { style: { ...B.sm, ...B.add } },
+      btnDangerMd: { style: { ...B.md, backgroundColor: "var(--btn-bg, #D01329)", borderColor: "var(--btn-bg, #D01329)", borderStyle: "solid", color: "#fff" } },
+      typeOptions: this.TYPES,
+      statusOptions: this.STATUSES,
+      showMatrix: this.props.showSkillsMatrix !== false,
+
+      canManage, isInternal: canManage, isManager: !canManage,
+      showMgrHead: !canManage && !s.vbId,
+      typeTriggerLabel: (s.typeFilter && s.typeFilter !== "All")
+        ? (s.typeFilter === "Global" ? "Global" : s.typeFilter)
+        : "All Virtual Benches",
+      typeTriggerStyle: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10,
+        width: "100%", boxSizing: "border-box", height: 40, padding: "0 14px", cursor: "pointer",
+        background: "var(--btn-bg, #fff)", border: "none", boxShadow: "inset 0 0 0 1px " + (s.typeMenuOpen ? "#141313" : "#E5E5E5"),
+        borderRadius: 12, fontFamily: "var(--font-display)", fontSize: 15, fontWeight: 500,
+        color: "var(--ink-900)", textAlign: "left",
+        transition: "background-color 300ms cubic-bezier(0.35,0,0.25,1), border-color 300ms cubic-bezier(0.35,0,0.25,1)" },
+      typeMenuOpen: !!s.typeMenuOpen,
+      typeChevronStyle: { flex: "none", transform: s.typeMenuOpen ? "rotate(180deg)" : "rotate(0deg)",
+        transition: "transform 300ms cubic-bezier(0.35,0,0.25,1)" },
+      onToggleTypeMenu: () => this.setState((st) => ({ typeMenuOpen: !st.typeMenuOpen })),
+      typeMenuRows: [
+        { key: "All", title: "All Virtual Benches", desc: "Every bench in the Castillians suite, both types.",
+          bg: "#141313", fg: "#FFFFFF", icon: "vb-all.svg", iw: 16, ih: 16 },
+        { key: "Global", title: "Global", desc: "Open to engaging engineers from anywhere in the world.",
+          bg: "#12401E", fg: "#88EEA7", icon: "vb-wfa.svg", iw: 14, ih: 16 },
+        { key: "Data Regulated", title: "Data Regulated", desc: "Engineers in Data Regulated countries typically have higher rates due to market standards.",
+          bg: "#2F6BF5", fg: "#9CE8FF", icon: "vb-eu.svg", iw: 13, ih: 15 },
+      ].map((r) => ({
+        title: r.title, desc: r.desc,
+        rowStyle: { display: "flex", alignItems: "flex-start", gap: 12, width: "100%", boxSizing: "border-box",
+          padding: "12px 14px", cursor: "pointer", textAlign: "left", border: "none",
+          borderBottom: r.key === "Data Regulated" ? "none" : "1px solid var(--gray-75)",
+          background: (s.typeFilter || "All") === r.key ? "#F2F2F2" : "var(--row-bg, #fff)",
+          transition: "background-color 300ms cubic-bezier(0.35,0,0.25,1)" },
+        tileStyle: { flex: "none", display: "inline-flex", alignItems: "center", justifyContent: "center",
+          width: 28, height: 28, borderRadius: 7, background: r.bg },
+        iconStyle: { display: "block", width: Math.round(r.iw * 0.8), height: Math.round(r.ih * 0.8), background: r.fg,
+          WebkitMaskImage: "url(assets/icons/" + r.icon + ")", maskImage: "url(assets/icons/" + r.icon + ")",
+          WebkitMaskSize: "contain", maskSize: "contain", WebkitMaskRepeat: "no-repeat", maskRepeat: "no-repeat",
+          WebkitMaskPosition: "center", maskPosition: "center" },
+        onClick: () => this.setState({ typeFilter: r.key, typeMenuOpen: false }),
+      })),
+      wfaTipStyle: this.tipStyleRight(), aiTipStyle: this.tipStyleRight(), castillianTipStyle: this.tipStyleRight(),
+      backLabel: "Back to Technology Capacity Catalogue",
+      // Enquiry form. Submitting emails the manager a receipt and Human Capital a notification
+      // (templates live in the VB Suite Enquiry Emails canvas). Nothing is created here.
+      onNeedHelp: () => this.setState({ helpOpen: true, enquirySent: false, enquiryError: "",
+        enqHours: vb ? vb.capacity : "", enqStart: "", enqNote: "" }),
+      helpOpen: !!s.helpOpen,
+      enquiryForm: !!s.helpOpen && !s.enquirySent,
+      enquirySent: !!s.enquirySent,
+      onCloseHelp: () => this.setState({ helpOpen: false }),
+      enqHours: s.enqHours || "", enqStart: s.enqStart || "", enqNote: s.enqNote || "",
+      enqHoursInvalid: !!s.enquiryError && !(parseInt(s.enqHours, 10) > 0),
+      enqStartStyle: { width: "100%", boxSizing: "border-box", height: 50, padding: "0 14px",
+        border: "2px solid " + (s.enquiryError && !s.enqStart ? "var(--danger-500)" : "var(--border)"),
+        borderRadius: "var(--radius-md)", outline: "none", fontFamily: "var(--font-body)", fontSize: 14,
+        fontWeight: 500, color: "var(--ink-900)", textTransform: "uppercase" },
+      onEnqHours: (e) => this.setState({ enqHours: e.target.value }),
+      // Same capacity tiers as the manager dashboard's capacity plan.
+      enqHourOptions: [40, 80, 160, 500, 1000].map((h) => ({ value: String(h), label: h.toLocaleString("en-US") + " hrs / month" })),
+      enqHoursStyle: { width: "100%", boxSizing: "border-box", height: 50, padding: "0 40px 0 14px",
+        border: "2px solid " + (s.enquiryError && !(parseInt(s.enqHours, 10) > 0) ? "var(--danger-500)" : "var(--border)"),
+        borderRadius: "var(--radius-md)", outline: "none", background: "#fff", cursor: "pointer",
+        fontFamily: "var(--font-body)", fontSize: 14, fontWeight: 500,
+        color: s.enqHours ? "var(--ink-900)" : "#9A9A9A", appearance: "none", WebkitAppearance: "none",
+        backgroundImage: "url(assets/icons/chevron-down.svg)", backgroundRepeat: "no-repeat",
+        backgroundPosition: "right 14px center", backgroundSize: "11px 7px" },
+      onEnqStart: (e) => this.setState({ enqStart: e.target.value }),
+      onEnqNote: (e) => this.setState({ enqNote: e.target.value }),
+      enquiryError: s.enquiryError || "",
+      onSendEnquiry: () => {
+        const missing = [];
+        if (!(parseInt(s.enqHours, 10) > 0)) missing.push("a monthly capacity");
+        if (!s.enqStart) missing.push("a preferred start date");
+        if (missing.length) return this.setState({ enquiryError: "Add " + missing.join(" and ") + " to send this enquiry." });
+        this.setState({ enquiryError: "", enquirySent: true });
+      },
+      typeLabelStyle: { display: "block", lineHeight: 1, transform: "translateY(0.5px)" },
+      currencyTipStyle: this.tipStyleRight(),
+      // Manager side reads the client account's currency; EUR is only the internal master figure.
+      subRateHeading: canManage ? "Subscription Rate (EUR)" : "Subscription Rate (" + (this.props.clientCurrency || "EUR") + ")",
+      dashToggle: [["internal", "Internal Dashboard"], ["manager", "Manager Dashboard"]].map(([k, label]) => ({
+        label,
+        onClick: () => this.setState({ dash: k, vbId: null, engQuery: "", benchQuery: "", statusFilter: "All", tab: "suite", modal: null }),
+        style: { cursor: "pointer", fontFamily: "var(--font-display)", fontSize: 13, fontWeight: 600,
+          padding: "8px 14px", borderRadius: 4, whiteSpace: "nowrap", border: "none",
+          background: s.dash === k ? "#fff" : "transparent",
+          boxShadow: s.dash === k ? "0 1px 3px rgba(0,0,0,.12)" : "none",
+          color: s.dash === k ? "var(--ink-900)" : "#828282" } })),
+      indexShellProps: { style: canManage ? {} : { background: "transparent", border: "none", boxShadow: "none", padding: 0 } },
+      detailShellProps: { style: { background: "transparent", border: "none", boxShadow: "none", padding: 0 } },
+      detailInnerStyle: { display: "flex", flexDirection: "column", gap: 16, padding: 0 },
+      headCardProps: { style: { padding: 24 } },
+      indexGridPad: canManage ? { padding: "0 30px 30px" } : { padding: 0 },
+      indexHeadPad: { display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 20,
+        flexWrap: "wrap", padding: canManage ? "30px 30px 22px" : "0 0 22px" },
+      indexSearchPad: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16,
+        flexWrap: "wrap", padding: canManage ? "0 30px 22px" : "0 0 22px" },
+      suiteTitle: canManage ? "Master Technology Capacity Catalogue" : "Available Virtual Benches",
+      suiteIntro: canManage
+        ? "Our official Technology Capacity Catalogue, built by our team. Published ones will be shared with clients and their assigned managers, set up in Managers & Clients."
+        : "Each bench is built and maintained by Castillians. Set the capacity you need to see what it would cost.",
+      pageTabs: TABS.map((t) => ({ label: t.label, style: this.tabStyle(s.tab === t.key),
+        onClick: set({ tab: t.key }) })),
+      showPlaceholder: canManage && s.tab !== "suite",
+      placeholderTitle: s.tab !== "suite" ? PLACEHOLDERS[s.tab][0] : "",
+      placeholderBody: s.tab !== "suite" ? PLACEHOLDERS[s.tab][1] : "",
+      showIndex: (!canManage || s.tab === "suite") && !s.vbId,
+      showIntHead: canManage && !s.vbId,
+      showDetail: (!canManage || s.tab === "suite") && !!vb,
+
+      benchQuery: s.benchQuery,
+      onBenchQuery: (e) => this.setState({ benchQuery: e.target.value }),
+      // V3: segmented control with counts (search applied, status not).
+      statusFilters: ["All", ...this.STATUSES].map((f) => ({ label: f + " (" + s.benches.filter((b) => (f === "All" || b.status === f) && this.matchQuery(b, q)).length + ")",
+        sel: s.statusFilter === f ? "true" : "false", style: this.segStyle(s.statusFilter === f), onClick: set({ statusFilter: f }) })),
+      onVbTypeNative: (e) => this.writeBench({ type: e.target.value }),
+      onFTypeNative: (e) => this.writeModal({ type: e.target.value }),
+      onOpenCreate: () => this.openModal(null),
+      benchesEmpty: filtered.length === 0,
+      emptyTitle: s.benches.length === 0 ? "No benches in the suite yet" : "Nothing matches those filters",
+      emptyBody: s.benches.length === 0
+        ? "Create your first master Virtual Bench — name it, set its type, skills mix, capacity and what it delivers."
+        : "Clear the search or pick a different status to see the rest of the suite.",
+      benchCards: filtered.map((b) => ({
+        ...this.typeMeta(b.type), status: b.status, statusStyle: this.statusStyle(b.status),
+        logoStyle: this.logoStyle(b.vendor), hasLogo: !!this.vendorLogo(b.vendor), noLogo: !this.vendorLogo(b.vendor),
+        statusSelectStyle: this.statusSelectStyle(b.status).style,
+        statusHoverBg: this.statusSelectStyle(b.status).hover,
+        name: b.name, core: b.core,
+        vendor: b.vendor || "", slotId: "vbsuite-delivers-" + b.id, vendorSlotId: "vbsuite-vendor-" + b.id,
+        delivers: b.delivers, outcomes: b.outcomes,
+        // FE: the card shows AT MOST 6 avatars (available first, then recommended);
+        // the count label beside them carries the real totals.
+        engAvatars: [...b.available, ...b.recommended].slice(0, 6),
+        engCountLabel: b.available.length + (b.available.length === 1 ? " engineer available" : " engineers available")
+          + (b.recommended.length ? " · " + b.recommended.length + " recommended" : ""),
+        onOpen: () => this.setState({ vbId: b.id, engTab: "available", engQuery: "", coreDraft: "" }),
+        // Edit Details opens the create modal in edit mode, straight from the card.
+        onEdit: () => this.openModal(b),
+        onStatus: (ev) => this.setState((st) => ({ benches: st.benches.map((x) => (x.id === b.id ? { ...x, status: ev.target.value } : x)) })),
+      })),
+
+      onBack: set({ vbId: null, engQuery: "" }),
+      vb: vb ? {
+        ...this.typeMeta(vb.type), name: vb.name, status: vb.status, statusStyle: this.statusStyle(vb.status),
+        type: vb.type, capacity: vb.capacity, vendor: vb.vendor || "",
+        vendorSlotId: "vbsuite-vendor-" + vb.id,
+        logoStyle: this.logoStyle(vb.vendor), hasLogo: !!this.vendorLogo(vb.vendor), noLogo: !this.vendorLogo(vb.vendor),
+        metaLabel: vb.available.length + (vb.available.length === 1 ? " engineer available" : " engineers available")
+          + " · " + vb.recommended.length + " recommended · " + vb.delivers.length + " delivery points",
+        core: vb.core,
+        matrix, matrixEmpty: matrixAll.length === 0,
+        delivers: vb.delivers, outcomes: vb.outcomes,
+        slotId: "vbsuite-delivers-" + vb.id,
+        capacityLabel: cap + " hrs",
+        subRateLabel: this.money(cap * top),
+        configuredRate: vb.configuredRate || "",
+        hasConfiguredRate: configured > 0,
+        topRatePlain: topEng ? topEng.toFixed(2) : "0.00",
+        subRateNote: !top
+          ? "Add engineers to the Available list — the highest hourly rate there sets the subscription rate."
+          : configured > 0
+            ? cap + " hrs × " + this.money(top) + " — Configured Rate, overriding the highest engineer rate (" + this.money(topEng) + ")."
+            : cap + " hrs × " + this.money(top) + " — the highest hourly rate among the engineers available on this bench.",
+      } : null,
+      matrixOverflow: matrixAll.length > 12,
+      matrixToggleLabel: s.matrixExpanded ? "See less" : "See more",
+      onToggleMatrix: () => this.setState((st) => ({ matrixExpanded: !st.matrixExpanded })),
+      onStatusChange: (v) => this.writeBench({ status: v }),
+      onStatusChangeNative: (e) => this.writeBench({ status: e.target.value }),
+      onDeleteBench: () => this.setState({ confirmDelete: { kind: "bench" } }),
+      confirmOpen: !!s.confirmDelete && !!vb,
+      confirmIsBench: !!s.confirmDelete && s.confirmDelete.kind === "bench",
+      confirmIsEngineer: !!s.confirmDelete && s.confirmDelete.kind === "engineer",
+      confirmTitle: s.confirmDelete && s.confirmDelete.kind === "engineer" ? "Remove this engineer?" : "Delete this bench?",
+      confirmCta: s.confirmDelete && s.confirmDelete.kind === "engineer" ? "Remove engineer" : "Delete bench",
+      confirmName: vb ? vb.name : "",
+      confirmEngName: s.confirmDelete && s.confirmDelete.name ? s.confirmDelete.name : "",
+      confirmEngList: s.confirmDelete && s.confirmDelete.key === "recommended" ? "Recommended" : "Available",
+      onCancelDelete: set({ confirmDelete: null }),
+      onConfirmDelete: () => this.setState((st) => {
+        const c = st.confirmDelete || {};
+        if (c.kind === "engineer") {
+          const b = st.benches.find((x) => x.id === st.vbId);
+          if (!b) return { confirmDelete: null };
+          return { confirmDelete: null,
+            benches: st.benches.map((x) => (x.id === st.vbId
+              ? { ...x, [c.key]: x[c.key].filter((n) => n !== c.name) } : x)) };
+        }
+        return { confirmDelete: null, vbId: null, benches: st.benches.filter((b) => b.id !== st.vbId) };
+      }),
+      onVbName: (e) => this.writeBench({ name: e.target.value }),
+      onVbVendor: (e) => this.writeBench({ vendor: e.target.value }),
+      onVbType: (v) => this.writeBench({ type: v }),
+      onVbCapacity: (e) => this.writeBench({ capacity: e.target.value.replace(/[^0-9]/g, "") }),
+      onConfiguredRate: (e) => this.writeBench({ configuredRate: e.target.value.replace(/[^0-9.]/g, "") }),
+      onClearConfiguredRate: () => this.writeBench({ configuredRate: "" }),
+      onEditBench: () => this.openModal(vb),
+
+      coreDraft: s.coreDraft,
+      coreSuggest: vb ? this.skillSuggestions(s.coreDraft, vb.core, (sk) => {
+        this.writeBench({ core: [...vb.core, sk] }); this.setState({ coreDraft: "" }); }) : [],
+      onCoreDraft: (e) => this.setState({ coreDraft: e.target.value }),
+      onCoreKey: (e) => { if (e.key === "Enter" && s.coreDraft.trim() && vb) {
+        this.writeBench({ core: [...vb.core, s.coreDraft.trim()] }); this.setState({ coreDraft: "" }); } },
+
+      engTabs: [
+        { key: "available", label: "Available (" + (vb ? vb.available.length : 0) + ")" },
+        { key: "recommended", label: "Recommended (" + (vb ? vb.recommended.length : 0) + ")" },
+      ].map((t) => ({ label: t.label,
+        style: Object.assign(this.segStyle(s.engTab === t.key), canManage && s.dragOverTab === t.key ? { background: "#EDFBF4", boxShadow: "inset 0 0 0 1px #9BE3C2" } : {}),
+        onClick: () => this.setState({ engTab: t.key, engQuery: "" }),
+        onDragOver: (ev) => {
+          if (!canManage || s.dragIndex === null || s.dragIndex === undefined || s.engTab === t.key) return;
+          ev.preventDefault();
+          if (s.dragOverTab !== t.key) this.setState({ dragOverTab: t.key });
+        },
+        onDragLeave: () => { if (s.dragOverTab === t.key) this.setState({ dragOverTab: null }); },
+        onDrop: (ev) => {
+          if (!canManage || !vb || s.dragIndex === null || s.dragIndex === undefined || s.engTab === t.key) return;
+          ev.preventDefault();
+          const from = s.engTab === "recommended" ? "recommended" : "available";
+          const name = vb[from][s.dragIndex];
+          if (!name) return this.setState({ dragIndex: null, dragOverTab: null });
+          this.writeBench({ [from]: vb[from].filter((n) => n !== name), [t.key]: [...vb[t.key], name] });
+          this.setState({ dragIndex: null, dragOverTab: null, engTab: t.key });
+        } })),
+      engSearchPlaceholder: "Search the network by name or email to add to " + (s.engTab === "available" ? "Available" : "Recommended"),
+      engQuery: s.engQuery,
+      engQueryActive: !!eq,
+      onEngQuery: (e) => this.setState({ engQuery: e.target.value }),
+      onClearEngQuery: set({ engQuery: "" }),
+      engResults: results.map((e) => ({
+        name: e.name, email: e.email, rateLabel: this.money(e.rate) + "/hr", scoreLabel: e.score.toFixed(1) + " rating",
+        canAdd: !onBench.has(e.name),
+        addLabel: s.engTab === "available" ? "Add to Available" : "Add to Recommended",
+        onBench: onBench.has(e.name),
+        onBenchLabel: vb && vb.available.includes(e.name) ? "Already available" : "Already recommended",
+        onAdd: () => {
+          if (!vb) return;
+          const key = s.engTab === "available" ? "available" : "recommended";
+          this.writeBench({ [key]: [...vb[key], e.name] });
+          this.setState({ engQuery: "" });
+        },
+      })),
+      engResultsEmpty: !!eq && results.length === 0,
+      engRows: engList.map((name, i) => {
+        const e = this.eng(name) || { email: "", rate: 0, score: 0 };
+        const isRec = s.engTab === "recommended";
+        const key = isRec ? "recommended" : "available";
+        const dragging = s.dragIndex === i;
+        // Drag to reorder either list: the row under the pointer takes the dragged row's place
+        // as it passes, so the list reads in its final order while dragging.
+        const moveTo = (j) => {
+          const list = [...vb[key]];
+          if (j < 0 || j >= list.length || s.dragIndex === null || s.dragIndex === undefined) return;
+          const [item] = list.splice(s.dragIndex, 1);
+          list.splice(j, 0, item);
+          this.writeBench({ [key]: list });
+          this.setState({ dragIndex: j });
+        };
+        return { name, email: e.email, score: e.score.toFixed(1), bars: this.ratingBars(e.score),
+          rateLabel: this.money(e.rate) + "/hr",
+          isTopRate: !isRec && configured === 0 && e.rate === topEng && topEng > 0,
+          showOrder: canManage, rank: i + 1,
+          rowStyle: { display: "flex", alignItems: "center", gap: 14, boxSizing: "border-box",
+            padding: "16px 20px", background: "#fff", flexWrap: "nowrap", borderRadius: 8, overflow: "hidden",
+            border: "1px solid " + (dragging ? "var(--ink-900)" : "var(--border)"),
+            opacity: dragging ? 0.6 : 1,
+            boxShadow: dragging ? "0 8px 20px rgba(0,0,0,.1)" : "none",
+            cursor: canManage ? "grab" : "default" },
+          dotStyle: { width: 3, height: 3, borderRadius: "50%", background: "#9C9C9C", display: "block" },
+          canDrag: canManage,
+          onDragStart: (ev) => { if (!canManage) return; ev.dataTransfer.effectAllowed = "move"; this.setState({ dragIndex: i }); },
+          onDragOver: (ev) => { if (!canManage) return; ev.preventDefault(); if (s.dragIndex !== i) moveTo(i); },
+          onDrop: (ev) => { if (!canManage) return; ev.preventDefault(); this.setState({ dragIndex: null }); },
+          onDragEnd: () => this.setState({ dragIndex: null }),
+          onRemove: () => this.setState({ confirmDelete: { kind: "engineer", name, key: isRec ? "recommended" : "available" } }) };
+      }),
+      engProfiles: canManage ? [] : engList.map((n) => this.engProfile(n)),
+      engRowsEmpty: engList.length === 0,
+      engEmptyLabel: s.engTab === "available"
+        ? "No engineers available on this bench yet. Search the network above to add them — the highest rate here sets the subscription rate."
+        : "No recommended engineers yet. Search the network above to put engineers forward, in priority order.",
+
+      modalOpen: !!m,
+      modalTitle: m && m.id ? "Edit Virtual Bench" : "Create a V Bench for the Suite",
+      modalCta: m && m.id ? "Save changes" : "Create Virtual Bench",
+      modalBody: m && m.id
+        ? "Changes apply to this master bench. Clients it has been shared with see the updated content on their manager dashboard."
+        : "A master bench in the Technology Capacity Catalogue. Set what it is, the skills mix behind it, and the value proposition a client will read.",
+      fName: m ? m.name : "", fType: m ? m.type : "", fVendor: m ? m.vendor : "",
+      // Editing writes to the bench's own logo slot; creating uses a staging slot the
+      // new bench picks up once saved.
+      modalSlotId: m && m.id ? "vbsuite-vendor-" + m.id : "vbsuite-vendor-new",
+      nameInvalid: !!(m && m.missing.includes("name")),
+      onFName: (e) => this.writeModal({ name: e.target.value }),
+      onFVendor: (e) => this.writeModal({ vendor: e.target.value }),
+      onFType: (v) => this.writeModal({ type: v }),
+      fCoreChips: m ? this.chipList(m.core, (core) => this.writeModal({ core })) : [],
+      fCoreDraft: m ? m.coreDraft : "",
+      fCoreSuggest: m ? this.skillSuggestions(m.coreDraft, m.core,
+        (sk) => this.writeModal({ core: [...m.core, sk], coreDraft: "" })) : [],
+      fCoreFieldStyle: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: 8, width: "100%",
+        boxSizing: "border-box", minHeight: 50, padding: "8px 10px", borderRadius: "var(--radius-md)",
+        border: "2px solid " + (m && m.missing.includes("core") ? "var(--danger-500)" : "var(--border)"),
+        background: "#fff" },
+      fCorePlaceholder: m && m.core.length ? "Add another skill" : "Search our skills",
+      onFCoreDraft: (e) => this.writeModal({ coreDraft: e.target.value }),
+      onFCoreKey: (e) => { if (e.key === "Enter" && m && m.coreDraft.trim())
+        this.writeModal({ core: [...m.core, m.coreDraft.trim()], coreDraft: "" }); },
+      fDelivers: m ? this.lineList(m.delivers, (delivers) => this.writeModal({ delivers }),
+        ["e.g. Ongoing optimisation of Teams, SharePoint, and OneDrive", "Another delivery point"],
+        m.missing.includes("delivers")) : [],
+      fOutcomes: m ? this.lineList(m.outcomes, (outcomes) => this.writeModal({ outcomes }),
+        ["e.g. Higher adoption of M365 capabilities", "Another outcome"], false) : [],
+      onAddDeliver: () => this.writeModal({ delivers: [...m.delivers, ""] }),
+      onAddOutcome: () => this.writeModal({ outcomes: [...m.outcomes, ""] }),
+      formError: m ? m.error : "",
+      onCloseModal: set({ modal: null }),
+      onSubmitModal: () => this.submitModal(),
+    };
+  }
+}
+
+</script>
+</body>
+</html>

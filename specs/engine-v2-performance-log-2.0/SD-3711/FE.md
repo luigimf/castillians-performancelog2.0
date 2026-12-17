@@ -11,6 +11,8 @@ Fully specified in **`../SD-3678/FE.md` §4** (modal layout, weight lists, toolt
 - Modal opens centred; closes on ×, Esc and backdrop.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 Personas Aham Dean, Paolo Torres, References only — see SD-3678 FE §6.
 ---
 

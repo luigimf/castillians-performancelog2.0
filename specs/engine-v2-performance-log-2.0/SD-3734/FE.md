@@ -38,6 +38,8 @@ Card copy (body text): Work Log "Log the hours you work on each Virtual Bench yo
 Card grid reflows with the panel open / closed.
 
 ## 6. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Engineer Dashboard → Signed in as → **Welcome screen · after log in** | header, seven cards |

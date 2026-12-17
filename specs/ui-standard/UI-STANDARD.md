@@ -4,6 +4,8 @@ The current UI standard for every dashboard (Internal, Manager, Engineer) and ev
 
 - **This document holds current values only.** When a value changes, edit it in place and add a dated line to the change log at the end. Nothing below is outdated.
 - **Visual reference:** `UI Component Reference.dc.html` (bundled to `specs/ui-standard/component-reference.html`) shows every component below, live, with its values. Read values off the page; if it and this document disagree, raise it.
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 - **Reference build:** `Engine V2: Performance Log 2.0.dc.html` (prototype, bundled to `prototype/engine-v2-performance-log-2.0/`).
 - **Bound design system:** the Castillians Design System bundle still ships the older values (2px borders, 4–8px corners, 45–50px controls). Where they differ, **this standard wins** and the component is overridden — the override table is PL-FE-07 in `specs/engine-v2-performance-log-2.0/ENGINEERING-BRIEF.md`.
 - Each section ends with **Engine today**: what changes on existing pages.
@@ -59,6 +61,7 @@ Placeholders: Bricolage 500 at the field's size, `#787878`. A placeholder that s
 - **No layout shift** on hover, toggle, tab switch, filter change or paging. Text weight never changes between states; the tooltip or card never lifts.
 - Avatar-stack white rings (2px `#FFFFFF`) are intentional.
 - **Engine today:** 2px `#E5E5E5` borders, 4px (buttons, fields), 6px (inputs, pills) and 8px (cards) corners.
+- **One stroke everywhere (17 Dec 2026):** every card, panel, list container, field, dropdown, date picker and tertiary button outline is **1px `#E5E5E5`** with **12px** corners, on every page of every dashboard, including the existing Engine pages (Virtual Benches, Subscriptions, Organisation, Work Log, Invoices, Channel & Billing, Engagements). No 2px strokes, no `#EDEDED` outlines on containers, no 8px card corners. Chips keep their own stroke (`--gray-150`, §3).
 
 ### 1.4 Icons
 - **Info (tooltip trigger):** 16px, viewBox 16: ring r 6.4 / 1.4px, stem 1.5px, dot r 0.9, `#787878`. The only tooltip icon platform-wide; no filled dots. The Actions and Alerts header info buttons use the same icon inside a 36px round hit area.
@@ -106,6 +109,13 @@ Placeholders: Bricolage 500 at the field's size, `#787878`. A placeholder that s
 - Closes on outside click, Escape or scroll. Multi-selects (e.g. Actions → Type) keep the panel open and include **All**.
 - Options can carry an avatar, client tile, icon, rating or count.
 - **Engine today:** native selects and the DS `Select` (50px, 2px, radius 6px).
+
+### 2.3a Date pickers — design system only (17 Dec 2026)
+- **Never a native `<input type="date">`.** Use the design-system **DatePicker** (`DatePicker.dc.html` in the prototype).
+- Trigger = field (§2.2): 40px, 12px corners, 1px `#E5E5E5`, ink when open; value "17 Dec 2026", placeholder "DD/MM/YYYY" in `#787878`; calendar icon right.
+- Calendar panel: white, 12px corners, 1px `#E5E5E5` + `0 4px 41px rgba(0,0,0,.1)`, 288px wide, 12px padding. Header: month + year (Bricolage 600 15px) with previous / next chevron buttons (32px, 8px corners). Monday-first grid, weekday initials Montserrat 600 11px `#787878`; days 36px, 8px corners, Bricolage 500 14px; other-month days `#BDBDBD`; hover `#F2F2F2`; **selected** = ink fill, white text; **today** = 1px ink outline; outside min / max `#D0D0D0`, not clickable. Footer (1px `#EDEDED` divider): **Clear** (grey ghost) and **Today** (32px, 1px ink outline).
+- Closes on pick, outside click, Escape or scroll. Opens upwards when there's no room below. Value stays ISO `YYYY-MM-DD`.
+- Used on: Manager → Subscriptions → Change capacity plan ("Commences on"), Internal → Subscriptions bench (Start / Expiration date), Technology Capacity Catalogue → Enquire ("Preferred start"), and any future date field.
 
 ### 2.4 Filters and toggles
 - Same box as a field: 40px, 1px outline, 12px corners, Bricolage 500 15px.
@@ -185,6 +195,7 @@ Responsive: segmented tabs → full-width dropdown at ≤760px; Internal page ta
 
 ### 4.6 Toasts
 - Existing Engine **SuccessToast**, unchanged: `#F6FFFA` fill, `inset 0 0 0 3px #88EEA7` + `0 4px 20px rgba(0,0,0,.06)`, 16px corners, padding 15px 24px; 26px `#15E16A` check circle; "Success!" Bricolage 700 18px over the message (Montserrat 500 12px / 145%, `#4D4D4D`). Sized to the message: min 330px, max 440px, wraps rather than clips. Fixed top 72px, right 32px; auto-dismiss. Mobile (≤640px): full width with 12px sides, docked to the bottom.
+- **Error toast** (new, 17 Dec): same size, position and timing as the SuccessToast (stays 5s). `#FFF6F7` fill, `inset 0 0 0 3px #F5A3AD`; 26px `#D01329` circle with a white `!`; title "Can’t submit yet" Bricolage 700 18px over the message. Used when an action is blocked, e.g. a review for a client with no Industry (SD-3676).
 
 ---
 
@@ -284,6 +295,8 @@ One template for /terms-and-conditions and /privacy-policy; grey `#F8F8F8` heade
 - **Animates:** points down when closed and rotates 180° to point up when open, `transform 220ms cubic-bezier(0.35,0,0.25,1)` (the Dropdown component uses the same rotation).
 
 ## Change log
+- **2026-12-17:** One outline stroke platform-wide (1px `#E5E5E5`, 12px). Design-system date picker (§2.3a) replaces native date inputs.
+- **2026-12-17:** Error toast added (red variant of the SuccessToast).
 - **2026-12-16:** One dropdown chevron everywhere; rotates up when open (220ms).
 - **2026-12-12:** No 45px controls remain: Engineer Finder search card, review-page read-only fields, My profile fields, Platform Pages DS buttons and domain fields → 40px; Add / Edit action modal buttons → 35px. Any 45px control found later is moved to 40px (35px in modals and rows).
 - **2026-12-12:** §6 bench rating: Virtual Bench engineer cards keep label + pills + figure (checked against the build); figure only applies to Performance / Inbox / Alerts cards and strips.

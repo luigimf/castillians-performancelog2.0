@@ -2,6 +2,8 @@
 
 **Status:** to be raised in Jira with the Engine V2 stories (group F — Changes to existing platform pages). Not created yet.
 **Source of truth:** `UI-STANDARD.md` (this folder) — sections 1–17 describe each standard; this file lists what changes on the **existing Engine pages** so nothing is missed.
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 **Prototype:** `Engine V2: Performance Log 2.0.dc.html` (shell) embedding `Engine V2 - Platform Pages.dc.html`. Every change below is visible there.
 
 ## User goal

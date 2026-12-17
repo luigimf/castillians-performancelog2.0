@@ -31,6 +31,8 @@ Endpoints in SD-3677 §3: submit, approve-on-behalf, withdraw, reminders. Criter
 
 ## Reference
 - Jira: SD-3696 · Brief: PL-BE-08, PL-BE-09
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log

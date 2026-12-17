@@ -22,6 +22,8 @@ Angular handoff for **SD-3679**. Display is shared with SD-3678 (`../SD-3678/FE.
 
 ## 2. Prototype parity
 
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 | Open | State | Compare |
 |---|---|---|
 | Engineer dashboard → Analytics | **Aham Dean** | 1.0 row present, under 2.0; See more modal tabs cover 2.0 and 1.0 |

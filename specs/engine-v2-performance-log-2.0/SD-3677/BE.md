@@ -132,6 +132,8 @@ Full review + `events[]` (newest last). Manager scope per PL-BE-10.
 
 ## Reference
 - Jira: SD-3677 · Brief: PL-BE-08, PL-BE-09, PL-BE-10
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal → Engineers → Inbox / Performance Log pending rows; Manager → Performance → View & Approve Review; prototype bar → Review removed page
 - Emails: `prototype/engine-v2-performance-log-2.0/emails.html` #01–#06
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §2 Inbox, §3, §7; change log 11 Dec (no auto-approval)

@@ -1,4 +1,6 @@
 # BE — Trust Rating: engineers without Performance Log history
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 
 Backend specification for **SD-3678**. The ramp calculation, when it recomputes, and the breakdown the UI shows. The historic 80/20 path is SD-3679; both share one function.
 

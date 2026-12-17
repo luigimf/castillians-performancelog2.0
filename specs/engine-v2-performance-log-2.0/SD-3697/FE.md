@@ -23,6 +23,8 @@ Avatar (vetted badge) · name + ★ (tooltip with live breakdown, e.g. "bench ra
 Reference cards (role chip `Reference for <role> at <company> • <period>`, Verified / Not verified), `View full reference`; ends with `<First name>'s skills, rated by references`.
 
 ## 5. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Internal → any engineer → profile | header chips, ★ tooltip, tab order + default |

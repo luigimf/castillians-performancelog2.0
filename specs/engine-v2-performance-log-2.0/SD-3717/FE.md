@@ -9,6 +9,8 @@ Angular / email handoff for **SD-3717**.
 Templates `perflog/emails/09-*.html`, `10-*.html`. Copy verbatim from the templates.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 `emails.html` → #09, #10.
 ---
 

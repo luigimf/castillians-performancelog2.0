@@ -18,6 +18,8 @@ Angular handoff for **SD-3701**.
 Compact chart (larger type, whole-number axis, fewer labels, single change chip); number next to the pills.
 
 ## 3. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Manager → Analytics (Rachel Ortiz) | engineers across Amazon + TD SYNNEX only |

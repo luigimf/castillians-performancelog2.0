@@ -25,6 +25,8 @@ Angular handoff for **SD-3686**. The rating line graph used on Internal Clients,
 | Error | inline retry |
 
 ## 3. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Internal → Clients → expand a client | fill colours, locking, contributor rows |

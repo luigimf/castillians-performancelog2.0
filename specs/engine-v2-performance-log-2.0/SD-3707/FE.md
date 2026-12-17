@@ -19,6 +19,8 @@ Order: **Work Log · Invoices · Performance · Specialist Work · Work Tracker*
 Tabs swipe horizontally on one line (not a dropdown). Page frame 24px top, 18px sides. Side panel → 60px top bar + full-height drawer.
 
 ## 5. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Engineer dashboard → Performance | panel order, header, tabs |

@@ -7,6 +7,8 @@ What the UI must **not** do as a result:
 - The Vetting References tab list is unchanged.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Any profile → References tab → bottom | "skills, rated by references" — values come from references only |

@@ -1,5 +1,8 @@
 # Castillians — Engine V2: Performance Log 2.0
 
+> ## Prototype last updated: 17 Dec 2026, 19:40 CET
+> Updated every time the prototype changes. Specs and Jira tickets point here. If your copy of `prototype/` is older than this, pull the latest `main` before building.
+
 Development handoff for the **Engine V2: Performance Log 2.0** release (Jira project SD, version 10436).
 
 ## Start here

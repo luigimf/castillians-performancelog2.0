@@ -15,6 +15,8 @@ Angular handoff for **SD-3705**.
 - `409 request_exists` → inline message from the API under the bench field.
 
 ## 2. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Engineer Finder → Request to Add | copy, required error, counter, toast |

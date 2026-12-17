@@ -16,6 +16,8 @@ Current password · New · Confirm, each with show / hide eye; `Save new passwor
 Required reason dropdown: "I'm no longer interested in your services" · "I couldn't find the right people for my projects" · "I didn't find the platform useful" · "I prefer using another platform"; missing → red outline + `Kindly select an option to proceed`. `Yes, delete account` / `No, cancel`. Copy `This action cannot be undone.`
 
 ## 4. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Manager → user row → My profile | layout, upload states |

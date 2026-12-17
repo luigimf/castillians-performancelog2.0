@@ -11,6 +11,8 @@ Same payload as SD-3697 `/profile` via `/api/manager/engineers/{id}/profile`, sc
 
 ## Reference
 - Jira: SD-3702 · Brief: PL-BE-08, PL-BE-10
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html`
 
 ## Change log

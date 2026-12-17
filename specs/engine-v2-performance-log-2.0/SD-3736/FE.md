@@ -33,6 +33,8 @@ Card style and grid exactly as SD-3734 §3: 20px padding, 40px tile (20px icon),
 Card grid reflows with the panel open / closed; top bar + drawer at ≤1024px as the rest of the shell.
 
 ## 5. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Internal Dashboard → Signed in as → **Welcome screen · after log in** | header, seven cards |

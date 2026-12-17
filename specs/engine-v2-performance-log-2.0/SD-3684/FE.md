@@ -31,6 +31,8 @@ export type Priority = 'high' | 'medium' | 'low';
 - Source buttons: **Action** becomes **Edit action** once an open / in-progress action exists for that alert or driver.
 
 ## 3. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Internal → Alerts → Action on a review alert | prefilled engineer / bench / criterion, locked |

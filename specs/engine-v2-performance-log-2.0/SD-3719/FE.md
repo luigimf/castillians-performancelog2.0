@@ -20,6 +20,8 @@ Every page in the Internal, Manager and Engineer shells ends with the castillian
 - **DEV:** keep the same links as the current site footer, synced with the Sanity published pages (prototype links are `#`).
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 Open every listed page inside the Engine V2 shell at 1440 / 1024 / 760 / 640 / 390 and compare against the work item checklist.
 ---
 

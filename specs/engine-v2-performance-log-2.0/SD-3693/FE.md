@@ -20,6 +20,8 @@ SD-3686 FE graph; engineer search dropdown beside it, options show avatar, name,
 - Sections: 2.0 categories, then Technical, Job-specific (per vertical), Interpersonal.
 
 ## 4. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Engineers → Analytics | search option layout, ★ positions |

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<div ref="{{ rootRef }}" style="position: relative; display: flex; width: 100%; min-width: 0">
+  <button type="button" onClick="{{ onToggle }}" disabled="{{ disabled }}" aria-haspopup="listbox" aria-expanded="{{ open }}" aria-label="{{ ariaLabel }}" style="{{ btnStyle }}">
+    <sc-if value="{{ hasBtnIcon }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="{{ btnIconStyle }}"></span></sc-if>
+    <span style="flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-align: left">{{ label }}</span>
+    <sc-if value="{{ showChev }}" hint-placeholder-val="{{ true }}"><span aria-hidden="true" style="{{ chevStyle }}"></span></sc-if>
+  </button>
+  <sc-if value="{{ open }}" hint-placeholder-val="{{ false }}">
+    <div role="listbox" style="{{ panelStyle }}">
+      <sc-for list="{{ opts }}" as="o" hint-placeholder-count="3">
+        <button type="button" role="option" aria-selected="{{ o.on }}" onClick="{{ o.onPick }}" style="{{ o.style }}" style-hover="background: #F2F2F2">
+          <sc-if value="{{ o.hasIcon }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="{{ o.iconStyle }}"></span></sc-if>
+          <span style="flex: 1; min-width: 0">{{ o.label }}</span>
+        </button>
+      </sc-for>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:&quot;280px&quot;,&quot;height&quot;:&quot;260px&quot;},&quot;value&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;High&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;options&quot;:{&quot;editor&quot;:null,&quot;default&quot;:[&quot;High&quot;,&quot;Medium&quot;,&quot;Low&quot;],&quot;tsType&quot;:&quot;Array&lt;string | {value: string, label: string}&gt;&quot;},&quot;onChange&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;(e: {target: {value: string}}) =&gt; void&quot;},&quot;variant&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;field&quot;,&quot;field45&quot;,&quot;chip&quot;,&quot;dark&quot;,&quot;domain&quot;],&quot;default&quot;:&quot;field&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;btnStyle&quot;:{&quot;editor&quot;:null,&quot;tsType&quot;:&quot;object&quot;},&quot;disabled&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;},&quot;ariaLabel&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;placeholder&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = { open: false, pos: null };
+  rootRef = React.createRef();
+  componentDidMount() {
+    this._down = (e) => { if (this.state.open && this.rootRef.current && !this.rootRef.current.contains(e.target)) this.setState({ open: false }); };
+    this._scroll = (e) => { if (!this.state.open) return; const p = this.rootRef.current && this.rootRef.current.querySelector('[role="listbox"]'); if (p && p.contains(e.target)) return; this.setState({ open: false }); };
+    this._key = (e) => { if (e.key === "Escape" && this.state.open) this.setState({ open: false }); };
+    document.addEventListener("mousedown", this._down, true);
+    window.addEventListener("scroll", this._scroll, true);
+    window.addEventListener("resize", this._scroll);
+    document.addEventListener("keydown", this._key);
+  }
+  componentWillUnmount() {
+    document.removeEventListener("mousedown", this._down, true);
+    window.removeEventListener("scroll", this._scroll, true);
+    window.removeEventListener("resize", this._scroll);
+    document.removeEventListener("keydown", this._key);
+  }
+  renderVals() {
+    const P = this.props, v = P.variant || "field";
+    const norm = (o) => o && typeof o === "object" ? { value: String(o.value != null ? o.value : o.email != null ? o.email : o.label), label: o.label != null ? o.label : String(o.value), icon: o.icon || null } : { value: String(o), label: String(o), icon: null };
+    const list = (P.options || []).map(norm), cur = String(P.value != null ? P.value : "");
+    const hit = list.find((o) => o.value === cur);
+    const V = {
+      field: { h: 40, pad: "0 14px", fs: 15, ff: "var(--font-display)", fw: 500, r: 12, ring: "inset 0 0 0 1px #E5E5E5", bg: "#FFFFFF", c: "#141313" },
+      field45: { h: 40, pad: "0 14px", fs: 15, ff: "var(--font-display)", fw: 500, r: 12, ring: "inset 0 0 0 1px #E5E5E5", bg: "#FFFFFF", c: "#141313" },
+      chip: { h: 32, pad: "0 10px", fs: 12, ff: "var(--font-body)", fw: 600, r: 6, ring: "inset 0 0 0 1px #E5E5E5", bg: "#FFFFFF", c: "#141313" },
+      dark: { h: 30, pad: "0 8px", fs: 12, ff: "var(--font-display)", fw: 500, r: 4, ring: "none", bg: "#2C2926", c: "#FFFFFF" },
+      domain: { h: 38, pad: "0 12px", fs: 15, ff: "var(--font-display)", fw: 500, r: "0 11px 11px 0", ring: "inset 1px 0 0 0 #E5E5E5", bg: "transparent", c: "#141313" }
+    }[v] || {};
+    const custom = P.btnStyle && typeof P.btnStyle === "object";
+    let btn;
+    if (custom) {
+      btn = Object.assign({}, P.btnStyle, { display: "flex", alignItems: "center", gap: 8, width: "100%", textAlign: "left", outline: "none" });
+      delete btn.appearance; delete btn.WebkitAppearance;
+      // Custom chips draw their chevron in the background; flip it up while open (same as the standard chevron).
+      if (this.state.open && typeof btn.background === "string") btn.background = btn.background.split("M1 1l4 4 4-4").join("M1 5l4-4 4 4");
+    } else {
+      btn = { boxSizing: "border-box", display: "flex", alignItems: "center", gap: 10, width: "100%", height: V.h, padding: V.pad, border: "none", borderRadius: V.r,
+        background: V.bg, boxShadow: this.state.open && v !== "dark" && v !== "domain" ? "inset 0 0 0 1px #141313" : V.ring, fontFamily: V.ff, fontSize: V.fs, fontWeight: V.fw, lineHeight: 1.2, color: V.c,
+        outline: "none", cursor: P.disabled ? "not-allowed" : "pointer", opacity: P.disabled ? 0.55 : 1, transition: "box-shadow 300ms cubic-bezier(0.35,0,0.25,1)" };
+    }
+    const pos = this.state.pos || { top: 0, left: 0, width: 160, up: false };
+    const rowFs = v === "chip" || v === "dark" || custom ? 13 : 14;
+    return {
+      rootRef: this.rootRef, open: this.state.open, disabled: !!P.disabled, ariaLabel: P.ariaLabel || "",
+      label: hit ? hit.label : (P.placeholder || cur), btnStyle: btn, showChev: !custom,
+      // Custom-styled buttons (e.g. the Actions board priority chip) already draw their own icon.
+      hasBtnIcon: !custom && !!(hit && hit.icon), btnIconStyle: { flex: "none", display: "block", width: 12, height: 12, background: (hit && hit.icon) || "none" },
+      chevStyle: { flex: "none", display: "block", width: 12, height: 12, background: V.c || "#141313", transform: this.state.open ? "rotate(180deg)" : "none", transition: "transform 300ms cubic-bezier(0.35,0,0.25,1)",
+        WebkitMask: "url(assets/icons/chevron-down.svg) center / contain no-repeat", mask: "url(assets/icons/chevron-down.svg) center / contain no-repeat" },
+      onToggle: () => {
+        if (P.disabled) return;
+        if (this.state.open) return this.setState({ open: false });
+        const r = this.rootRef.current.getBoundingClientRect(), up = window.innerHeight - r.bottom < 260 && r.top > 260;
+        this.setState({ open: true, pos: { top: up ? r.top - 6 : r.bottom + 6, left: r.left, width: r.width, up: up } });
+      },
+      panelStyle: { position: "fixed", zIndex: 2000, top: pos.top, left: pos.left, minWidth: Math.max(pos.width, 160), maxWidth: 360, transform: pos.up ? "translateY(-100%)" : "none",
+        boxSizing: "border-box", maxHeight: 280, overflowY: "auto", padding: 6, background: "#FFFFFF", borderRadius: 12,
+        boxShadow: "inset 0 0 0 1px #E5E5E5, 0 4px 41px rgba(0,0,0,.1)", display: "flex", flexDirection: "column", gap: 2 },
+      opts: list.map((o) => ({ label: o.label, on: o.value === cur, hasIcon: !!o.icon,
+        iconStyle: { flex: "none", display: "block", width: 12, height: 12, background: o.icon || "none" },
+        style: { display: "flex", alignItems: "center", gap: 10, width: "100%", boxSizing: "border-box", padding: "9px 10px", border: "none", borderRadius: 8,
+          background: o.value === cur ? "#F2F2F2" : "transparent", textAlign: "left", cursor: "pointer", fontFamily: "var(--font-body)", fontSize: rowFs,
+          fontWeight: o.value === cur ? 600 : 500, lineHeight: 1.3, color: "#141313", whiteSpace: "nowrap" },
+        onPick: () => { this.setState({ open: false }); if (o.value !== cur && P.onChange) P.onChange({ target: { value: o.value } }); } }))
+    };
+  }
+}
+</script>
+</body>
+</html>

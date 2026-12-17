@@ -11,6 +11,8 @@ Templates `perflog/emails/07-*.html`, `08-*.html`.
 - #08 heading `This week's priorities`, intro `Here is this week's priority for open actions.` Three sections divided, each with its black CTA: `Go to Performance Log` (Approval required only on) · `Go to Alerts` · `Go to Actions`. Chips 4px radius with 1px border, band colours.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 `emails.html` → #07, #08.
 ---
 

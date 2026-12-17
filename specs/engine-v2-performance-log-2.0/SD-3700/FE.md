@@ -26,6 +26,8 @@ Engineer header: name with the **diagonal-arrow** link opening the engineer prof
 Required before Publish.
 
 ## 5. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Manager → Performance → View & Approve Review | banner, View rating scroll + highlight, title |

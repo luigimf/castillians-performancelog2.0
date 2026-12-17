@@ -37,6 +37,8 @@ The Managers & Clients page (`/admin/managers-clients`) redesigned to the design
 - **Save changes** · **Cancel**. Toast: "Changes saved and synced with Zoho."
 
 ## 5. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Internal Dashboard → **Managers & Clients** | stats, tabs, search, tables |

@@ -25,6 +25,8 @@ Angular handoff for **SD-3696**.
 | `Withdraw` | inline message field pre-filled with #04 body, required, 500 max; Withdraw disabled while empty; confirm |
 
 ## 3. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Engineers → Submit Review | bench dropdown with pending bench, trend flags, View rating jump |

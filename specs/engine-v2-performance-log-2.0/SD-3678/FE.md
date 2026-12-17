@@ -71,6 +71,8 @@ No accordions, no bars, no "Rating by category" section (category overalls live 
 
 ## 6. Prototype parity
 
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 | Open | State | Compare |
 |---|---|---|
 | Engineer dashboard → any tab → How it's calculated | **Paolo Torres** | Ramp %, Criteria 2.0 list only |

@@ -12,6 +12,8 @@ Templates `perflog/emails/04-*.html`, `05-*.html`.
 - #05 closing (exact): `If you have any questions or would like to discuss any aspect of this review, please reply to your Castillians contact so we can review it with you.`
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 `emails.html` → #04, #05.
 ---
 

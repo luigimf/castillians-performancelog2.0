@@ -23,6 +23,8 @@ Search · Virtual Bench dropdown (`Client • Bench`) · Sort (A–Z default · 
 `Showing x–y of n engineers` + chevrons; centred and stacked ≤640.
 
 ## 5. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Manager → Performance (Rachel Ortiz) | pinned group, pending cards, horizontal single card |

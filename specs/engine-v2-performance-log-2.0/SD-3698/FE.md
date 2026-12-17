@@ -18,6 +18,8 @@ First name · Last name · Castillians email = name input joined to a **locked d
 - Toasts: `Invite sent to …` / `Email updated to …`. Remove asks to confirm.
 
 ## 4. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Internal → Admin | chips, legacy users (Gilbert Galea, Atikha Mall, Rebecca Zammit, Samuel Test, Kurt Borg) |

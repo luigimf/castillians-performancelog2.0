@@ -12,6 +12,8 @@ Templates `11-reference-review-reminder.html`, `12-add-request-receipt.html`, `1
 - #13: same details + message; CTA `View engineer profile`; states the engineer has not been notified.
 
 ## Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 `emails.html` → Vetting references and Engineer Finder groups.
 ---
 

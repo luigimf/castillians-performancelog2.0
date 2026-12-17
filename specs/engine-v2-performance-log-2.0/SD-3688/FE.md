@@ -48,6 +48,8 @@ Manage V Benches (`/admin/virtual-benches`), Vetting (`/admin/vetting`) and Mana
 | ≤ 640 | full-width design-system dropdown, 48px, 18px bold current tab; options show badges e.g. `Alerts · 16 new` |
 
 ## 5. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Internal → Performance, each tab | header position identical across tabs |

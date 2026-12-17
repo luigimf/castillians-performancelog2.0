@@ -163,6 +163,8 @@ Validation order per §G3: auth → scope → shape → business rules.
 
 ## Reference
 - Jira: SD-3676 · Brief: PL-BE-01, PL-BE-02, PL-BE-06, PL-BE-11
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
+
 - Prototype: `prototype/engine-v2-performance-log-2.0/index.html` → Internal → Engineers → Create Review (form), any profile → Performance card (category figures)
 - `specs/engine-v2-performance-log-2.0/HANDOFF-LOG.md` §5, §5a; change log 20 Nov (consistency audit), 25 Nov (1.0 in tools)
 

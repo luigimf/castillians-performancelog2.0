@@ -16,6 +16,8 @@ Angular handoff for **SD-3692**.
 - **Pending approval** box (yellow ring): one row per pending review — client tile + Client • Bench | manager avatar, name · `Sent <date>` — with `Approve`, `Send reminder` (disabled 24h with tooltip) and `Withdraw` (SD-3696).
 
 ## 3. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Engineers → Performance Log | three sorters, toggle position stable |

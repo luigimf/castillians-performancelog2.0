@@ -31,6 +31,8 @@ Card copy (body text): Performance "Rate and track the progress of engineers on 
 **DEV: card links.** Each card links to its page. The page opens in the same screen, inside the new shell: side panel beside it (same open / closed state), the matching panel item highlighted, no old menubar and no new tab.
 
 ## 4. Prototype parity
+
+> **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 | Open | Compare |
 |---|---|
 | Manager Dashboard → Signed in as → **Welcome screen · after log in** | header + cards (Rachel Ortiz = Admin: 6 cards) |
