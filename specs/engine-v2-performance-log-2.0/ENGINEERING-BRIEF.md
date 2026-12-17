@@ -51,7 +51,7 @@ Resolved 11 Dec (Jira and specs replaced in place): Engineer dashboard uses **Ho
 | Historic Performance Log reviews (1.0) | Existing Performance Log store | Read-only history; feeds Trust Rating 80% (PL-BE-03). |
 | Performance Log 2.0 reviews, review events, alerts, actions, reminders, withdrawals | **New** Performance Log 2.0 tables | This release. |
 | Clients, channel lineage (parent → child), benches, bench roles, placements (from / to) | Existing platform (Channel & Billing / Engine) | Lineage resolved transitively. |
-| Client sector | **Zoho** client (Account) → new multi-select **Sector** field (created in SD-3676 §3a), synced to the client record | Snapshotted onto each review at submission. |
+| Client sector | **Zoho** client (Account) → existing **Industry** field (one value per client), synced to the client record (SD-3676 §3a). CX fills any missing Industry for clients with subscriptions. | Snapshotted onto each review at submission. |
 | Internal users, role, team | Internal Admin (SD-3698) | |
 
 ## A2. Ratings
