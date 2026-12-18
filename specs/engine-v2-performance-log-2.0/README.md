@@ -1,7 +1,7 @@
 # Engine V2: Performance Log 2.0 — specs
 
 Release **Engine V2: Performance Log 2.0** (Jira version 10436). One folder per Jira key, each with `FE.md` and `BE.md`.
-Epics (all new, this release only): SD-3674 Performance Log 2.0 — Core Logic · SD-3721 — Internal Dashboard · SD-3722 — Manager Dashboard · SD-3723 — Engineer Dashboard · SD-3724 — Email Notifications · SD-3675 — Engine Enhancements. All items: priority Highest, label P1.
+Epics (all new, this release only): SD-3674 Performance Log 2.0 — Core Logic · SD-3721 — Internal Dashboard · SD-3722 — Manager Dashboard · SD-3723 — Engineer Dashboard · SD-3724 — Email Notifications · SD-3675 — Engine Enhancements (UI enhancements: SD-3719, SD-3720, SD-3737, SD-3740, SD-3744) · SD-3741 — Existing page redesigns, UI only (SD-3738, SD-3739, SD-3742, SD-3743). All items: priority Highest, label P1 (except SD-3740 and SD-3744: Medium, Pick-Up).
 > **Prototype last updated:** see the date at the very top of the repo [README](https://github.com/luigimf/castillians-performancelog2.0#readme). It changes every time the prototype changes. If your copy is older than that date, pull the latest `main` before building.
 
 Prototype bundles (self-contained, open in a browser), next to the specs: `prototype/engine-v2-performance-log-2.0/index.html` (all dashboards) · `prototype/engine-v2-performance-log-2.0/emails.html` (Performance Log 2.0 emails).
@@ -71,8 +71,11 @@ All paths in Jira and the specs are relative to the repository root.
 - SD-3739 → `specs/engine-v2-performance-log-2.0/SD-3739/`
 - SD-3742 → `specs/engine-v2-performance-log-2.0/SD-3742/`
 - SD-3743 → `specs/engine-v2-performance-log-2.0/SD-3743/`
+- SD-3740 → `specs/ui-enhancements/SD-3740/` (UI enhancement, FE only)
+- SD-3744 → `specs/ui-enhancements/SD-3744/` (UI enhancement)
 
 ## Change log
+- **2026-12-18:** Epic line now lists every epic in scope, incl. SD-3741 and the UI enhancement stories under SD-3675; SD-3740 and SD-3744 added to the story list (their specs live in `specs/ui-enhancements/`).
 - **2026-12-16:** Epic SD-3741 "Existing page redesigns (UI only)" holds SD-3738, SD-3739, SD-3742 (Specialist Work + work description) and SD-3743 (Work Tracker).
 - **2026-12-12:** Repo tidied: handoff log moved into this folder, Jira / planning notes into `_admin/`, platform brief renamed `PLATFORM-BRIEF.md`, UI standard moved to `../ui-standard/UI-STANDARD.md`; every path in Jira and the specs updated and the `repo/` prefix dropped.
 - **2026-12-12:** Jira ↔ spec alignment pass: SD-3681 (band colours), SD-3690 (Recurring low tooltip), SD-3692 (Submit Review) fixed in Jira; SD-3692, SD-3695, SD-3696, SD-3678, SD-3679, SD-3711 FE wording fixed.
